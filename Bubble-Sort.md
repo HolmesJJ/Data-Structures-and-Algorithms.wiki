@@ -93,7 +93,8 @@ public static void bubbleSort(int[] arr) {
                 temp = arr[j];
                 arr[j] = arr[j + 1];
                 arr[j + 1] = temp;
-                // 将第一次出现该次不再交换数据时的位置下标找到，然后把这个值作为内层循环j的上限值，这样内层循环就会减少一些循环
+                // 将第一次出现该次不再交换数据时的位置下标找到，然后把这个值作为内层循环j的上限值
+                // 这样内层循环就会减少一些循环
                 last = j;
                 // 发生了交换
                 flag = true;
