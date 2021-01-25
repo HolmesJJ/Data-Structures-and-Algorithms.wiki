@@ -2,6 +2,9 @@
 [5分钟搞定插入排序法](https://www.bilibili.com/video/BV1Mz411B7bb)<br>
 [演算法 -- 六種排序法之二：插入排序法（insertion sort）](https://youtu.be/DfloPvgptJA)
 
+### 图解
+<img width="788" alt="insertion_sort" src="https://user-images.githubusercontent.com/62185825/105727976-9a012000-5f66-11eb-831c-6f0bfa88a858.gif">
+
 ### 详解
 [插入排序--直接插入排序](https://www.jianshu.com/p/7cf0656e76dd)<br>
 [插入排序（图解）](https://blog.csdn.net/qq_33289077/article/details/90370899)<br>
