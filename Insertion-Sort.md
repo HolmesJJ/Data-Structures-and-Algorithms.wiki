@@ -3,6 +3,8 @@
 [演算法 -- 六種排序法之二：插入排序法（insertion sort）](https://youtu.be/DfloPvgptJA)
 
 ### 详解
+[插入排序--直接插入排序](https://www.jianshu.com/p/7cf0656e76dd)<br>
+[插入排序（图解）](https://blog.csdn.net/qq_33289077/article/details/90370899)
 
 ### 标准写法
 步骤1: 两层循环
@@ -41,3 +43,7 @@ public static void insertionSort(int[] arr) {
     }
 }
 ```
+
+### 要点
+* 把N个数进行N-1轮排序，注意是"轮"
+* 既可以升序排序，也可以降序排序，把if中的交换两个数的条件 `arr[j - 1] > temp` 改为 `arr[j - 1] < temp` 即可
