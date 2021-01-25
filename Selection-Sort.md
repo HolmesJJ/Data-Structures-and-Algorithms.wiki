@@ -3,6 +3,9 @@
 [新手向的编程学习：选择排序法](https://www.bilibili.com/video/BV1N7411B7Nu)<br>
 [演算法 -- 六種排序法之一：選擇排序法（selection sort）](https://www.youtube.com/watch?v=W-OMX43BpUk)
 
+### 图解
+<img width="788" alt="selection_sort" src="https://user-images.githubusercontent.com/62185825/105728383-109e1d80-5f67-11eb-9077-c36faad66668.gif">
+
 ### 详解
 [详解选择排序算法](https://www.cnblogs.com/nicaicai/p/12563962.html)<br>
 [为什么说选择排序不稳定](https://www.zhihu.com/question/296361696)
