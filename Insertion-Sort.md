@@ -12,7 +12,7 @@
 public static void insertionSort(int[] arr) {
 
     for (int i = 1; i < arr.length; i++) {
-        for (int j = i - 1; j >= 0 && arr[j] > tmp; j--) {
+        for (int j = i; j >= 0; j--) {
 
         }
     }
@@ -26,12 +26,12 @@ public static void insertionSort(int[] arr) {
     for (int i = 1; i < arr.length; i++) {
         // 记录当前轮的元素
         temp = arr[i];
-        for (int j = i - 1; j >= 0; j--) {
-            if (arr[j - 1] > temp) {
+        for (int j = i; j >= 0; j--) {
+            if (j > 0 && arr[j - 1] > temp) {
                 // 把元素往后移动一个位置
-                arr[j + 1] = arr[j];
+                arr[j] = arr[j - 1];
             } else {
-                arr[j + 1] = temp;
+                arr[j] = temp;
                 break;
             }
         }
