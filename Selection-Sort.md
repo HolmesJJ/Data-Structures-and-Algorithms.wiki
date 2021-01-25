@@ -4,6 +4,8 @@
 [演算法 -- 六種排序法之一：選擇排序法（selection sort）](https://www.youtube.com/watch?v=W-OMX43BpUk)
 
 ### 详解
+[详解选择排序算法](https://www.cnblogs.com/nicaicai/p/12563962.html)<br>
+[为什么说选择排序不稳定](https://www.zhihu.com/question/296361696)
 
 ### 标准写法
 步骤1: 记录最小值元素的索引和值
