@@ -23,6 +23,8 @@ public static void insertionSort(int[] arr) {
 ```
 public static void insertionSort(int[] arr) {
 
+    int temp = 0;
+
     for (int i = 1; i < arr.length; i++) {
         // 记录当前轮的元素
         temp = arr[i];
