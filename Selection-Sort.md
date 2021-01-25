@@ -50,7 +50,34 @@ public static void selectSort(int[] arr) {
                 minIndex = j;
             }
         }
-        // 交换
+        // 交换，这里的交换不需要设置temp，minNum就是一个temp
+        if (minIndex != i) {
+            arr[minIndex] = arr[i];
+            arr[i] = minNum;
+        }
+    }
+}
+```
+
+步骤3: 优化
+```
+public static void selectSort(int[] arr) {
+
+    int minIndex; // 最小值元素索引
+    int minNum; // 最小值元素值
+    for (int i = 0; i < arr.length - 1; i++) {
+        // 记录当前第一个元素为最小值元素
+        minIndex = i;
+        minNum = arr[i];
+        // 每一轮都能够确认一个元素的位置
+        // 因此，每进行一轮，内层循环都能减少一次遍历
+        for (int j = i + 1; j < arr.length; j++) {
+            if (minNum > arr[j]) {
+                minNum = arr[j];
+                minIndex = j;
+            }
+        }
+        // 交换，这里的交换不需要设置temp，minNum就是一个temp
         if (minIndex != i) {
             arr[minIndex] = arr[i];
             arr[i] = minNum;
