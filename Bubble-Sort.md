@@ -43,6 +43,7 @@ public static void bubbleSort(int[] arr) {
 public static void bubbleSort(int[] arr) {
     int temp = 0;
     boolean change = false;
+
     for (int i = 0; i < len - 1; i++) {
         // 每一轮都能够确认一个元素（降序是从前往后，升序是从后往前）的位置
         // 因此，每进行一轮，内层循环都能减少一次遍历
