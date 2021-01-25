@@ -1,3 +1,40 @@
 ### 入门链接
 [5分钟搞定插入排序法](https://www.bilibili.com/video/BV1Mz411B7bb)<br>
 [演算法 -- 六種排序法之二：插入排序法（insertion sort）](https://youtu.be/DfloPvgptJA)
+
+### 详解
+
+### 标准写法
+步骤1: 两层循环
+* 外层循环：需要比较的轮数，从第二个数开始，把N个数进行N-1轮排序，当前轮的元素记作n
+* 内层循环：在当前轮中，遍历该轮元素n前的每一个元素并比较
+```
+public static void insertionSort(int[] arr) {
+
+    for (int i = 1; i < arr.length; i++) {
+        for (int j = i - 1; j >= 0 && arr[j] > tmp; j--) {
+
+        }
+    }
+}
+```
+
+步骤2: 移动元素并交换
+```
+public static void insertionSort(int[] arr) {
+
+    for (int i = 1; i < arr.length; i++) {
+        // 记录当前轮的元素
+        temp = arr[i];
+        for (int j = i - 1; j >= 0; j--) {
+            if (arr[j - 1] > temp) {
+                // 把元素往后移动一个位置
+                arr[j + 1] = arr[j];
+            } else {
+                arr[j + 1] = temp;
+                break;
+            }
+        }
+    }
+}
+```
