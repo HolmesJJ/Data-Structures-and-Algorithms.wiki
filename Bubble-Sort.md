@@ -1,6 +1,6 @@
 ### 入门链接
-[Bubble Sort Tutorial 1](https://www.bilibili.com/video/BV1QE411c7cW)<br>
-[Bubble Sort Tutorial 2](https://www.bilibili.com/video/BV13J411L72U)
+[一分钟学会写冒泡排序](https://www.bilibili.com/video/BV1QE411c7cW)<br>
+[冒泡排序法](https://www.bilibili.com/video/BV13J411L72U)
 
 ### 详解
 [经典排序算法（1）—— 冒泡排序算法详解](https://blog.csdn.net/guoweimelon/article/details/50902597)<br>
@@ -11,7 +11,6 @@
 ### 标准写法
 步骤1: 元素交换
 ```
-
 public static void bubbleSort(int[] arr) {
     int temp = 0;
     
