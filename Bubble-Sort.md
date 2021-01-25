@@ -9,44 +9,55 @@
 
 步骤1: 元素交换
 ```
-temp = arr[j];
-arr[j] = arr[j + 1];
-arr[j + 1] = temp;
+
+public static void bubbleSort(int[] arr) {
+    int temp = 0;
+    
+    temp = arr[j];
+    arr[j] = arr[j + 1];
+    arr[j + 1] = temp;
+}
 ```
 
 步骤2: 两层循环
 * 外层循环：需要比较的轮数，把N个数进行N-1轮排序
 * 内层循环：在当前轮中，遍历每一个元素并比较
 ```
-for (int i = 0; i < len - 1; i++) {
-    for (int j = 0; j < len - 1; j++) {
-        if (arr[j] > arr[j + 1]) {
-	    temp = arr[j];
-	    arr[j] = arr[j + 1];
-	    arr[j + 1] = temp;
-	}
+public static void bubbleSort(int[] arr) {
+    int temp = 0;
+
+    for (int i = 0; i < len - 1; i++) {
+        for (int j = 0; j < len - 1; j++) {
+            if (arr[j] > arr[j + 1]) {
+	        temp = arr[j];
+	        arr[j] = arr[j + 1];
+	        arr[j + 1] = temp;
+	    }
+        }
     }
 }
 ```
 
 步骤3: 优化
 ```
-boolean change = false;
-for (int i = 0; i < len - 1; i++) {
-    // 每一轮都能够确认一个元素（降序是从前往后，升序是从后往前）的位置
-    // 因此，每进行一轮，内层循环都能减少一次遍历
-    // 若没有进行过交换，证明序列已经有序，不必继续进行下去
-    for (int j = 0; j < len - 1 - i && change; j++) {
-        change = false;
-        if (arr[j] > arr[j + 1]) {
-	    temp = arr[j];
-	    arr[j] = arr[j + 1];
-	    arr[j + 1] = temp;
-            change = true;
-	}
+public static void bubbleSort(int[] arr) {
+    int temp = 0;
+    boolean change = false;
+    for (int i = 0; i < len - 1; i++) {
+        // 每一轮都能够确认一个元素（降序是从前往后，升序是从后往前）的位置
+        // 因此，每进行一轮，内层循环都能减少一次遍历
+        // 若没有进行过交换，证明序列已经有序，不必继续进行下去
+        for (int j = 0; j < len - 1 - i && change; j++) {
+            change = false;
+            if (arr[j] > arr[j + 1]) {
+	        temp = arr[j];
+	        arr[j] = arr[j + 1];
+	        arr[j + 1] = temp;
+                change = true;
+	    }
+        }
     }
-}
-				
+}				
 ```
 
 ### 要点
