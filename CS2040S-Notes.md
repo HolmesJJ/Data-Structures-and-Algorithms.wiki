@@ -1,9 +1,9 @@
 # CS2040S Notes
 
 <details>
-<summary><strong>Sort</strong></summary>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Bubble-Sort">Bubble Sort</a><br>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Selection-Sort">Selection Sort</a><br>
+<summary><strong>Sort排序</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Bubble-Sort">Bubble Sort冒泡排序</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Selection-Sort">Selection Sort选择排序</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://blog.csdn.net/sunshinefcx/article/details/90574970">排序算法问题：稳定排序与不稳定排序</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://www.zhihu.com/question/21027517">选择排序和冒泡排序哪个更高效一点</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://blog.csdn.net/yushiyi6453/article/details/76407640">排序算法时间复杂度、空间复杂度、稳定性比较</a>
