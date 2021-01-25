@@ -1,5 +1,5 @@
-入门链接
-[Bubble Sort Tutorial 1](https://www.bilibili.com/video/BV1QE411c7cW)
+### 入门链接
+[Bubble Sort Tutorial 1](https://www.bilibili.com/video/BV1QE411c7cW)<br>
 [Bubble Sort Tutorial 2](https://www.bilibili.com/video/BV13J411L72U)
 
 ### 要点
