@@ -2,6 +2,9 @@
 [一分钟学会写冒泡排序](https://www.bilibili.com/video/BV1QE411c7cW)<br>
 [冒泡排序法](https://www.bilibili.com/video/BV13J411L72U)
 
+### 图解
+<img width="788" alt="upper_bounded_wildcard" src="https://user-images.githubusercontent.com/62185825/105727570-337c0200-5f66-11eb-8748-af3c6f50ce05.gif">
+
 ### 详解
 [经典排序算法（1）—— 冒泡排序算法详解](https://blog.csdn.net/guoweimelon/article/details/50902597)<br>
 [冒泡排序 ——《图解算法》](https://blog.csdn.net/zcl_love_wx/article/details/83576962)<br>
