@@ -33,6 +33,7 @@ public static void insertionSort(int[] arr) {
                 // 把元素往后移动一个位置
                 arr[j] = arr[j - 1];
             } else {
+                // 移动结束后，或到第一个元素后，前面记录的值覆盖到移动结束后的位置
                 arr[j] = temp;
                 break;
             }
