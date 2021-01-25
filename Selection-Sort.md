@@ -3,6 +3,62 @@
 [新手向的编程学习：选择排序法](https://www.bilibili.com/video/BV1N7411B7Nu)<br>
 [演算法 -- 六種排序法之一：選擇排序法（selection sort）](https://www.youtube.com/watch?v=W-OMX43BpUk)
 
+### 详解
+
+### 标准写法
+步骤1: 记录最小值元素的索引和值
+```
+public static void selectSort(int[] arr) {
+
+    int minIndex; // 最小值元素索引
+    int minNum; // 最小值元素值
+}
+```
+
+步骤2: 两层循环
+* 外层循环：需要比较的轮数，把N个数进行N-1轮排序
+* 内层循环：在当前轮中，遍历每一个元素并比较
+```
+public static void selectSort(int[] arr) {
+
+    int minIndex; // 最小值元素索引
+    int minNum; // 最小值元素值
+    for (int i = 0; i < arr.length - 1; i++) {
+        // 记录当前第一个元素为最小值元素
+        minIndex = i;
+        minNum = arr[i];
+        for (int j = 1; j < arr.length; j++) {
+
+        }
+    }
+}
+```
+
+步骤3: 元素交换
+```
+public static void selectSort(int[] arr) {
+
+    int minIndex; // 最小值元素索引
+    int minNum; // 最小值元素值
+    for (int i = 0; i < arr.length - 1; i++) {
+        // 记录当前第一个元素为最小值元素
+        minIndex = i;
+        minNum = arr[i];
+        for (int j = 1; j < arr.length; j++) {
+            if (minNum > arr[j]) {
+                minNum = arr[j];
+                minIndex = j;
+            }
+        }
+        // 交换
+        if (minIndex != i) {
+            arr[minIndex] = arr[i];
+            arr[i] = minNum;
+        }
+    }
+}
+```
+
 ### 要点
 * 把N个数进行N-1轮排序，注意是"轮"
 * 既可以升序排序，也可以降序排序，把if中的获得当前最小（大）值的条件 `a[j] < minNum` 改为 `a[j] > maxNum` 即可
