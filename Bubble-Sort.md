@@ -3,10 +3,10 @@
 [Bubble Sort Tutorial 2](https://www.bilibili.com/video/BV13J411L72U)
 
 ### 详解
-[重点](https://blog.csdn.net/guoweimelon/article/details/50902597)<br>
+[经典排序算法（1）—— 冒泡排序算法详解](https://blog.csdn.net/guoweimelon/article/details/50902597)<br>
+[冒泡排序 ——《图解算法》](https://blog.csdn.net/guoweimelon/article/details/50902597)<br>
 
 ### 标准写法
-
 步骤1: 元素交换
 ```
 
