@@ -3,7 +3,7 @@
 [冒泡排序法](https://www.bilibili.com/video/BV13J411L72U)
 
 ### 图解
-<img width="788" alt="upper_bounded_wildcard" src="https://user-images.githubusercontent.com/62185825/105727570-337c0200-5f66-11eb-8748-af3c6f50ce05.gif">
+<img width="788" alt="bubble_sort" src="https://user-images.githubusercontent.com/62185825/105727570-337c0200-5f66-11eb-8748-af3c6f50ce05.gif">
 
 ### 详解
 [经典排序算法（1）—— 冒泡排序算法详解](https://blog.csdn.net/guoweimelon/article/details/50902597)<br>
