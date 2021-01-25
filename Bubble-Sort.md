@@ -5,6 +5,8 @@
 ### 详解
 [经典排序算法（1）—— 冒泡排序算法详解](https://blog.csdn.net/guoweimelon/article/details/50902597)<br>
 [冒泡排序 ——《图解算法》](https://blog.csdn.net/guoweimelon/article/details/50902597)<br>
+[排序算法 —— 冒泡排序(一)](https://zhuanlan.zhihu.com/p/61094267)<br>
+[三分钟彻底理解冒泡排序](https://www.cnblogs.com/bigdata-stone/p/10464243.html)
 
 ### 标准写法
 步骤1: 元素交换
