@@ -121,7 +121,7 @@ public static void merge(int[] arr, int left, int middle, int right) {
 }
 ```
 
-步骤4: 归并排序的核心，递归思想，通过递归不断切割数组
+步骤4: 归并排序的核心，递归思想，通过**递归不断切割数组**
 ```
 public static void mergeSort(int[] arr, int left, int right) {
     // 例：2, 24, 44, 45, 56, 37, 44, 50, 61, 66
@@ -138,7 +138,7 @@ public static void mergeSort(int[] arr, int left, int right) {
 }
 ```
 
-步骤5: 增加递归终止条件，完成递归
+步骤5: 增加**递归终止条件**，完成递归
 ```
 public static void mergeSort(int[] arr, int left, int right) {
     // 剩下一个元素时停止
