@@ -12,8 +12,6 @@
 [归并排序详解（MergeSort）递归和非递归实现](https://www.imooc.com/article/15477)
 
 ### 标准写法（递归版本 自上而下）
-
-
 步骤1: 归并排序的核心，把一个**前半部分和后半部分都有序的数组**切分成两半
 ```
 public static void merge(int[] arr, int left, int middle, int right) {
@@ -159,4 +157,9 @@ public static void mergeSort(int[] arr, int left, int right) {
     // 分割完后合并
     merge(arr, left, middle, right);
 }
+```
+
+标准写法（迭代版本 自下而上）
+步骤1: 
+```
 ```
