@@ -39,3 +39,53 @@ public static void merge(int[] arr, int left, int middle, int right) {
 }
 ```
 
+步骤2: 归并排序的核心，把**两个有序的数组**合并成**一个有序的数组**
+```
+public static void merge(int[] arr, int left, int middle, int right) {
+    // 例：0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+    // leftSize = 5, rightSize = 5
+    // 例：0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+    // leftSize = 6, rightSize = 5
+    // fullSize = leftSize + rightSize = middle - left + 1 + right - middle = right - left + 1
+    // 别忘了 + 1
+    int leftSize = middle - left + 1;
+    int rightSize = right - middle;
+    int[] leftArr = new int[leftSize];
+    int[] rightArr = new int[rightSize];
+
+    for (int i = 0; i < leftSize; i++) {
+        leftArr[i] = arr[i];
+    }
+
+    for (int j = 0; j < rightSize; j++) {
+        rightArr[j] = arr[leftSize + j];
+    }
+
+    // 把两个数组排序，合并成一个数组
+    // 比较方法：从两个数组的头部开始，哪个元素小就先把哪个元素放进去新的数组
+    int i = 0, j = 0, k = 0;
+    int[] newArr = new int[right - left + 1];
+    while (i < leftSize && j < rightSize) {
+        if (leftArr[i] < rightArr[j]) {
+            newArr[k] = leftArr[i];
+            i++;
+        } else {
+            newArr[k] = rightArr[j];
+            j++;
+        }
+        k++;
+    }
+
+    // 两个数组其中一个剩下的元素直接放进去新的数组
+    while (i < leftSize) {
+        newArr[k] = leftArr[i];
+        i++;
+        k++;
+    }
+    while (j < rightSize) {
+        newArr[k] = rightArr[j];
+        j++;
+        k++;
+    }
+}
+```
