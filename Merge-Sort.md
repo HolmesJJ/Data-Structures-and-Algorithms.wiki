@@ -33,13 +33,13 @@ public static void merge(int[] arr, int left, int middle, int right) {
         leftArr[i] = arr[i];
     }
 
-    for (int i = 0; i < rightSize; i++) {
-        rightArr[i] = arr[leftSize + i];
+    for (int j = 0; i < rightSize; j++) {
+        rightArr[j] = arr[leftSize + j];
     }
 }
 ```
 
-步骤2: 归并排序的核心，把**两个有序的数组**合并成**一个有序的数组**
+步骤2: 细节处理
 ```
 public static void merge(int[] arr, int left, int middle, int right) {
     // 例：2, 24, 44, 45, 56, 37, 44, 50, 61, 66
@@ -54,17 +54,50 @@ public static void merge(int[] arr, int left, int middle, int right) {
     int[] leftArr = new int[leftSize];
     int[] rightArr = new int[rightSize];
 
-    for (int i = 0; i < leftSize; i++) {
-        leftArr[i] = arr[i];
+    // 注意用i = left，而不是i = left；用j = middle + 1，而不是j = 0
+    // 是因为我们始终都只是在操作arr这个数组
+    // 用left，middle，right这三个变量来控制arr数组中某一个片段
+    for (int i = left; i <= middle; i++) {
+        leftArr[i - left] = arr[i];
     }
 
-    for (int j = 0; j < rightSize; j++) {
-        rightArr[j] = arr[leftSize + j];
+    for (int j = middle + 1; j <= right; j++) {
+        rightArr[j - middle - 1] = arr[j];
+    }
+}
+```
+
+步骤3: 归并排序的核心，把**两个有序的数组**合并成**一个有序的数组**
+```
+public static void merge(int[] arr, int left, int middle, int right) {
+    // 例：2, 24, 44, 45, 56, 37, 44, 50, 61, 66
+    // leftArr = [2, 24, 44, 45, 56], rightArr = [37, 44, 50, 61, 66]
+    // 例：2, 24, 44, 45, 56, 71, 37, 44, 50, 61, 66
+    // leftSize = [2, 24, 44, 45, 56, 71], rightSize = [37, 44, 50, 61, 66]
+    // fullSize = leftSize + rightSize
+    // = middle - left + 1 + right - middle = right - left + 1
+    // 别忘了 + 1
+    int leftSize = middle - left + 1;
+    int rightSize = right - middle;
+    int[] leftArr = new int[leftSize];
+    int[] rightArr = new int[rightSize];
+
+    // 注意用i = left，而不是i = left；用j = middle + 1，而不是j = 0
+    // 是因为我们始终都只是在操作arr这个数组
+    // 用left，middle，right这三个变量来控制arr数组中某一个片段
+    for (int i = left; i <= middle; i++) {
+        leftArr[i - left] = arr[i];
+    }
+
+    for (int j = middle + 1; j <= right; j++) {
+        rightArr[j - middle - 1] = arr[j];
     }
 
     // 把两个数组排序，合并成一个数组，并更新原数组
     // 比较方法：从两个数组的头部开始，哪个元素小就先把哪个元素放进去新的数组
-    int i = 0, j = 0, k = 0;
+    // 注意这里k不是从0开始，正如前面所说，我们始终都只是在操作arr这个数组中的片段
+    // 未必是从0开始
+    int i = 0, j = 0, k = left;
     while (i < leftSize && j < rightSize) {
         if (leftArr[i] < rightArr[j]) {
             arr[k] = leftArr[i];
@@ -87,5 +120,43 @@ public static void merge(int[] arr, int left, int middle, int right) {
         j++;
         k++;
     }
+}
+```
+
+步骤4: 归并排序的核心，递归思想，通过递归不断切割数组
+```
+public static void mergeSort(int[] arr, int left, int right) {
+    // 例：2, 24, 44, 45, 56, 37, 44, 50, 61, 66
+    // arr[left] = 2
+    // arr[middle] = 56
+    // arr[middle + 1] = 37
+    // arr[right] = 66
+    int middle = left + (right - left) / 2;
+    //把arr进行分割
+    mergeSort(arr, left, middle);
+    mergeSort(arr, middle + 1, right);
+    // 分割完后合并
+    merge(arr, left, middle, right);
+}
+```
+
+步骤5: 增加递归终止条件，完成递归
+```
+public static void mergeSort(int[] arr, int left, int right) {
+    // 剩下一个元素时停止
+    if (left == right) {
+        return;
+    }
+    // 例：2, 24, 44, 45, 56, 37, 44, 50, 61, 66
+    // arr[left] = 2
+    // arr[middle] = 56
+    // arr[middle + 1] = 37
+    // arr[right] = 66
+    int middle = left + (right - left) / 2;
+    //把arr进行分割
+    mergeSort(arr, left, middle);
+    mergeSort(arr, middle + 1, right);
+    // 分割完后合并
+    merge(arr, left, middle, right);
 }
 ```
