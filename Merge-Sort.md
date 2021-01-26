@@ -46,7 +46,7 @@ public static void merge(int[] arr, int left, int middle, int right) {
     // leftArr = [2, 24, 44, 45, 56], rightArr = [37, 44, 50, 61, 66]
     // 例：2, 24, 44, 45, 56, 71, 37, 44, 50, 61, 66
     // leftSize = [2, 24, 44, 45, 56, 71], rightSize = [37, 44, 50, 61, 66]
-    // fullSize = leftSize + rightSize 
+    // fullSize = leftSize + rightSize
     // = middle - left + 1 + right - middle = right - left + 1
     // 别忘了 + 1
     int leftSize = middle - left + 1;
@@ -62,16 +62,15 @@ public static void merge(int[] arr, int left, int middle, int right) {
         rightArr[j] = arr[leftSize + j];
     }
 
-    // 把两个数组排序，合并成一个数组
+    // 把两个数组排序，合并成一个数组，并更新原数组
     // 比较方法：从两个数组的头部开始，哪个元素小就先把哪个元素放进去新的数组
     int i = 0, j = 0, k = 0;
-    int[] newArr = new int[right - left + 1];
     while (i < leftSize && j < rightSize) {
         if (leftArr[i] < rightArr[j]) {
-            newArr[k] = leftArr[i];
+            arr[k] = leftArr[i];
             i++;
         } else {
-            newArr[k] = rightArr[j];
+            arr[k] = rightArr[j];
             j++;
         }
         k++;
@@ -79,12 +78,12 @@ public static void merge(int[] arr, int left, int middle, int right) {
 
     // 两个数组其中一个剩下的元素直接放进去新的数组
     while (i < leftSize) {
-        newArr[k] = leftArr[i];
+        arr[k] = leftArr[i];
         i++;
         k++;
     }
     while (j < rightSize) {
-        newArr[k] = rightArr[j];
+        arr[k] = rightArr[j];
         j++;
         k++;
     }
