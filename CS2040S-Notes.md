@@ -1,6 +1,11 @@
 # CS2040S Notes
 
 <details>
+<summary><strong>常用知识</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Middle">数组的中位数</a>
+</details>
+
+<details>
 <summary><strong>Sort</strong></summary>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Bubble-Sort">Bubble Sort冒泡排序</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Selection-Sort">Selection Sort选择排序</a><br>
