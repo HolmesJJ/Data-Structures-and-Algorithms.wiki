@@ -11,4 +11,30 @@
 [【算法】排序算法之归并排序](https://zhuanlan.zhihu.com/p/124356219)<br>
 [归并排序详解（MergeSort）递归和非递归实现](https://www.imooc.com/article/15477)
 
-### 标准写法
+### 标准写法（递归版本 自上而下）
+
+
+步骤1: 归并排序的核心，把一个数组切分成两半
+```
+public static void merge(int[] arr, int left, int middle, int right) {
+    // 例：0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+    // leftSize = 5, rightSize = 5
+    // 例：0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
+    // leftSize = 6, rightSize = 5
+    // fullSize = leftSize + rightSize = middle - left + 1 + right - middle = right - left + 1
+    // 别忘了 + 1
+    int leftSize = middle - left + 1;
+    int rightSize = right - middle;
+    int[] leftArr = new int[leftSize];
+    int[] rightArr = new int[rightSize];
+
+    for (int i = 0; i < leftSize; i++) {
+        leftArr[i] = arr[i];
+    }
+
+    for (int i = 0; i < rightSize; i++) {
+        rightArr[i] = arr[leftSize + i];
+    }
+}
+```
+
