@@ -11,7 +11,11 @@
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Selection-Sort">Selection Sort选择排序</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Insertion-Sort">Insertion Sort插入排序</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Merge-Sort">Merge Sort归并排序</a><br>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Bucket-sort">Bucket sort桶排序</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Bucket-Sort">Bucket Sort桶排序</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Radix-Sort">Radix Sort基数排序</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Counting-Sort">Counting Sort计数排序</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Heap-Sort">Heap Sort堆排序</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Shells-Sort">Shell's Sort希尔排序</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://blog.csdn.net/sunshinefcx/article/details/90574970">排序算法问题：稳定排序与不稳定排序</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://www.zhihu.com/question/21027517">选择排序和冒泡排序哪个更高效一点</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://blog.csdn.net/yushiyi6453/article/details/76407640">排序算法时间复杂度、空间复杂度、稳定性比较</a><br>
