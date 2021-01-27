@@ -3,3 +3,10 @@
 
 ### 图解
 <img width="788" alt="bubble_sort" src="https://user-images.githubusercontent.com/62185825/105973597-e748d300-60c7-11eb-8d29-948695d16e82.png">
+
+### 详解
+[【排序】图解桶排序](https://blog.csdn.net/qq_27124771/article/details/87651495)
+
+### 要点
+* 桶排序的时间复杂度是 **O(N ∗ (log(N/M) + 1))**，由于 log(N/M) 通常很小，所以可以直接认为是 **O(N)**
+* 桶排序一般不常用
