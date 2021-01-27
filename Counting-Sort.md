@@ -1,5 +1,5 @@
 ### 入门链接
-[马士兵说：计数排序，桶思想的一种](https://www.bilibili.com/video/BV1Wb41157ed)
+[马士兵说：计数排序，桶思想的一种](https://www.bilibili.com/video/BV1Wb41157ed)<br>
 [数据结构排序算法之计数排序演示](https://www.bilibili.com/video/BV1GW411H7Cs)
 
 ### 适用场景
