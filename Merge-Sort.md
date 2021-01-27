@@ -196,3 +196,7 @@ public static void mergeSort(int[] arr) {
     }
 }
 ```
+
+要点
+N个节点完全二叉树的高度：log2N + 1
+既可以升序排序，也可以降序排序，把merge方法中的if中的 `leftArr[i] < rightArr[j]` 改为 `leftArr[i] > rightArr[j]` 即可
