@@ -159,7 +159,33 @@ public static void mergeSort(int[] arr, int left, int right) {
 }
 ```
 
-标准写法（迭代版本 自下而上）
-步骤1: 
+### 标准写法（迭代版本 自下而上）
 ```
+public static void mergeSort(int[] arr) {
+    // len表示归并子数组的长度，1表示，一个一个的归并；
+    // 归并后的长度为2，2表示两个两个的归并，归并后的长度为4，以此类推
+    // 例：43, 56, 98, 31, 33, 13, 65, 13, 1, 87, 65
+    // len = 1：43 | 56 | 98 | 31 | 33 | 13 | 65 | 13 | 1 | 87 | 65
+    // len = 2：43, 56 | 98, 31 | 33, 13 | 65, 13 | 1, 87 | 65
+    // ...
+    int len, start;
+    // len = 2 * len代表两倍增长
+    for (len = 1; len < arr.length; len = 2 * len) {
+        // 按照len的长度归并回arr数组，归并后长度翻倍
+        // start = start + 2 * len代表两倍增长
+        // 例如上面的例子，len = 1时，每归并一次（完成43, 56），
+        // 就往右边移动两格（继续完成98, 31），以此类推
+        for (start = 0; start < arr.length; start = start + 2 * len) {
+            if (start + len - 1 > arr.length - 1) {
+                // 注意一下情况：43, 56, 98, 31 | 33, 13, 65, 13 | 1, 87, 65
+                // 对于最后一组 1, 87, 65
+                // 此时start是8，len是4，超过了长度，所以middle的值和right的值就不能直接 + len
+                merge(arr, start, start + (arr.length - 1 - start) / 2, arr.length - 1);
+            } else {
+                // 此时start + 2 * len - 1已经超过数组长度，right的取值就应该只能去arr.length - 1
+                merge(arr, start, start + len - 1, Math.min(start + 2 * len - 1, arr.length - 1));
+            }
+        }
+    }
+}
 ```
