@@ -2,8 +2,8 @@
 
 <details>
 <summary><strong>常用知识</strong></summary>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Middle">数组的中位数</a>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/T(n)%E9%80%92%E5%BD%92%E5%BC%8F">数组的中位数</a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Middle">数组的中位数</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/T(n)%E9%80%92%E5%BD%92%E5%BC%8F">T(n)递归式</a>
 </details>
 
 <details>
