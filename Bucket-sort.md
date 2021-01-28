@@ -51,7 +51,7 @@ public static void bucketSort(int[] arr) {
 
 ### 要点
 * 桶排序的时间复杂度是<br>
-> **O(N + C)**<br>
+> **&nbsp;&nbsp;&nbsp;O(N + C)**<br>
 > **= O(N) + O(M ∗ (N/M ∗ log(N/M)))**<br>
 > **= O(N ∗ (log(N/M) + 1))**<br>
 * 由于 log(N/M) 通常很小，所以有时可以直接认为是 **O(N)**
