@@ -56,4 +56,7 @@ public static void bucketSort(int[] arr) {
 > **= O(N ∗ (log(N/M) + 1))**<br>
 * 由于 log(N/M) 通常很小，所以有时可以直接认为是 **O(N)**
 * 桶数量M越多，时间效率越高，然而桶数量M越多占用空间也就越大
+
+
+### 适用场景
 * 桶排序一般不常用
