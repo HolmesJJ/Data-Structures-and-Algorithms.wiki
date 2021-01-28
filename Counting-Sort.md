@@ -4,6 +4,9 @@
 ### 图解
 <img width="788" alt="bubble_sort" src="https://user-images.githubusercontent.com/62185825/106114219-496a0c80-618a-11eb-9013-fe65775b2d22.gif">
 
+### 详解
+
+
 ### 要点
 * 无需排序
 * 既可以升序排序，也可以降序排序，把最后的数组反向遍历即可
