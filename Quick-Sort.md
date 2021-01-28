@@ -9,7 +9,8 @@
 [白话经典算法系列之六 快速排序 快速搞定](https://blog.csdn.net/morewindows/article/details/6684558)<br>
 [【数据结构】八大排序之快速排序（递归和非递归方法）](https://blog.csdn.net/alidada_blog/article/details/82724802)<br>
 [快速排序最好，最坏，平均复杂度分析](https://blog.csdn.net/weshjiness/article/details/8660583)<br>
-[快速排序最坏的情况啥时候出现？](https://blog.csdn.net/sinat_36246371/article/details/52829301)
+[快速排序最坏的情况啥时候出现？](https://blog.csdn.net/sinat_36246371/article/details/52829301)<br>
+[马士兵说：分析快速排序的时间复杂度和空间复杂度](https://www.bilibili.com/video/BV1xb411T7dN)
 
 ### 标准写法（左右指针法）
 
