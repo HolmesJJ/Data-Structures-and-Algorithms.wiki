@@ -6,6 +6,10 @@
 <img width="788" alt="bubble_sort" src="https://user-images.githubusercontent.com/62185825/106123266-aff42800-6194-11eb-88e9-6ec711f7d5ad.gif">
 
 ### 详解
-[【数据结构】八大排序之快速排序（递归和非递归方法）](https://blog.csdn.net/alidada_blog/article/details/82724802)
+[【数据结构】八大排序之快速排序（递归和非递归方法）](https://blog.csdn.net/alidada_blog/article/details/82724802)<br>
+[快速排序最坏的情况啥时候出现？](https://blog.csdn.net/sinat_36246371/article/details/52829301)
 
 ### 标准写法（左右指针法）
+
+### 要点
+* 最坏情况有3种，**升序，降序，所有的元素都相同**。若题目规定要排的是**升序**，那**原数组是降序**的情况最坏，因为还要做**交换**的操作；对于**降序**的题目，则**原数组是升序**的情况**最坏**
