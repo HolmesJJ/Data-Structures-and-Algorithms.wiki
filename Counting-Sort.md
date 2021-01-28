@@ -2,7 +2,11 @@
 [马士兵说：计数排序，桶思想的一种](https://www.bilibili.com/video/BV1Wb41157ed)<br>
 
 ### 图解
+<img width="788" alt="bubble_sort" src="https://user-images.githubusercontent.com/62185825/106114219-496a0c80-618a-11eb-9013-fe65775b2d22.gif">
 
+### 要点
+* 无需排序
+* 既可以升序排序，也可以降序排序，把最后的数组反向遍历即可
 
 ### 适用场景
 * 量大但是范围小
