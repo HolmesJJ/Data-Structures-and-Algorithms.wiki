@@ -1,5 +1,5 @@
 ### 入门链接
-[快速排序算法](https://www.bilibili.com/video/BV1at411T75o)
+[快速排序算法](https://www.bilibili.com/video/BV1at411T75o)<br>
 [八分半时间带你了解快速排序（思路讲解加代码展示）](https://www.bilibili.com/video/BV1mE411M7SH)
 
 ### 图解
