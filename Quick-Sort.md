@@ -1,4 +1,6 @@
 ### 入门链接
+[快速排序算法](https://www.bilibili.com/video/BV1at411T75o)
+[八分半时间带你了解快速排序（思路讲解加代码展示）](https://www.bilibili.com/video/BV1mE411M7SH)
 
 ### 图解
 <img width="788" alt="bubble_sort" src="https://user-images.githubusercontent.com/62185825/106123266-aff42800-6194-11eb-88e9-6ec711f7d5ad.gif">
