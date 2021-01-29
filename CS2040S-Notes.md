@@ -29,7 +29,7 @@
 <details>
 <summary><strong>Others</strong></summary>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/labuladong/fucking-algorithm">Fucking Algorithm</a><br>
-<a target="_blank" rel="noopener noreferrer" href="https://visualgo.net/zh">VisuAlgo</a>
+<a target="_blank" rel="noopener noreferrer" href="https://visualgo.net/zh">VisuAlgo</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://oi-wiki.org/">OI Wiki</a>
 </details>
 
