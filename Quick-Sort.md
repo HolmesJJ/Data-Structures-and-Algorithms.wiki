@@ -10,7 +10,8 @@
 [快速排序的三种实现方式以及非递归版本](https://blog.csdn.net/a1414345/article/details/74160831)<br>
 [快速排序最好，最坏，平均复杂度分析](https://blog.csdn.net/weshjiness/article/details/8660583)<br>
 [快速排序最坏的情况啥时候出现？](https://blog.csdn.net/sinat_36246371/article/details/52829301)<br>
-[马士兵说：分析快速排序的时间复杂度和空间复杂度](https://www.bilibili.com/video/BV1xb411T7dN)
+[马士兵说：分析快速排序的时间复杂度和空间复杂度](https://www.bilibili.com/video/BV1xb411T7dN)<br>
+[[数据结构与算法] 排序(三) 平均时间复杂度O(nlogn)](https://blog.csdn.net/qq_25800311/article/details/89288536)
 
 ### 标准写法（左右指针法）
 
