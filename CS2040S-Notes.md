@@ -5,6 +5,7 @@
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Middle">数组的中位数</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/T(n)%E9%80%92%E5%BD%92%E5%BC%8F">T(n)递归式</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://www.zhihu.com/question/34966480">所有的递归算法空间复杂度都是O(n)吗?</a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/%E7%AE%80%E5%8D%95%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B">简单的测试用例</a>
 </details>
 
 <details>
