@@ -86,7 +86,7 @@ public static int partition(int[] arr, int left, int right) {
 }
 ```
 
-// 递归思想，**先对代码分区（分成两个部分）**，再分别进行快速排序
+递归思想，**先对代码分区（分成两个部分）**，再分别进行快速排序
 ```
 public static void quickSort(int[] arr) {
     quickSort(arr, 0, arr.length - 1);
