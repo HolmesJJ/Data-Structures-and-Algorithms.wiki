@@ -164,6 +164,63 @@ public static int partition(int[] arr, int left, int right) {
 }
 ```
 
+**填坑法的partition分区**
+```
+public static int partition3(int[] arr, int left, int right) {
+
+    // pivot的位置可以在开头，也可以在最后，也可以在随机位置
+    // 标准写法是在开头或最后
+    // 注意：pivot在开头的写法和在最后的写法差异较大
+    // 规则是：在下面的while循环中，pivot在开头时，先移动右指针；pivot在最后时，先移动左指针
+
+    // pivot在最后的写法
+    int pivot = arr[right];
+    // 定义两个指针：左指针begin和右指针end，注意end从right开始
+    int begin = left;
+    int end = right;
+
+    // 比pivot小的值都移动到pivot左边
+    // 比pivot大的值都移动到pivot右边
+    while (begin < end) {
+        // 若当前值 <= pivot，左指针向左移动
+        // 移动直到当前值 > pivot时停下
+        // 或begin == end时停下
+        while (begin < end && arr[begin] <= pivot) {
+            begin++;
+        }
+        // 此时当前值 > pivot，把当前值赋值到arr[end]
+        // 把比pivot大的值都往右边移动
+        if (begin < end) {
+            arr[end] = arr[begin];
+        }
+        // 若当前值 > pivot，右指针向右移动
+        // 移动直到当前值 < pivot时停下
+        // 或begin == end时停下
+        while (begin < end && arr[end] >= pivot) {
+            end--;
+        }
+        // 此时当前值 < pivot，把当前值赋值到arr[end]
+        // 把比pivot小的值都往左边移动
+        if (begin < end) {
+            arr[begin] = arr[end];
+        }
+    }
+
+    // pivot在最后的写法
+    // 两种特殊情况
+    // 1. begin一直向右移动，如果begin一直没有找到大于right(pivot)的值，会停在right(pivot)的位置
+    // 此时begin与right(pivot)重合，right(pivot)后面的值都比right(pivot)小，返回right(pivot)前面的元素的位置
+    // 2. end一直向左移动，如果end一直没有找到小于left(pivot)的值，会停在left(begin)的后一个位置
+    // 此时begin与end重合，left(begin)后面的值都比left(begin)大，不需要特殊考虑
+    if (begin != right) {
+        arr[end] = pivot;
+        return end;
+    } else {
+        return end - 1;
+    }
+}
+```
+
 递归思想，**先对代码分区（分成两个部分）**，再分别进行快速排序
 ```
 public static void quickSort(int[] arr) {
