@@ -124,6 +124,7 @@ public static int partition(int[] arr, int left, int right) {
         cur++;
     }
 
+    // pivot在开头的写法
     // 最后当后指针cur移动到right时
     // 此时需要前指针prev的元素和left(pivot)交换
     // 两种特殊情况
@@ -142,6 +143,7 @@ public static int partition(int[] arr, int left, int right) {
     // 返回pivot的位置
     return prev;
 
+    // pivot在最后的写法
     // 最后当后指针cur移动到right(pivot)时
     // 此时需要前指针prev的后一格的元素和right(pivot)交换
     // 两种特殊情况
