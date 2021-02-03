@@ -13,8 +13,14 @@
 [马士兵说：分析快速排序的时间复杂度和空间复杂度](https://www.bilibili.com/video/BV1xb411T7dN)<br>
 [[数据结构与算法] 排序(三) 平均时间复杂度O(nlogn)](https://blog.csdn.net/qq_25800311/article/details/89288536)
 
-### 标准写法（交换左右指针法）
-快速排序的算法核心，**partition（分区）**
+### 标准写法（递归版本）
+* 交换左右指针法
+* 交换前后指针法
+* 填坑法
+
+上面的的3种方法的主要区别在于partition分区时的操作
+
+交换左右指针法的**partition分区**
 ```
 public static int partition(int[] arr, int left, int right) {
 
@@ -83,6 +89,76 @@ public static int partition(int[] arr, int left, int right) {
     // }
     // 返回pivot的位置
     // return begin;
+}
+```
+
+交换前后指针法的**partition分区**
+```
+public static int partition2(int[] arr, int left, int right) {
+
+    // pivot的位置可以在开头，也可以在最后，也可以在随机位置
+    // 标准写法是在开头或最后
+    // pivot在开头的写法
+    int pivot = arr[left];
+    // 定义两个指针：前指针prev和后指针cur，后指针在pivot的位置
+    int prev = left;
+    int cur = left + 1;
+    // pivot在最后的写法
+    // int pivot = arr[right];
+    // 定义两个指针：前指针prev和后指针cur，后指针在left前面，即当前区间外
+    // int prev = left - 1;
+    // int cur = left;
+
+    // 比pivot小的值都移动到pivot左边
+    // 比pivot大的值都移动到pivot右边
+    while (cur < right) {
+        // 后指针cur指向的值小于pivot时
+        if (arr[cur] < pivot) {
+            // 前指针prev前移一格
+            prev++;
+            // 若前指针prev和后指针cur没有重合，则交换前后指针的元素
+            if (prev != cur) {
+                swap(arr, prev, cur);
+            }
+        }
+        cur++;
+    }
+
+    // 最后当后指针cur移动到right时
+    // 此时需要前指针prev的元素和left(pivot)交换
+    // 两种特殊情况
+    // 1. 若此时前指针prev到达right的前一格
+    // 则代表right前面的值都是比right小，若pivot也比right小，则无需交换
+    // 2. 若此时前指针prev的元素的值 <= pivot，则无需交换
+    if (prev == cur - 1) {
+        if (arr[right] < pivot) {
+            swap(arr, left, right);
+        }
+    } else {
+        if (arr[prev] > pivot) {
+            swap(arr, left, prev);
+        }
+    }
+    // 返回pivot的位置
+    return prev;
+
+    // 最后当后指针cur移动到right(pivot)时
+    // 此时需要前指针prev的后一格的元素和right(pivot)交换
+    // 两种特殊情况
+    // 1. 若此时前指针prev到达right(pivot)的前一格
+    // 则代表right(pivot)前面的值都是比right(pivot)小，则无需交换
+    // 2. 若此时前指针prev的后一格的元素的值 <= pivot，则无需交换
+    // prev++;
+    // if (prev == cur) {
+    //     // 返回pivot的位置
+    //     return prev - 1;
+    // } else {
+    //     if (arr[prev] > pivot) {
+    //         swap(arr, prev, right);
+    //     }
+    //     // 返回pivot的位置
+    //     return prev;
+    // }
 }
 ```
 
