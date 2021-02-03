@@ -20,7 +20,7 @@
 
 上面的的3种方法的主要区别在于partition分区时的操作
 
-交换左右指针法的**partition分区**
+**交换左右指针法的partition分区**
 ```
 public static int partition(int[] arr, int left, int right) {
 
@@ -92,7 +92,7 @@ public static int partition(int[] arr, int left, int right) {
 }
 ```
 
-交换前后指针法的**partition分区**
+**交换前后指针法的partition分区**
 ```
 public static int partition2(int[] arr, int left, int right) {
 
