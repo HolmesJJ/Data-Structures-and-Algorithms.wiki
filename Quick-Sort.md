@@ -14,7 +14,7 @@
 [[数据结构与算法] 排序(三) 平均时间复杂度O(nlogn)](https://blog.csdn.net/qq_25800311/article/details/89288536)
 
 ### 标准写法（交换左右指针法）
-partition（分区）是算法核心
+快速排序的算法核心，**partition（分区）**
 ```
 public static int partition(int[] arr, int left, int right) {
 
@@ -86,6 +86,7 @@ public static int partition(int[] arr, int left, int right) {
 }
 ```
 
+// 递归思想，**先对代码分区（分成两个部分）**，再分别进行快速排序
 ```
 public static void quickSort(int[] arr) {
     quickSort(arr, 0, arr.length - 1);
@@ -100,7 +101,7 @@ public static void quickSort(int[] arr, int left, int right) {
 }
 ```
 
-
+交换数组中的两个元素
 ```
 public static void swap(int[] arr, int a, int b) {
     int temp = arr[a];
