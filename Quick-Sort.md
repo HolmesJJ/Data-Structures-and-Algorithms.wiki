@@ -14,8 +14,99 @@
 [[数据结构与算法] 排序(三) 平均时间复杂度O(nlogn)](https://blog.csdn.net/qq_25800311/article/details/89288536)
 
 ### 标准写法（交换左右指针法）
+partition（分区）是算法核心
+```
+public static int partition(int[] arr, int left, int right) {
+
+    // pivot的位置可以在开头，也可以在最后，也可以在随机位置
+    // 标准写法是在开头或最后
+    // pivot在开头的写法
+    int pivot = arr[left];
+    // 定义两个指针：左指针begin和右指针end，左指针在pivot后面
+    int begin = left + 1;
+    int end = right;
+    // pivot在最后的写法
+    // int pivot = arr[right];
+    // 定义两个指针：左指针begin和右指针end，右指针在pivot前面
+    // int begin = left;
+    // int end = right - 1;
+
+    // 比pivot小的值都移动到pivot左边
+    // 比pivot大的值都移动到pivot右边
+    while (begin < end) {
+        // 若当前值 <= pivot，左指针向左移动
+        // 移动直到当前值 > pivot时停下
+        // 或begin == end时停下
+        while (begin < end && arr[begin] <= pivot) {
+            begin++;
+        }
+        // 若当前值 > pivot，右指针向右移动
+        // 移动直到当前值 < pivot时停下
+        // 或begin == end时停下
+        while (begin < end && arr[end] >= pivot) {
+            end--;
+        }
+        // begin == end时不交换
+        if (begin < end) {
+            swap(arr, begin, end);
+        }
+    }
+
+    // 最后需要把指针的位置的值和 begin与end重合后的位置 的位置的值交换
+    // pivot在开头的写法
+    // 两种特殊情况
+    // 1. begin一直向右移动，如果begin一直没有找到大于left(pivot)的值，会停在end(right)的位置
+    // 此时begin与end重合，left(pivot)后面的值都比left(pivot)小
+    // 2. end一直向左移动，如果end一直没有找到小于left(pivot)的值，会停在left(pivot)的后一个位置
+    // 此时begin与end重合，left(pivot)后面的值都比left(pivot)大
+    // 除去两种特殊情况，执行下面代码
+    if (left != end - 1 && right != end) {
+        swap(arr, left, end - 1);
+    } else {
+        // 对于两种特殊情况，left(pivot)和end交换
+        if (pivot > arr[end]) {
+            swap(arr, left, end);
+        }
+    }
+    // 返回pivot的位置
+    return end - 1;
+
+    // pivot在最后的写法
+    // 两种特殊情况
+    // 1. begin一直向右移动，如果begin一直没有找到大于right(pivot)的值，会停在right(pivot)的前一个位置
+    // 此时begin与end重合，right(pivot)前面的值都比right(pivot)小
+    // 2. end一直向左移动，如果end一直没有找到小于right(pivot)的值，会停在begin(left)的位置
+    // 此时begin与end重合，right(pivot)后面的值都比right(pivot)大
+    // 除去两种特殊情况（2无影响），执行下面代码
+    // if (arr[begin] > arr[right]) {
+    //     swap(arr, begin, right);
+    // }
+    // 返回pivot的位置
+    // return begin;
+}
 ```
 
+```
+public static void quickSort(int[] arr) {
+    quickSort(arr, 0, arr.length - 1);
+}
+
+public static void quickSort(int[] arr, int left, int right) {
+    if (left < right) {
+        int pivot = partition(arr, left, right);
+        quickSort(arr, left, pivot);
+        quickSort(arr, pivot + 1, right);
+    }
+}
+```
+
+
+```
+public static void swap(int[] arr, int a, int b) {
+    int temp = arr[a];
+    arr[a] = arr[b];
+    arr[b] = temp;
+}
 ```
 
 ### 要点
