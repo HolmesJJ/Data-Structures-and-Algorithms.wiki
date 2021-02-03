@@ -31,6 +31,7 @@ public static int partition(int[] arr, int left, int right) {
     // int begin = left;
     // int end = right - 1;
 
+    // 比pivot小的值都移动到pivot左边
     // 比pivot大的值都移动到pivot右边
     while (begin < end) {
         // 若当前值 <= pivot，左指针向左移动
