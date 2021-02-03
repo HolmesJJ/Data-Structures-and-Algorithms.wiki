@@ -94,7 +94,7 @@ public static int partition(int[] arr, int left, int right) {
 
 **交换前后指针法的partition分区**
 ```
-public static int partition2(int[] arr, int left, int right) {
+public static int partition(int[] arr, int left, int right) {
 
     // pivot的位置可以在开头，也可以在最后，也可以在随机位置
     // 标准写法是在开头或最后
