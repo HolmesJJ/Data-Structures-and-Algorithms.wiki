@@ -309,6 +309,42 @@ public static void quickSort(int[] arr, int left, int right) {
 }
 ```
 
+### 标准写法（非递归版本）
+```
+// 采用非递归的方法，首先要想到栈的使用，通过阅读递归调用部分的代码，思考如何用栈来代替。
+// 递归调用的核心代码是 pivot = partition(a, low, high); 每次循环都必须包含这句核心代码，
+// 可以想到，如果要对该行代码实现循环，只能对low和high采取操作，所以我们在栈中压入low和high，
+// 每个循环弹出一对low和high，用于核心代码的实现，当栈空后就说明没有需要排序的部分了，结束循环。
+private static void quickSort3(int[] arr, int left, int right) {
+
+    if (left >= right) {
+        return;
+    }
+    Stack<Integer> s = new Stack<>();
+    s.push(left);
+    s.push(right);
+
+    // 类似于递归的操作
+    while(!s.isEmpty()) {
+        // 注意pop的顺序，先end再begin
+        int end = s.pop();
+        int begin = s.pop();
+        int pivot = partition(arr, begin, end);
+        // 若pivot在begin和end之间
+        // begin和pivot之间的部分需要排序
+        if (pivot > begin) {
+            s.push(begin);
+            s.push(pivot);
+        }
+        // pivot和end之间的部分需要排序
+        if(pivot + 1 < end) {
+            s.push(pivot + 1);
+            s.push(end);
+        }
+    }
+}
+```
+
 ### 要点
 * 最坏情况有3种，**升序，降序，所有的元素都相同**。若题目规定要排的是**升序**，那**原数组是降序**的情况**最坏** **O(n^2)**，因为还要做**交换**的操作；对于**降序**的题目，则**原数组是升序**的情况**最坏** **O(n^2)**
 * **递归版**的**平均空间复杂度**是 **O(logn)**，**最差空间复杂度**是 **O(n)**，空间复杂度就是递归的深度，递归的时候使用的栈空间；**非递归版**的空间复杂度是 **O(1)**
