@@ -312,3 +312,4 @@ public static void quickSort(int[] arr, int left, int right) {
 ### 要点
 * 最坏情况有3种，**升序，降序，所有的元素都相同**。若题目规定要排的是**升序**，那**原数组是降序**的情况**最坏** **O(n^2)**，因为还要做**交换**的操作；对于**降序**的题目，则**原数组是升序**的情况**最坏** **O(n^2)**
 * **递归版**的**平均空间复杂度**是 **O(logn)**，**最差空间复杂度**是 **O(n)**，空间复杂度就是递归的深度，递归的时候使用的栈空间；**非递归版**的空间复杂度是 **O(1)**
+* 既可以升序排序，也可以降序排序，例如把partition方法中的if中的 `arr[begin] <= pivot` 改为 `arr[begin] >= pivot`，`arr[end] >= pivot` 改为 `arr[end] <= pivot`，`pivot > arr[end]` 改为 `pivot < arr[end]` 即可
