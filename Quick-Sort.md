@@ -11,7 +11,8 @@
 [快速排序最好，最坏，平均复杂度分析](https://blog.csdn.net/weshjiness/article/details/8660583)<br>
 [快速排序最坏的情况啥时候出现？](https://blog.csdn.net/sinat_36246371/article/details/52829301)<br>
 [马士兵说：分析快速排序的时间复杂度和空间复杂度](https://www.bilibili.com/video/BV1xb411T7dN)<br>
-[[数据结构与算法] 排序(三) 平均时间复杂度O(nlogn)](https://blog.csdn.net/qq_25800311/article/details/89288536)
+[[数据结构与算法] 排序(三) 平均时间复杂度O(nlogn)](https://blog.csdn.net/qq_25800311/article/details/89288536)<br>
+[14.7 快速排序](https://www.kancloud.cn/maliming/leetcode/740422)
 
 ### 标准写法（递归版本）
 * 交换左右指针法
@@ -221,6 +222,21 @@ public static int partition(int[] arr, int left, int right) {
 }
 ```
 
+递归思想，**先对代码分区（分成两个部分）**，再分别进行快速排序
+```
+public static void quickSort(int[] arr) {
+    quickSort(arr, 0, arr.length - 1);
+}
+
+public static void quickSort(int[] arr, int left, int right) {
+    if (left < right) {
+        int pivot = partition(arr, left, right);
+        quickSort(arr, left, pivot);
+        quickSort(arr, pivot + 1, right);
+    }
+}
+```
+
 **快速排序的优化以及各种版本及来由**
 
 根据直观含义得到普通快速排序：从左到右或从右到左的单向扫描。设立两个区：小于区，大于等于区
@@ -249,21 +265,7 @@ public static int partition(int[] arr, int left, int right) {
 
 问题2的改进代码
 ```
-```
 
-递归思想，**先对代码分区（分成两个部分）**，再分别进行快速排序
-```
-public static void quickSort(int[] arr) {
-    quickSort(arr, 0, arr.length - 1);
-}
-
-public static void quickSort(int[] arr, int left, int right) {
-    if (left < right) {
-        int pivot = partition(arr, left, right);
-        quickSort(arr, left, pivot);
-        quickSort(arr, pivot + 1, right);
-    }
-}
 ```
 
 交换数组中的两个元素
