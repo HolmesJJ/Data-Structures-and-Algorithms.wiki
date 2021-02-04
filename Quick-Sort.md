@@ -237,6 +237,15 @@ public static void quickSort(int[] arr, int left, int right) {
 }
 ```
 
+交换数组中的两个元素
+```
+public static void swap(int[] arr, int a, int b) {
+    int temp = arr[a];
+    arr[a] = arr[b];
+    arr[b] = temp;
+}
+```
+
 **快速排序的优化以及各种版本及来由**
 
 根据直观含义得到普通快速排序：从左到右或从右到左的单向扫描。设立两个区：小于区，大于等于区
@@ -265,15 +274,38 @@ public static int partition(int[] arr, int left, int right) {
 
 问题2的改进代码
 ```
+// 三路快排中partition需要确定两个位置，一个是pivot区间的开始位置，一个是pivot区间的结束位置
+// 因此partition方法无法直接这是返回值，只能把partition写在quickSort方法中
+public static void quickSort(int[] arr, int left, int right) {
 
-```
+    if (left >= right) {
+        return;
+    }
 
-交换数组中的两个元素
-```
-public static void swap(int[] arr, int a, int b) {
-    int temp = arr[a];
-    arr[a] = arr[b];
-    arr[b] = temp;
+    // pivot的位置可以在开头，也可以在最后，也可以在随机位置
+    // 标准写法是在开头或最后
+    // pivot在开头的写法
+    int pivot = arr[left];
+    // 定义三个指针，左指针begin和右指针end，左指针在pivot后面，begin和i之间的距离就是pivot的数量
+    int begin = left;
+    int end = right;
+    int i = begin + 1;
+
+    while (i <= end) {
+        if (arr[i] > pivot) {
+            swap(arr, i, end);
+            end--;
+        } else if (arr[i] < pivot) {
+            swap(arr, i, begin);
+            i++;
+            begin++;
+        } else {
+            i++;
+        }
+    }
+
+    quickSort(arr, left, begin - 1);
+    quickSort(arr, end + 1, right);
 }
 ```
 
