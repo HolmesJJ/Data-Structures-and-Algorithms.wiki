@@ -166,7 +166,7 @@ public static int partition(int[] arr, int left, int right) {
 
 **填坑法的partition分区**
 ```
-public static int partition3(int[] arr, int left, int right) {
+public static int partition(int[] arr, int left, int right) {
 
     // pivot的位置可以在开头，也可以在最后，也可以在随机位置
     // 标准写法是在开头或最后
@@ -233,8 +233,22 @@ public static int partition3(int[] arr, int left, int right) {
     * 改进为**双路快排**： 从两端向中间挺近，设立两个区：小于等于区，大于等于区（上面的几个写法都是属于**双路快排**，从while循环中`arr[begin] <= pivot`和`arr[end] >= pivot`可以看出，等于pivot的数在两边均有分布，避免集中在一边，从而克服了不平衡问题）
     * 改进为**三路快排**： 从两端向中间挺近，设立三个区：小与区，等于区，大于区
 
+问题1的改进代码
+```
+public static int partition(int[] arr, int left, int right) {
+
+    // 在开头加入以下代码产生随机pivot，把得到的pivot和数组的开头或最后的元素交换
+    Random rand = new Random();
+    int interval = right - left + 1;
+    int randPivotIndex = rand.nextInt(interval) + left;
+    swap(arr, randPivotIndex, left);
+
+    // 下面代码不用改动...
+}
 ```
 
+问题2的改进代码
+```
 ```
 
 递归思想，**先对代码分区（分成两个部分）**，再分别进行快速排序
