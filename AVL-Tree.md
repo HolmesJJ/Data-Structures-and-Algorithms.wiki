@@ -4,3 +4,8 @@
 [平衡二叉排序树|AVL树-从入门到入土](https://www.bilibili.com/video/BV1e4411x7rZ)<br>
 [二叉平衡树AVL平衡调整数据结构](https://www.bilibili.com/video/BV1xE411h7dd)<br>
 [平衡二叉树（AVL树） 调整 大一统 极简方法讲解](https://www.bilibili.com/video/BV13J411v73t)
+
+详解
+https://zhuanlan.zhihu.com/p/56066942
+
+### 标准写法
