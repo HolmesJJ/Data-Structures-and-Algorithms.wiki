@@ -30,6 +30,11 @@
 </details>
 
 <details>
+<summary><strong>Tree</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/labuladong/Binary-Sort-Tree">Binary Sort Tree</a>
+</details>
+
+<details>
 <summary><strong>Others</strong></summary>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/labuladong/fucking-algorithm">Fucking Algorithm</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://visualgo.net/zh">VisuAlgo</a><br>
