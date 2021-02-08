@@ -31,7 +31,7 @@
 
 <details>
 <summary><strong>Tree</strong></summary>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/labuladong/Binary-Sort-Tree">Binary Sort Tree</a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/Binary-Sort-Tree">Binary Sort Tree</a>
 </details>
 
 <details>
