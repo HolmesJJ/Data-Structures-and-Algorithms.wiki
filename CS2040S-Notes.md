@@ -44,7 +44,7 @@
 
 <details>
 <summary><strong>Tutorial</strong></summary>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Tutorial-3">Tutorial 1</a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Tutorial-3">Tutorial 3</a>
 </details>
 
 <details>
