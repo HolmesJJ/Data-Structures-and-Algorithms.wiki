@@ -11,7 +11,8 @@
 [【算法】排序算法之归并排序](https://zhuanlan.zhihu.com/p/124356219)<br>
 [归并排序详解（MergeSort）递归和非递归实现](https://www.imooc.com/article/15477)<br>
 [归并排序时间复杂度过程分析](https://blog.csdn.net/qq_32534441/article/details/95098059)<br>
-[[数据结构与算法] 排序(三) 平均时间复杂度O(nlogn)](https://blog.csdn.net/qq_25800311/article/details/89288536)
+[[数据结构与算法] 排序(三) 平均时间复杂度O(nlogn)](https://blog.csdn.net/qq_25800311/article/details/89288536)<br>
+[归并排序的空间复杂度为什么是O（n）？快速排序的空间复杂度为什么是O（log2n）？](https://blog.csdn.net/taotao12312/article/details/69664351)
 
 ### 标准写法（递归版本 自上而下）
 步骤1: 归并排序的核心，把一个**前半部分和后半部分都有序的数组**切分成两半
