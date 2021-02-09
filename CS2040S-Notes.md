@@ -43,6 +43,11 @@
 </details>
 
 <details>
+<summary><strong>Tutorial</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Tutorial-3">Tutorial 1</a>
+</details>
+
+<details>
 <summary><strong>Recitation</strong></summary>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Recitation-1">Recitation 1</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Recitation-3">Recitation 3</a>
