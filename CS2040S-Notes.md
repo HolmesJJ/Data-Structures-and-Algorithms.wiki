@@ -32,6 +32,7 @@
 
 <details>
 <summary><strong>Tree</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Binary-Tree">Binary Tree</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Binary-Sort-Tree">Binary Sort Tree</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/AVL-Tree">AVL Tree</a>
 </details>
