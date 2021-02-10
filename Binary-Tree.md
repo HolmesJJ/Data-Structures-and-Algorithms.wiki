@@ -85,3 +85,37 @@ public interface Tree<T> {
     void clear();
 }
 ```
+
+步骤2: 定义Binary Tree的结点Note
+```
+public class BinaryNode<T> {
+
+    // 左子结点
+    public BinaryNode<T> left;
+
+    // 右子结点
+    public BinaryNode<T> right;
+
+    public T data;
+
+    // 定义一个结点，包括值和它的左右子结点
+    public BinaryNode(T data, BinaryNode<T> left, BinaryNode<T> right) {
+        this.data = data;
+        this.left = left;
+        this.right = right;
+    }
+
+    // 定义一个没有左右子结点的结点
+    public BinaryNode(T data) {
+        this(data, null, null);
+    }
+
+    /**
+     * 判断是否为叶子结点
+     * @return
+     */
+    public boolean isLeaf() {
+        return this.left == null && this.right == null;
+    }
+}
+```
