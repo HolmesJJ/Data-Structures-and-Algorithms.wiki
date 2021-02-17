@@ -2,3 +2,12 @@ Trees are a good way to store, summarize, and search dynamic data.
 
 B-trees are at the heart of every database!
 
+Many problems require storing additional data in a standard data structure.
+
+Useful for summarizing and processing data
+
+Basic methodology:
+1. Choose underlying data structure (tree, hash table, linked list, stack, etc.)
+2. Determine additional info needed.
+3. Modify data structure to maintain additional info when the structure changes. (subject to insert/delete/etc.)
+4. Develop new operations.
