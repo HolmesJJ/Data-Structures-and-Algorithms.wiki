@@ -2,8 +2,8 @@
 [符号表（Symbol Tables）](https://www.cnblogs.com/programnote/p/4729467.html)
 
 ### 详解
-[《 常见算法与数据结构》符号表ST（1）——基本介绍](https://blog.csdn.net/hk2291976/article/details/51406050)<br>
-[ 常见算法与数据结构》符号表ST（2）——初等实现分析和有序符号表](https://blog.csdn.net/hk2291976/article/details/51406756)
+[《常见算法与数据结构》符号表ST（1）——基本介绍](https://blog.csdn.net/hk2291976/article/details/51406050)<br>
+[《常见算法与数据结构》符号表ST（2）——初等实现分析和有序符号表](https://blog.csdn.net/hk2291976/article/details/51406756)
 
 ### 要点
 1. 符号表无前驱predecessor后继successor查询
