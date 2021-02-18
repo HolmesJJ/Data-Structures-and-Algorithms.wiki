@@ -62,3 +62,8 @@
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Recitation-1">Recitation 1</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Recitation-3">Recitation 3</a>
 </details>
+
+<details>
+<summary><strong>Puzzles</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://www.zhihu.com/question/35950050">100人坐飞机，第一个乘客在座位中随便选一个坐下，第100人正确坐到自己坐位的概率是？</a>
+</details>
