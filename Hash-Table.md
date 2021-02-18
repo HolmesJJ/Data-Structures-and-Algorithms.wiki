@@ -1,5 +1,6 @@
 ### 入门链接
 [5分钟学会最经典的数据结构哈希表](https://www.bilibili.com/video/BV1cX4y1K7Tk)<br>
+[带你快速理解 哈希表（散列表）的运作原理](https://www.bilibili.com/video/BV1MC4y1p7rP)<br>
 
 ### 详解
 [Hash时取模一定要模质数吗](https://www.zhihu.com/question/20806796)<br>
