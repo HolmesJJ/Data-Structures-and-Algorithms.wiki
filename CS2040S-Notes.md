@@ -40,6 +40,7 @@
 
 <details>
 <summary><strong>Hash</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Symbol-Table">Symbol Table</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Hash-Table">Hash Table</a>
 </details>
 
