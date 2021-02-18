@@ -39,6 +39,11 @@
 </details>
 
 <details>
+<summary><strong>Hash</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Hash-Table">Hash Table</a>
+</details>
+
+<details>
 <summary><strong>Others</strong></summary>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/labuladong/fucking-algorithm">Fucking Algorithm</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://visualgo.net/zh">VisuAlgo</a><br>
