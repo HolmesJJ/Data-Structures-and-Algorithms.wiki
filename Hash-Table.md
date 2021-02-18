@@ -8,6 +8,7 @@
 <img width="788" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/108407331-92c7ec00-725e-11eb-9713-80522cc4b04a.png">
 
 ### 详解
+[数据结构 Hash表（哈希表）](https://blog.csdn.net/u011109881/article/details/80379505)<br>
 [Hash时取模一定要模质数吗](https://www.zhihu.com/question/20806796)<br>
 [哈希表中数组的容量为什么是质数](https://blog.csdn.net/Mark2When/article/details/71076416)<br>
 
