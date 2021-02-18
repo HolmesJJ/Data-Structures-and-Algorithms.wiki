@@ -6,4 +6,5 @@
 [《常见算法与数据结构》符号表ST（2）——初等实现分析和有序符号表](https://blog.csdn.net/hk2291976/article/details/51406756)
 
 ### 要点
-1. 符号表无前驱predecessor后继successor查询
+1. 注意符号表不像二叉树，无前驱predecessor后继successor查询
+2. 用AVL树实现符号表，查询的时间复杂度是**O(logn)**，插入的时间复杂度是**O(logn)**
