@@ -7,3 +7,11 @@
 ### 详解
 [Hash时取模一定要模质数吗](https://www.zhihu.com/question/20806796)<br>
 [哈希表中数组的容量为什么是质数](https://blog.csdn.net/Mark2When/article/details/71076416)<br>
+
+### Java中HashMap和TreeMap
+[TreeMap和HashMap的区别](https://blog.csdn.net/qq_41672180/article/details/97122462)<br>
+[HashMap与TreeMap的应用与区别](https://blog.csdn.net/IT_ZJYANG/article/details/51867143)<br>
+[HashMap和TreeMap区别详解以及底层实现](https://blog.csdn.net/xlgen157387/article/details/47907721)
+
+### 要点
+1. 哈希表是符号表的一种
