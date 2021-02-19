@@ -9,6 +9,7 @@
 
 ### 详解
 [数据结构 Hash表（哈希表）](https://blog.csdn.net/u011109881/article/details/80379505)<br>
+[哈希表（散列表）原理详解](https://blog.csdn.net/duan19920101/article/details/51579136/)<br>
 [散列表（哈希表）及其存储结构和特点详解](http://data.biancheng.net/view/107.html)<br>
 [Hash时取模一定要模质数吗](https://www.zhihu.com/question/20806796)<br>
 [哈希表中数组的容量为什么是质数](https://blog.csdn.net/Mark2When/article/details/71076416)
