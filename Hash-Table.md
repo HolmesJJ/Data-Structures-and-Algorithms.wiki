@@ -16,6 +16,9 @@
 [Hash时取模一定要模质数吗](https://www.zhihu.com/question/20806796)<br>
 [哈希表中数组的容量为什么是质数](https://blog.csdn.net/Mark2When/article/details/71076416)
 
+### 标准写法
+
+
 ### Java中HashMap和TreeMap
 
 * HashMap和TreeMap的method都很像，均属于Java集合Map，**但是HashMap没有与顺序相关的method**
