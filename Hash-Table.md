@@ -17,9 +17,38 @@
 [哈希表中数组的容量为什么是质数](https://blog.csdn.net/Mark2When/article/details/71076416)
 
 ### Java中HashMap和TreeMap
+
+HashMap和TreeMap的method都很像，**但是HashMap没有与顺序相关的method**
+
+| HashMap | TreeMap |
+| :----: | :----: |
+| containsKey | containsKey |
+| containsValue | containsValue |
+| entrySet | entrySet |
+| get | get |
+| isEmpty | isEmpty |
+| keySet | keySet |
+| put | put |
+| putAll | putAll |
+| remove | remove |
+| values | values |
+|| ceilingEntry |
+|| ceilingKey |
+|| descendingKeySet |
+|| firstEntry |
+|| firstKey |
+|| floorEntry |
+|| floorKey |
+|| headMap |
+|| higherEntry |
+|| higherKey |
+|| ...(and more) |
+
 [TreeMap和HashMap的区别](https://blog.csdn.net/qq_41672180/article/details/97122462)<br>
 [HashMap与TreeMap的应用与区别](https://blog.csdn.net/IT_ZJYANG/article/details/51867143)<br>
-[HashMap和TreeMap区别详解以及底层实现](https://blog.csdn.net/xlgen157387/article/details/47907721)
+[HashMap和TreeMap区别详解以及底层实现](https://blog.csdn.net/xlgen157387/article/details/47907721)<br>
+[Java TreeMap](http://www.yiidian.com/java-collection/java-treemap.html)<br>
+[Java HashMap](http://www.yiidian.com/java-collection/java-hashmap.html)
 
 ### 要点
 1. **哈希表是符号表的一种**
