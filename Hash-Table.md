@@ -4,13 +4,15 @@
 [9-4 哈希表](https://www.bilibili.com/video/BV11W41187eR)<br>
 [哈希表HashMap【数据结构和算法入门6】](https://www.bilibili.com/video/BV1si4y1b7Rs)
 
-### 图解（拉链法）
-<img width="788" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/108407331-92c7ec00-725e-11eb-9713-80522cc4b04a.png">
+### 图解（拉链法Chaining 和 开放寻址法Open Addressing）
+<img width="788" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/108453034-95e5cb00-72a4-11eb-924e-8b0edad6674a.jpg"><br>
+<img width="788" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/108452937-66cf5980-72a4-11eb-8507-014029252731.jpg">
 
 ### 详解
 [数据结构 Hash表（哈希表）](https://blog.csdn.net/u011109881/article/details/80379505)<br>
 [哈希表（散列表）原理详解](https://blog.csdn.net/duan19920101/article/details/51579136/)<br>
 [散列表（哈希表）及其存储结构和特点详解](http://data.biancheng.net/view/107.html)<br>
+[互联网公司面试经——你不得不知道的哈希表](https://www.cnblogs.com/hunternet/p/11324945.html)<br>
 [Hash时取模一定要模质数吗](https://www.zhihu.com/question/20806796)<br>
 [哈希表中数组的容量为什么是质数](https://blog.csdn.net/Mark2When/article/details/71076416)
 
