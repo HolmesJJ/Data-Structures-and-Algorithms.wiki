@@ -17,9 +17,11 @@
 [哈希表中数组的容量为什么是质数](https://blog.csdn.net/Mark2When/article/details/71076416)
 
 ### Java中HashMap和TreeMap
+
 * HashMap和TreeMap的method都很像，**但是HashMap没有与顺序相关的method**
 * Map<Key, Value>中所有的键值对的类型都是一致，例如Map<Integer, String>代表全部的key都是Integer，全部的value都是String
 * 所有的key都不重复，若存在键值对key=1 value="abc"，若再插入key=1 value="def"，原来的值abc就会被覆盖
+
 | HashMap | TreeMap |
 | :----: | :----: |
 | containsKey | containsKey |
