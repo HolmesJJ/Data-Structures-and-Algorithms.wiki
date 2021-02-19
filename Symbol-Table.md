@@ -13,4 +13,4 @@
 ### 适用场景
 [单词拼写检查 Spelling correction (key=misspelled word, data=word)](https://blog.csdn.net/qq_25800311/article/details/89503224)<br>
 [编译器 Scheme interpreter (key=variable, data=value)](http://reader.epubee.com/books/mobile/d3/d30e639f88d012367643359ff443b16e/text00106.html)<br>
-[负载均衡 Web server](https://www.yisu.com/zixun/145668.html)
+[负载均衡 Web server (key=ip address, data = connection handler)](https://www.yisu.com/zixun/145668.html)
