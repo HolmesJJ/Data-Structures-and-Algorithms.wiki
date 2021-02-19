@@ -13,4 +13,12 @@
 ### 适用场景
 [单词拼写检查 Spelling correction (key=misspelled word, data=word)](https://blog.csdn.net/qq_25800311/article/details/89503224)<br>
 [编译器 Scheme interpreter (key=variable, data=value)](http://reader.epubee.com/books/mobile/d3/d30e639f88d012367643359ff443b16e/text00106.html)<br>
-[负载均衡 Web server (key=ip address, data = connection handler)](https://www.yisu.com/zixun/145668.html)
+[负载均衡 Web server (key=ip address, data=connection handler)](https://www.yisu.com/zixun/145668.html)
+
+#### 飞行员时间表 Pilot Scheduling
+1. 检查在时间t安排是否可行 O(1)
+2. 查找飞行员p的时间表
+    * **非常适合符号表！**
+    * 插入新飞行员 O(1)
+    * 可以搜索（和更新）现有飞行员 O(1)
+    * 列出所有飞行员 O(n)
