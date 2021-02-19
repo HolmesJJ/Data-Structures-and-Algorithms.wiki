@@ -9,7 +9,11 @@
 1. 注意符号表不像二叉树，无前驱predecessor后继successor查询
 2. 符号表的搜索**不是基于比较的**
 3. **只有search/insert/delete**
-2. 用AVL树实现符号表，查询的时间复杂度是**O(logn)**，插入的时间复杂度是**O(logn)**
+4. 用AVL树实现符号表，查询的时间复杂度是**O(logn)**，插入的时间复杂度是**O(logn)**
+5. **用符号表排序 O(n^2)**
+    1. 将每个值插入符号表 O(n)
+    2. 搜索最小值 O(n)
+    3. 重复：找后继successor，即下一个最小值
 
 ### 适用场景
 [单词拼写检查 Spelling correction (key=misspelled word, data=word)](https://blog.csdn.net/qq_25800311/article/details/89503224)<br>
