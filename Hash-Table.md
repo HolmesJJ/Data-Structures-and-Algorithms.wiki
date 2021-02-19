@@ -18,7 +18,7 @@
 
 ### Java中HashMap和TreeMap
 
-* HashMap和TreeMap的method都很像，**但是HashMap没有与顺序相关的method**
+* HashMap和TreeMap的method都很像，均属于Java集合Map，**但是HashMap没有与顺序相关的method**
 * Map<Key, Value>中所有的键值对的类型都是一致，例如Map<Integer, String>代表全部的key都是Integer，全部的value都是String
 * 所有的key都不重复，若存在键值对key=1 value="abc"，若再插入key=1 value="def"，原来的值abc就会被覆盖
 
