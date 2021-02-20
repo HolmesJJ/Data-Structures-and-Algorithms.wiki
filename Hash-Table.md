@@ -16,8 +16,199 @@
 [Hash时取模一定要模质数吗](https://www.zhihu.com/question/20806796)<br>
 [哈希表中数组的容量为什么是质数](https://blog.csdn.net/Mark2When/article/details/71076416)
 
-### 标准写法
+### 标准写法（简易版拉链法HashMap）
+步骤1: 哈希结点HashNode
+```
+// 一个HashNode包括一对key和value
+public class HashNode<K, V> {
 
+    private final K key;
+    private V value;
+
+    // 这里使用拉链法，需要使用LinkedList记录下一个结点
+    private HashNode<K, V> next;
+
+    public HashNode(K key, V value) {
+        this.key = key;
+        this.value = value;
+    }
+
+    public K getKey() {
+        return key;
+    }
+
+    public V getValue() {
+        return value;
+    }
+
+    public void setValue(V value) {
+        this.value = value;
+    }
+
+    public HashNode<K, V> getNext() {
+        return next;
+    }
+
+    public void setNext(HashNode<K, V> next) {
+        this.next = next;
+    }
+}
+```
+
+步骤2: HashMap **add(), get(), remove()**
+```
+public class HashMap<K, V> {
+
+    // 定义哈希表扩容的临界值，需要根据实际情况调整
+    private final static double CRISIS = 0.7;
+
+    // 定义哈希表的桶数组
+    private ArrayList<HashNode<K, V>> bucketArray;
+    // 定义哈希表的桶的数量
+    private int numBuckets;
+    // 定义哈希结点HashNode的数量
+    private int size;
+
+    public HashMap() {
+        bucketArray = new ArrayList<>();
+        // 初始化桶的数量，需要根据实际情况调整
+        // 不能设置太小，否则哈希表会一直进行扩容的操作，性能下降
+        // 不能设置太大，否则会浪费内存空间
+        numBuckets = 10;
+        // 初始化哈希结点的数量为0
+        size = 0;
+        // 初始化桶的值
+        for (int i = 0; i < numBuckets; i++) {
+            bucketArray.add(null);
+        }
+    }
+
+    // 根据获取到的key，计算这个key的哈希值
+    // 这里的大前提是假设hashCode是唯一的，应该寻找更好的方法给不同的key计算唯一值
+    // 使用取模的操作计算这个key应该在哈希表的哪个桶里
+    private int getBucketIndex(K key) {
+        int hashCode = key.hashCode();
+        return hashCode % numBuckets;
+    }
+
+    // 添加一个键值对
+    public void add(K key, V value) {
+        // 获取哪个桶
+        int bucketIndex = getBucketIndex(key);
+        // 获取当前的这个桶的第一个哈希结点HashNode
+        HashNode<K, V> head = bucketArray.get(bucketIndex);
+        // 遍历这个链中的全部HashNode，看看是否有相同的key
+        // 这里的大前提是假设hashCode是唯一的，应该寻找更好的方法给不同的key计算唯一值
+        // 若有，替换这个key的值为新的值
+        while (head != null) {
+            // 比较两个key用hashCode比较
+            if (head.getKey().hashCode() == key.hashCode()) {
+                head.setValue(value);
+                return;
+            }
+            head = head.getNext();
+        }
+        // 若无，把新的值插入该链的头部（头插法）
+        head = bucketArray.get(bucketIndex);
+        HashNode<K, V> newHashNode = new HashNode<>(key, value);
+        newHashNode.setNext(head);
+        bucketArray.set(bucketIndex, newHashNode);
+        // 哈希结点+1
+        size++;
+        // 判断当前的哈希结点的数量是否已经占据了70%的桶，需要根据实际情况调整
+        if ((1.0 * size) / numBuckets >= CRISIS) {
+            generateBiggerBucketArray();
+        }
+    }
+
+    // 生成一个更大的桶
+    private void generateBiggerBucketArray() {
+        // 把原来的桶数组临时存放
+        ArrayList<HashNode<K, V>> temp = bucketArray;
+        bucketArray = new ArrayList<>();
+        // 桶的数量扩大一倍
+        numBuckets = 2 * numBuckets;
+        // 初始化桶的值
+        for (int i = 0; i < numBuckets; i++) {
+            bucketArray.add(null);
+        }
+        // 把原来的桶的哈希头结点headNode移动到新的桶
+        // 注意位置会改变，因为numBuckets的改变会导致取模的值改变
+        for (HashNode<K, V> headNode: temp) {
+            while (headNode != null) {
+                add(headNode.getKey(), headNode.getValue());
+                // 这是个LinkedList，需要移动整个链
+                headNode = headNode.getNext();
+            }
+        }
+    }
+
+    // 根据key获取值
+    public V get(K key) {
+        // 获取哪个桶
+        int bucketIndex = getBucketIndex(key);
+        // 获取当前的这个桶的第一个哈希结点HashNode
+        HashNode<K, V> head = bucketArray.get(bucketIndex);
+        // 遍历这个链中的全部HashNode，看看是否有相同的key
+        // 这里的大前提是假设hashCode是唯一的，应该寻找更好的方法给不同的key计算唯一值
+        // 若有，则返回该值
+        while (head != null) {
+            // 比较两个key用hashCode比较
+            if (head.getKey().hashCode() == key.hashCode()) {
+                return head.getValue();
+            }
+            head = head.getNext();
+        }
+        // 若无，返回空值
+        return null;
+    }
+
+    // 根据key删除一个哈希结点
+    public V remove(K key) {
+        // 获取哪个桶
+        int bucketIndex = getBucketIndex(key);
+        // 获取当前的这个桶的第一个哈希结点HashNode
+        HashNode<K, V> head = bucketArray.get(bucketIndex);
+        // LinkedList删除结点的方法（双指针法）
+        HashNode<K, V> prev = null;
+        // 遍历这个链中的全部HashNode，看看是否有相同的key
+        // 这里的大前提是假设hashCode是唯一的，应该寻找更好的方法给不同的key计算唯一值
+        // 若有，则跳出循环，并记录当前的结点位置
+        while (head != null) {
+            // 比较两个key用hashCode比较
+            if (head.getKey().hashCode() == key.hashCode()) {
+                break;
+            }
+            prev = head;
+            head = head.getNext();
+        }
+        // 若无，则说明当前的key并没有对应的值，返回空值
+        if (head == null) {
+            return null;
+        }
+        // 若prev不为空，说明要删除的值不是桶的第一个值
+        if (prev != null) {
+            prev.setNext(head.getNext());
+        }
+        // 若prev为空，说明要删除的值刚好是桶的第一个值
+        else {
+            bucketArray.set(bucketIndex, head.getNext());
+        }
+        // 哈希结点-1
+        size--;
+        // 返回被删除的结点的值
+        return head.getValue();
+    }
+
+    public int size() {
+        return size;
+    }
+
+    public boolean isEmpty() {
+        return size == 0;
+    }
+}
+```
 
 ### Java中HashMap和TreeMap
 
