@@ -7,7 +7,7 @@
 ### 详解
 [什么是平衡二叉树（AVL）](https://zhuanlan.zhihu.com/p/56066942)<br>
 [java数据结构与算法之平衡二叉树(AVL树)的设计与实现](https://blog.csdn.net/javazejian/article/details/53892797)<br>
-[代码](https://github.com/shinezejian/javaStructures)
+[示例代码](https://github.com/shinezejian/javaStructures)
 
 ### 标准写法
 ```
