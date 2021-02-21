@@ -44,3 +44,11 @@ public class AVLNode<T> {
     }
 }
 ```
+
+### AVL树高度和结点的关系（详见Tutorial 4 Problem 1.b.）
+
+**证明：一个有n个结点的AVL树的最高的高度h < 2log(n)**
+
+* 设**n是高度为h的AVL树的最少结点数**，我们可以得到 **n(h) = n(h-1) + n(h-2) + 1**
+* 注意：斐波那契数列中后一数字与前一数字之比趋近于以固定常数1.618 （[参考链接](https://www.hmarkets.mu/zh-hans/fibonacci/)）
+* [算法笔记：平衡二叉树（AVL）最小结点数与斐波那契数列的关系](https://blog.csdn.net/weixin_30414155/article/details/98193281)
