@@ -2,7 +2,7 @@
 [算法经典-字典树](https://www.bilibili.com/video/BV14b411j7uj)<br>
 
 ### 图解
-<img width="788" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/108674137-bff6f180-751f-11eb-922b-92c7edbf7a96.jpg">
+<img width="788" alt="trie-tree" src="https://user-images.githubusercontent.com/62185825/108674137-bff6f180-751f-11eb-922b-92c7edbf7a96.jpg">
 
 ### 详解
 [字典树(前缀树)](https://blog.csdn.net/weixin_39778570/article/details/81990417)<br>
@@ -151,7 +151,7 @@ public class TrieTree {
 
 ### 与传统方法比较
 传统方法的时间复杂度：比较两个字符串的时间复杂度是min(A.length, B.length)为L，该树的高度为h，**总时间复杂度为O(hL)**
-<img width="788" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/108680228-8eceef00-7528-11eb-8244-1e0a06821cb8.png">
+<img width="788" alt="trie-tree" src="https://user-images.githubusercontent.com/62185825/108680228-8eceef00-7528-11eb-8244-1e0a06821cb8.png">
 
 ### 适用场景
 统计，查找搜索引擎中用于分词，词频统计（TF/IDF），自动补全机制，压缩算法等
