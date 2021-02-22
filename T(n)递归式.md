@@ -8,5 +8,5 @@
 > **设 n = 3^k**<br>
 > **得 k = log3n**<br>
 > **T(n) = n * T(1) + 3log3n * n**<br>
-> **T(n) = (1 + 3log3n) * n**<br><br>
+> **T(n) = n * (1 + 3log3n)**<br><br>
 > **T(n) = O(nlogn)**
