@@ -122,3 +122,6 @@ public class BinaryNode<T> {
     }
 }
 ```
+
+### 要点
+* **具有n个节点的完全二叉树的深度为log2(n) + 1**
