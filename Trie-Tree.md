@@ -2,7 +2,7 @@
 [算法经典-字典树](https://www.bilibili.com/video/BV14b411j7uj)<br>
 
 ### 图解
-<img width="788" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/108674137-bff6f180-751f-11eb-922b-92c7edbf7a96.jpg"><br>
+<img width="788" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/108674137-bff6f180-751f-11eb-922b-92c7edbf7a96.jpg">
 
 ### 详解
 [字典树(前缀树)](https://blog.csdn.net/weixin_39778570/article/details/81990417)<br>
@@ -142,12 +142,16 @@ public class TrieTree {
 }
 ```
 
-要点
+### 要点
 * 假设所有字符串长度之和为n，**构建字典树的时间复杂度为O(n)**
 * 假设要查找的字符串长度为k，**查找的时间复杂度为O(k)**，若查找不到，甚至更快，因为匹配不下去就会直接返回false，**（查找与字符串的数量无关，与文本的大小无关）**
 * 假设S为字符集（最大子结点数），L为字符串最长长度（最大层数），**空间复杂度达到O(S^L)**，上面的写法是26^L（26个英文字母），若经过优化，就是**O(size of text)**，或**O((size of text)*overhead)**，size of text代表文本大小，overhead代表每个结点中储存的指针，flag等额外数据
 * Ascii字符集: 256，即`TrieNode children[] = new TrieNode[256];`，非常耗费空间
 * 树的degree度是固定的
+
+### 与传统方法比较
+传统方法的时间复杂度：比较两个字符串的时间复杂度是min(A.length, B.length)为L，该树的高度为h，**总时间复杂度为O(hL)**
+<img width="788" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/108680228-8eceef00-7528-11eb-8244-1e0a06821cb8.png">
 
 ### 适用场景
 统计，查找搜索引擎中用于分词，词频统计（TF/IDF），自动补全机制，压缩算法等
