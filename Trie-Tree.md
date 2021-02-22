@@ -1,0 +1,146 @@
+### 入门链接
+[算法经典-字典树](https://www.bilibili.com/video/BV14b411j7uj)<br>
+
+### 图解
+<img width="788" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/108674137-bff6f180-751f-11eb-922b-92c7edbf7a96.jpg"><br>
+
+### 详解
+[字典树(前缀树)](https://blog.csdn.net/weixin_39778570/article/details/81990417)<br>
+[数据结构与算法：字典树（前缀树）](https://zhuanlan.zhihu.com/p/28891541)<br>
+[Trie 树构造原理、应用场景与复杂度分析](https://blog.csdn.net/m0_37264516/article/details/86028794)
+
+### 标准写法
+步骤1: 创建TrieNode
+```
+public class TrieNode {
+
+    // 英文只有26个字母
+    private final static int MAX_SIZE = 26;
+
+    // 当前节点储存的字母
+    private char data;
+
+    // 单词是否完结
+    private boolean isEnd;
+
+    // 子树（数组形式，和BinaryTree不同，不一定只有两个叶结点）
+    private TrieNode[] subtrees;
+
+    // 以当前单词结尾的单词数量
+    private int count;
+
+    // 初始化一个结点
+    public TrieNode() {
+        subtrees = new TrieNode[26];
+        isEnd = false;
+        count = 0;
+    }
+
+    public static int getMaxSize() {
+        return MAX_SIZE;
+    }
+
+    public char getData() {
+        return data;
+    }
+
+    public void setData(char data) {
+        this.data = data;
+    }
+
+    public boolean isEnd() {
+        return isEnd;
+    }
+
+    public void setEnd(boolean end) {
+        isEnd = end;
+    }
+
+    public TrieNode[] getSubtrees() {
+        return subtrees;
+    }
+
+    public void setSubtrees(TrieNode[] subtrees) {
+        this.subtrees = subtrees;
+    }
+
+    public int getCount() {
+        return count;
+    }
+
+    public void setCount(int count) {
+        this.count = count;
+    }
+}
+```
+
+步骤2: 创建TrieTree
+```
+public class TrieTree {
+
+    // 插入一个新单词
+    public void insert(TrieNode root, String str) {
+        if (root == null || str.length() == 0) {
+            return;
+        }
+        // 单词全部转成小写
+        str = str.toLowerCase();
+        // ASCII码 a ==> 97, b ==> 98
+        // chars['a'] = a[97] 转成 chars['a' - 'a'] = a[97 - 97] = a[0]
+        // 可以得到a -> 0, b -> 1, c -> 2... 避免浪费空间
+        char[] chars = str.toCharArray();
+        // 单词的每一个字母插入到一个TireNode中，这里避免使用递归
+        for (char ch : chars) {
+            // 把26个字母转成0-25之间的数字
+            // a是97，b是98... 按顺序排列
+            int loc = ch - 'a';
+            // 若当前的TireNode是null，就插入
+            if (root.getSubtrees()[loc] == null) {
+                root.getSubtrees()[loc] = new TrieNode();
+                root.getSubtrees()[loc].setData(ch);
+            }
+            // 每插入一个TireNode，就跳去改TireNode结点，去操作它的子结点
+            root = root.getSubtrees()[loc];
+        }
+        // 遍历完成后，设置一个flag说明这是一个单词
+        root.setEnd(true);
+        // 以该节点结尾的单词数+1
+        root.setCount(root.getCount() + 1);
+    }
+
+    // 查找该单词是否存在，如果存在返回数量，不存在返回-1
+    public int find(TrieNode root, String str) {
+        if(root == null || str.length()==0){
+            return -1;
+        }
+        // 单词全部转成小写
+        str = str.toLowerCase();
+        // ASCII码 a ==> 97, b ==> 98
+        // chars['a'] = a[97] 转成 chars['a' - 'a'] = a[97 - 97] = a[0]
+        // 可以得到a -> 0, b -> 1, c -> 2... 避免浪费空间
+        char[] chars = str.toCharArray();
+        for (char ch : chars) {
+            // 把26个字母转成0-25之间的数字
+            // a是97，b是98... 按顺序排列
+            int loc = ch - 'a';
+            // 若当前结点不为空，代表该单词前面部分依然匹配
+            if (root.getSubtrees()[loc] != null) {
+                root = root.getSubtrees()[loc];
+            }
+            // 否则，该单词不匹配
+            else {
+                return -1;
+            }
+        }
+        // 若当前结点是单词的终结，返回数量
+        if (root.isEnd()) {
+            return root.getCount();
+        } else {
+            return -1;
+        }
+    }
+}
+```
+
+### 适用场景
+统计，查找搜索引擎中用于分词，词频统计（TF/IDF），自动补全机制，压缩算法等
