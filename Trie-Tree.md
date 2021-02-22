@@ -145,7 +145,7 @@ public class TrieTree {
 ### 要点
 * 假设所有字符串长度之和为n，即size of text文本大小，**构建字典树的时间复杂度为O(n)**
 * 假设要查找的字符串长度为k，**查找的时间复杂度为O(k)**，若查找不到，甚至更快，因为匹配不下去就会直接返回false，**（查找与字符串的数量无关，与文本的大小无关）**
-* 假设S为字符集（最大子结点数），L为字符串最长长度（最大层数），**空间复杂度达到O(S^L)**，上面的写法是26^L（26个英文字母），若经过优化没有浪费的数组空间，就是**O(size of text)**，或**O((size of text)*overhead)**，size of text代表文本大小，overhead代表每个结点中储存的指针，flag等额外数据
+* 假设S为字符集（最大子结点数），L为字符串最长长度（最大层数），**空间复杂度达到O(S^L)**，上面的写法是26^L（26个英文字母），若经过优化没有浪费的数组空间，就是**O(size of text)**，或**O((size of text)*overhead)**，size of text代表文本大小，overhead代表每个结点中储存的指针，flag等额外数据，然而O(size of text)也是在文本中每个单词的重合度都很低的情况下才会达到
 * Ascii字符集: 256，即`TrieNode children[] = new TrieNode[256];`，非常耗费空间
 * 树的degree度是固定的
 
