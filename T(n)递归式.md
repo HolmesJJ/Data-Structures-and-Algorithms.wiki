@@ -11,6 +11,7 @@
 > **T(n) = n * (1 + 3log3n)**<br><br>
 > **T(n) = O(nlogn)**
 
-求解递归方程：T(n) = 4(T(n/2)) + n^2*logn
+**求解递归方程：T(n) = 4(T(n/2)) + n^2*logn**
+
 [解析1](https://wenku.baidu.com/view/a3c5014633687e21af45a989.html)<br>
 [解析2](https://stackoverflow.com/questions/44231116/is-complexity-ologn-logn-2-logn-4-logn-8-log2-olog)
