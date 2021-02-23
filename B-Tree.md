@@ -9,4 +9,13 @@
 
 ### 详解
 [B树和B+树的插入、删除图文详解](https://www.cnblogs.com/nullzx/p/8729425.html)<br>
-[推导B树的最大高度和最小高度得出B树的高度范围](https://blog.csdn.net/ASJBFJSB/article/details/100114403)
+[推导B树的最大高度和最小高度得出B树的高度范围](https://blog.csdn.net/ASJBFJSB/article/details/100114403)<br>
+[经典数据结构 [ B树，B+树 ]+B树的应用](https://blog.csdn.net/linzhiqiang0316/article/details/80212897)
+
+### 要点
+* 每层的结点个数 = 上层的节点数 + 上层的关键字数
+* 每个节点的子节点数 = 这个节点的关键字数 + 1
+
+
+### 适用场景
+* 操作系统的文件索引和数据库索引
