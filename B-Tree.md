@@ -4,3 +4,9 @@
 [B树和B+树](https://www.bilibili.com/video/BV1qE411273M)<br>
 [B-树插入删除关键字数据结构](https://www.bilibili.com/video/BV1mE411v7EJ)
 
+### 图解
+<img width="788" alt="b-tree" src="https://user-images.githubusercontent.com/62185825/108858915-a93bc200-7627-11eb-98c3-30eb4f6a256c.png">
+
+### 详解
+[B树和B+树的插入、删除图文详解](https://www.cnblogs.com/nullzx/p/8729425.html)<br>
+[推导B树的最大高度和最小高度得出B树的高度范围](https://blog.csdn.net/ASJBFJSB/article/details/100114403)
