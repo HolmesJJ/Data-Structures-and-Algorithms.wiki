@@ -1,11 +1,12 @@
 ### 入门链接
-[小学生也能看懂的时间复杂度（大概吧）](https://www.bilibili.com/video/BV1nE411x7qP)
+[小学生也能看懂的时间复杂度（大概吧）](https://www.bilibili.com/video/BV1nE411x7qP)<br>
+[时间复杂度和空间复杂度，大O表示法【数据结构和算法入门2】](https://www.bilibili.com/video/BV14j411f7DJ)
 
 ### 图解
 <img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/108964582-9c19e400-76b6-11eb-8110-6b786974c7c9.jpeg">
 
 ### 详解
-[渐近符号 Asymptotic Notation](https://zhuanlan.zhihu.com/p/40151536)<br>
+[渐近符号 Asymptotic Notation](https://zhuanlan.zhihu.com/p/40151536)
 
 ### T(n)递归式
 #### 替换法推导
@@ -25,3 +26,8 @@
 
 [解析1](https://wenku.baidu.com/view/a3c5014633687e21af45a989.html)<br>
 [解析2](https://stackoverflow.com/questions/44231116/is-complexity-ologn-logn-2-logn-4-logn-8-log2-olog)
+
+#### 主定理Master Theorem
+[主定理（Master Theorem）与时间复杂度](https://blog.csdn.net/lanchunhui/article/details/52451362)<br>
+[主定理 Master Theorem](https://zhuanlan.zhihu.com/p/100531135)<br>
+[Master—Theorem 主定理的证明和使用](https://blog.csdn.net/jmh1996/article/details/82827579)
