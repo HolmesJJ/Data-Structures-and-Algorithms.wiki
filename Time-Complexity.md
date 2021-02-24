@@ -30,6 +30,7 @@
 [Master—Theorem 主定理的证明和使用](https://blog.csdn.net/jmh1996/article/details/82827579)
 
 #### 求解递归方程：T(n) = 3T(n/3) + 3n
+<img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109027880-36504b00-76fc-11eb-827a-ee97d69740f9.png">
 
 #### 求解递归方程：T(n) = 3T(n/3) + 2n^2
 
