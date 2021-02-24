@@ -35,8 +35,11 @@
 #### 求解递归方程：T(n) = 3T(n/3) + 2n^2
 <img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109028121-744d6f00-76fc-11eb-9784-df3c46905c27.png">
 
-#### 求解递归方程：T(n) = 3T(n/3) + 2n^2
+#### 求解递归方程：T(n) = 8T(n/2) + 3n^2
+<img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109028819-2b49ea80-76fd-11eb-8dbb-d6070a2391bd.png">
+
 #### 求解递归方程：T(n) = 4(T(n/2)) + n^2*logn
+<img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109028962-50d6f400-76fd-11eb-9dd0-589a31a563f4.png">
 * [解析1](https://wenku.baidu.com/view/a3c5014633687e21af45a989.html)<br>
 * [解析2](https://stackoverflow.com/questions/44231116/is-complexity-ologn-logn-2-logn-4-logn-8-log2-olog)
 
