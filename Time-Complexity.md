@@ -30,14 +30,13 @@
 [Master—Theorem 主定理的证明和使用](https://blog.csdn.net/jmh1996/article/details/82827579)
 
 #### 求解递归方程：T(n) = 3T(n/3) + 3n
-<img width="400" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109027880-36504b00-76fc-11eb-827a-ee97d69740f9.png">
+<img width="350" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109027880-36504b00-76fc-11eb-827a-ee97d69740f9.png">
 
 #### 求解递归方程：T(n) = 3T(n/3) + 2n^2
 <img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109028121-744d6f00-76fc-11eb-9784-df3c46905c27.png">
 
+#### 求解递归方程：T(n) = 3T(n/3) + 2n^2
 #### 求解递归方程：T(n) = 4(T(n/2)) + n^2*logn
-* 方法1
-    * [解析1](https://wenku.baidu.com/view/a3c5014633687e21af45a989.html)<br>
-    * [解析2](https://stackoverflow.com/questions/44231116/is-complexity-ologn-logn-2-logn-4-logn-8-log2-olog)
-* 方法2
+* [解析1](https://wenku.baidu.com/view/a3c5014633687e21af45a989.html)<br>
+* [解析2](https://stackoverflow.com/questions/44231116/is-complexity-ologn-logn-2-logn-4-logn-8-log2-olog)
 
