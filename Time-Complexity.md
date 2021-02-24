@@ -1,0 +1,27 @@
+### 入门链接
+[小学生也能看懂的时间复杂度（大概吧）](https://www.bilibili.com/video/BV1nE411x7qP)
+
+### 图解
+<img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/108964582-9c19e400-76b6-11eb-8110-6b786974c7c9.jpeg">
+
+### 详解
+[渐近符号 Asymptotic Notation](https://zhuanlan.zhihu.com/p/40151536)<br>
+
+### T(n)递归式
+#### 替换法推导
+> **T(1) = 1**<br>
+> **T(n) = 3T(n/3) + 3n**<br><br>
+> **T(n/2) = 3^2 * T(n/3^2) + 3 * 2n = 9T(n/9) + 6n**<br>
+> **T(n/2) = 3^3 * T(n/3^3) + 3 * 3n = 27T(n/27) + 9n**<br>
+> ...<br>
+> **T(n) = 3^k * T(n/3^k) + 3kn**<br><br>
+> **设 n = 3^k**<br>
+> **得 k = log3n**<br>
+> **T(n) = n * T(1) + 3log3n * n**<br>
+> **T(n) = n * (1 + 3log3n)**<br><br>
+> **T(n) = O(nlogn)**
+
+**求解递归方程：T(n) = 4(T(n/2)) + n^2*logn**
+
+[解析1](https://wenku.baidu.com/view/a3c5014633687e21af45a989.html)<br>
+[解析2](https://stackoverflow.com/questions/44231116/is-complexity-ologn-logn-2-logn-4-logn-8-log2-olog)
