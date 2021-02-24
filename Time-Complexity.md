@@ -40,6 +40,7 @@
 
 #### 求解递归方程：T(n) = 4(T(n/2)) + n^2*logn
 <img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109028962-50d6f400-76fd-11eb-9dd0-589a31a563f4.png">
+
 * [解析1](https://wenku.baidu.com/view/a3c5014633687e21af45a989.html)<br>
 * [解析2](https://stackoverflow.com/questions/44231116/is-complexity-ologn-logn-2-logn-4-logn-8-log2-olog)
 
