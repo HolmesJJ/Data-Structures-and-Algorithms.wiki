@@ -8,7 +8,9 @@
 ### 详解
 [渐近符号 Asymptotic Notation](https://zhuanlan.zhihu.com/p/40151536)<br>
 [算法导论------递归算法的时间复杂度求解](https://blog.csdn.net/so_geili/article/details/53444816)<br>
-[何为多项式地大于（小于）](https://bbs.csdn.net/topics/300051223)
+[何为多项式地大于（小于）](https://bbs.csdn.net/topics/300051223)<br>
+[【计算机科学】如何计算时间复杂度(Recursion tree & Master method)](https://www.bilibili.com/video/BV1sE411Z71P)<br>
+[巧用公式法快速求解时间复杂度](https://www.bilibili.com/video/BV1fi4y1M7Dv)
 
 ### T(n)递归式
 #### 替换法推导
