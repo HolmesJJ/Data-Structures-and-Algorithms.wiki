@@ -6,8 +6,9 @@
 <img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/108964582-9c19e400-76b6-11eb-8110-6b786974c7c9.jpeg">
 
 ### 详解
-[渐近符号 Asymptotic Notation](https://zhuanlan.zhihu.com/p/40151536)
-[算法导论------递归算法的时间复杂度求解](https://blog.csdn.net/so_geili/article/details/53444816)
+[渐近符号 Asymptotic Notation](https://zhuanlan.zhihu.com/p/40151536)<br>
+[算法导论------递归算法的时间复杂度求解](https://blog.csdn.net/so_geili/article/details/53444816)<br>
+[何为多项式地大于（小于）](https://bbs.csdn.net/topics/300051223)
 
 ### T(n)递归式
 #### 替换法推导
