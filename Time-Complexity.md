@@ -3,7 +3,7 @@
 [时间复杂度和空间复杂度，大O表示法【数据结构和算法入门2】](https://www.bilibili.com/video/BV14j411f7DJ)
 
 ### 图解
-<img width="400" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/108964582-9c19e400-76b6-11eb-8110-6b786974c7c9.jpeg">
+<img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/108964582-9c19e400-76b6-11eb-8110-6b786974c7c9.jpeg">
 
 ### 详解
 [渐近符号 Asymptotic Notation](https://zhuanlan.zhihu.com/p/40151536)<br>
@@ -30,7 +30,7 @@
 [Master—Theorem 主定理的证明和使用](https://blog.csdn.net/jmh1996/article/details/82827579)
 
 #### 求解递归方程：T(n) = 3T(n/3) + 3n
-<img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109027880-36504b00-76fc-11eb-827a-ee97d69740f9.png">
+<img width="400" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109027880-36504b00-76fc-11eb-827a-ee97d69740f9.png">
 
 #### 求解递归方程：T(n) = 3T(n/3) + 2n^2
 
