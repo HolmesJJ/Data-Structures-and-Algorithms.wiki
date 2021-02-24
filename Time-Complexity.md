@@ -33,6 +33,7 @@
 <img width="400" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109027880-36504b00-76fc-11eb-827a-ee97d69740f9.png">
 
 #### 求解递归方程：T(n) = 3T(n/3) + 2n^2
+<img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109028121-744d6f00-76fc-11eb-9784-df3c46905c27.png">
 
 #### 求解递归方程：T(n) = 4(T(n/2)) + n^2*logn
 * 方法1
