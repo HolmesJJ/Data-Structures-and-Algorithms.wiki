@@ -7,6 +7,7 @@
 
 ### 详解
 [渐近符号 Asymptotic Notation](https://zhuanlan.zhihu.com/p/40151536)
+[算法导论------递归算法的时间复杂度求解](https://blog.csdn.net/so_geili/article/details/53444816)
 
 ### T(n)递归式
 #### 替换法推导
@@ -27,8 +28,9 @@
 [主定理 Master Theorem](https://zhuanlan.zhihu.com/p/100531135)<br>
 [Master—Theorem 主定理的证明和使用](https://blog.csdn.net/jmh1996/article/details/82827579)
 
-#### 例子
-##### 求解递归方程：T(n) = 4(T(n/2)) + n^2*logn
+##### 求解递归方程：T(n) = 3T(n/3) + 3n
+#### 求解递归方程：T(n) = 4(T(n/2)) + n^2*logn
 方法1
 [解析1](https://wenku.baidu.com/view/a3c5014633687e21af45a989.html)<br>
 [解析2](https://stackoverflow.com/questions/44231116/is-complexity-ologn-logn-2-logn-4-logn-8-log2-olog)
+
