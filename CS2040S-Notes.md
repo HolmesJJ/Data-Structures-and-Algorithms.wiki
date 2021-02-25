@@ -23,6 +23,7 @@
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Insertion-Sort">Insertion Sort插入排序</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Merge-Sort">Merge Sort归并排序</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Quick-Sort">Quick Sort快速排序</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Quick-Select">Quick Select快速选择</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Bucket-Sort">Bucket Sort桶排序</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Counting-Sort">Counting Sort计数排序</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Radix-Sort">Radix Sort基数排序</a><br>
