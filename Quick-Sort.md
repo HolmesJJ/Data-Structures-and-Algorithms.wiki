@@ -354,7 +354,9 @@ private static void quickSort3(int[] arr, int left, int right) {
 1. 每次分区都刚好分两半，这是最好的情况，时间复杂度是O(nlogn)
 2. 每次分区都分成1和n-1两个部分，这是最坏的情况，时间复杂度是O(n^2)
 3. **如果pivot将数组分为两部分，每部分的大小至少为n/10，则这是个好的pivot（经验值）。** 假设每次分区都分成1:9两个部分，即(1/10):(9/10)，**时间复杂度仍可以是O(nlogn)**
+
 <img width="788" alt="quick_sort" src="https://user-images.githubusercontent.com/62185825/109176722-0f5c4c80-77c2-11eb-9198-8068f1657a2f.png">
+
     * 但根据以下的推导过程可以看出，**较大分区的占比越大，即log的底数越接近1，时间复杂度越高**，因此针对这种情况，可以随机选取pivot的位置，然后不断重复分区，直到分区后的两个部分的大小都在(1/10)n和(9/10)n的区间
 ```
 QuickSort(A[1..n], n)
