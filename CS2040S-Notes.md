@@ -4,7 +4,7 @@
 <summary><strong>常用知识</strong></summary>
 任何递归的本质，实际上就是入栈出栈的过程。也就是说只要是递归的，都可以改成非递归（详见快速排序非递归版本）<br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Middle">数组的中位数</a><br>
-<a target="_blank" rel="noopener noreferrer" href="https://www.zhihu.com/question/34966480">所有的递归算法空间复杂度都是O(n)吗?</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://blog.csdn.net/qq_39382769/article/details/80788293">一次性弄懂到底什么叫做分治思想（含有大量经典例题，附带详细解析）</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://blog.csdn.net/jh19900712/article/details/24786159">各种数据结构性能的比较</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://blog.csdn.net/jw903/article/details/37558187">速查表：常用算法和数据结构的复杂度</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/%E7%AE%80%E5%8D%95%E6%B5%8B%E8%AF%95%E7%94%A8%E4%BE%8B">简单测试用例</a>
