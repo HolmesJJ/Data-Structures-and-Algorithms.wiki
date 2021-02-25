@@ -368,8 +368,8 @@ QuickSort(A[1..n], n)
             pIndex = random(1, n)
             p = partition(A[1..n], n, pIndex)
         until p > (1/10)n and p < (9/10)n
-        x = QuickSort(A[1..p–1], p–1)
-        y = QuickSort(A[p+1..n], n–p)
+        x = QuickSort(A[1..p–1], p–1) // p–1为A[1..p–1]的长度
+        y = QuickSort(A[p+1..n], n–p) // n–p为A[p+1..n]的长度
 ```
 
 选取到一个**好的pivot的概率p是8/10**，而选取到一个**坏的pivot的概率(1 - p)是1/10**（假设一个数组的长度是10，好的pivot只能是中间的8个位置中的一个）
