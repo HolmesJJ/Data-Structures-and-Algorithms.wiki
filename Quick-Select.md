@@ -44,5 +44,8 @@ Select(A[1..n], n, k)
 选取到一个**好的pivot的概率p是8/10**，而选取到一个**坏的pivot的概率(1 - p)是1/10**（假设一个数组的长度是10，好的pivot只能是中间的8个位置中的一个）
 根据[概率论Probability Theory](https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Probability-Theory)可知，不断循环重复选择一个pivot直到这个pivot是好的预期次数：**E[pivot choices] = 1/p = 10/8 < 2**，这意味着上面的代码中**从repeat到until这个代码块的执行次数是小于2次**，由此可得，pivot分区除了**1:9**，**2:8**也是可行，因为**E[pivot choices] = 1/p = 10/6 < 2**
 
+> **E[T(n)] = E[T(k)] + E[pivot choices] (n)**<br>
+> **<= E[T(k)] + 2n**<br>
+
 ### 要点
 * **时间复杂度是O(n)，空间复杂度是O(1)**
