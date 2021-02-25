@@ -347,6 +347,7 @@ private static void quickSort3(int[] arr, int left, int right) {
 ```
 
 ### 最坏情况的快排
+对一个**排好序的数组**使用快排<br>
 <img width="788" alt="quick_sort" src="https://user-images.githubusercontent.com/62185825/109106259-65050a80-776a-11eb-86b5-2f7ad780e99f.png">
 
 ### 要点
