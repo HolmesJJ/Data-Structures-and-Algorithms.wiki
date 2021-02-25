@@ -13,7 +13,7 @@
 [巧用公式法快速求解时间复杂度](https://www.bilibili.com/video/BV1fi4y1M7Dv)<br>
 [所有的递归算法空间复杂度都是O(n)吗?](https://www.zhihu.com/question/34966480)
 
-大O标记法
+### 大O标记法
 | T(n) | f(n) | big-O |
 | :----: | :----: | :----: |
 | T(n) = 1000n | f(n) = n | T(n) = O(n) |
@@ -55,3 +55,8 @@
 * [解析1](https://wenku.baidu.com/view/a3c5014633687e21af45a989.html)<br>
 * [解析2](https://stackoverflow.com/questions/44231116/is-complexity-ologn-logn-2-logn-4-logn-8-log2-olog)
 
+不同数据结构搜索和扫描数据的时间复杂度
+|| **Array速度最快** | Linked List | Red-black Tree |
+| :----: | :----: | :----: | :----: |
+| 扫描全部数据 | O(n) | O(n) | O(n) |
+| 搜索 | 二分搜索O(logn) | O(n) | O(logn) |
