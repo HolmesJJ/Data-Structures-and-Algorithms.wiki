@@ -13,7 +13,8 @@
 [马士兵说：分析快速排序的时间复杂度和空间复杂度](https://www.bilibili.com/video/BV1xb411T7dN)<br>
 [[数据结构与算法] 排序(三) 平均时间复杂度O(nlogn)](https://blog.csdn.net/qq_25800311/article/details/89288536)<br>
 [14.7 快速排序](https://www.kancloud.cn/maliming/leetcode/740422)<br>
-[归并排序的空间复杂度为什么是O（n）？快速排序的空间复杂度为什么是O（log2n）？](https://blog.csdn.net/taotao12312/article/details/69664351)
+[归并排序的空间复杂度为什么是O（n）？快速排序的空间复杂度为什么是O（log2n）？](https://blog.csdn.net/taotao12312/article/details/69664351)<br>
+[快排及时间复杂度简单证明](https://blog.csdn.net/qq_36523667/article/details/79737648)
 
 ### 标准写法（递归版本）
 * 交换左右指针法
