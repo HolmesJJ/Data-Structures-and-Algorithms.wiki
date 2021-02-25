@@ -56,14 +56,14 @@
 * [解析2](https://stackoverflow.com/questions/44231116/is-complexity-ologn-logn-2-logn-4-logn-8-log2-olog)
 
 ### 不同数据结构搜索和扫描数据的时间复杂度
-|| **Array速度最快** | Linked List | Red-black Tree |
+|| **Array速度最快（理论上没有区别，但是经验所得）** | Linked List | Red-black Tree |
 | :----: | :----: | :----: | :----: |
 | 扫描全部数据 | O(n) | O(n) | O(n) |
 | 搜索 | 二分搜索O(logn) | O(n) | O(logn) |
 
 ### 读取有n个字符的文件
 传统方法：<br>
-<img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109103254-81eb0f00-7765-11eb-922f-893649c23b05.jpg"><br>
+<img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109103498-f1f99500-7765-11eb-9fbd-c89d4d99659e.png"><br>
 运行`textFile = textFile + c`时
 1. 创建一个临时字符串
 2. **复制textFile到新的字符串（复制k个字符的字符串要O(k)）**
@@ -73,4 +73,4 @@
 具体的时间复杂度为：1 + 2 + 3 + 4 + 5 + ... + n = n(n + 2)/2 = **O(n^2)**
 
 改进方法：（用数组装字符）<br>
-<img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109103269-8adbe080-7765-11eb-8faf-b986b9c2dbc7.jpg">
+<img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109103502-f3c35880-7765-11eb-9618-bf3451964aa6.png">
