@@ -55,8 +55,22 @@
 * [解析1](https://wenku.baidu.com/view/a3c5014633687e21af45a989.html)<br>
 * [解析2](https://stackoverflow.com/questions/44231116/is-complexity-ologn-logn-2-logn-4-logn-8-log2-olog)
 
-不同数据结构搜索和扫描数据的时间复杂度
+### 不同数据结构搜索和扫描数据的时间复杂度
 || **Array速度最快** | Linked List | Red-black Tree |
 | :----: | :----: | :----: | :----: |
 | 扫描全部数据 | O(n) | O(n) | O(n) |
 | 搜索 | 二分搜索O(logn) | O(n) | O(logn) |
+
+### 读取有n个字符的文件
+传统方法：<br>
+<img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109103254-81eb0f00-7765-11eb-922f-893649c23b05.jpg"><br>
+运行`textFile = textFile + c`时
+1. 创建一个临时字符串
+2. **复制textFile到新的字符串（复制k个字符的字符串要O(k)）**
+3. 把c添加到字符串
+4. 重新分配textFile的指针指向新的字符串
+
+具体的时间复杂度为：1 + 2 + 3 + 4 + 5 + ... + n = n(n + 2)/2 = **O(n^2)**
+
+改进方法：（用数组装字符）<br>
+<img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109103269-8adbe080-7765-11eb-8faf-b986b9c2dbc7.jpg">
