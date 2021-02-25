@@ -3,7 +3,7 @@
 <details>
 <summary><strong>常用知识</strong></summary>
 任何递归的本质，实际上就是入栈出栈的过程。也就是说只要是递归的，都可以改成非递归（详见快速排序非递归版本）<br>
-<a target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1Jk4y1k7TP">分布列 数学期望 方差</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Probability-Theory">Probability Theory概率论</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Middle">数组的中位数</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://blog.csdn.net/qq_39382769/article/details/80788293">一次性弄懂到底什么叫做分治思想（含有大量经典例题，附带详细解析）</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://blog.csdn.net/jh19900712/article/details/24786159">各种数据结构性能的比较</a><br>
