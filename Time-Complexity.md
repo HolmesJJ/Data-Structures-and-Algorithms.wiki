@@ -13,6 +13,12 @@
 [巧用公式法快速求解时间复杂度](https://www.bilibili.com/video/BV1fi4y1M7Dv)<br>
 [所有的递归算法空间复杂度都是O(n)吗?](https://www.zhihu.com/question/34966480)
 
+大O标记法
+| T(n) | f(n) | big-O |
+| :----: | :----: | :----: |
+| T(n) = 1000n | f(n) = n | T(n) = O(n) |
+| T(n) = 1000n | f(n) = n | T(n) = O(n) |
+
 ### T(n)递归式
 #### 替换法推导
 > **T(1) = 1**<br>
