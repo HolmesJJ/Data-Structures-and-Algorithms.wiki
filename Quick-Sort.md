@@ -3,7 +3,7 @@
 [八分半时间带你了解快速排序（思路讲解加代码展示）](https://www.bilibili.com/video/BV1mE411M7SH)
 
 ### 图解
-<img width="788" alt="bubble_sort" src="https://user-images.githubusercontent.com/62185825/106123266-aff42800-6194-11eb-88e9-6ec711f7d5ad.gif">
+<img width="788" alt="quick_sort" src="https://user-images.githubusercontent.com/62185825/106123266-aff42800-6194-11eb-88e9-6ec711f7d5ad.gif">
 
 ### 详解
 [白话经典算法系列之六 快速排序 快速搞定](https://blog.csdn.net/morewindows/article/details/6684558)<br>
@@ -345,6 +345,9 @@ private static void quickSort3(int[] arr, int left, int right) {
     }
 }
 ```
+
+### 最坏情况的快排
+<img width="788" alt="quick_sort" src="https://user-images.githubusercontent.com/62185825/109106259-65050a80-776a-11eb-86b5-2f7ad780e99f.png">
 
 ### 要点
 * 最坏情况有3种，**升序，降序，所有的元素都相同**。若题目规定要排的是**升序**，那**原数组是降序**的情况**最坏** **O(n^2)**，因为还要做**交换**的操作；对于**降序**的题目，则**原数组是升序**的情况**最坏** **O(n^2)**
