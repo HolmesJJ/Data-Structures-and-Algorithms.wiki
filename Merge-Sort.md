@@ -14,7 +14,8 @@
 [归并排序时间复杂度过程分析](https://blog.csdn.net/qq_32534441/article/details/95098059)<br>
 [[数据结构与算法] 排序(三) 平均时间复杂度O(nlogn)](https://blog.csdn.net/qq_25800311/article/details/89288536)<br>
 [归并排序的空间复杂度为什么是O（n）？快速排序的空间复杂度为什么是O（log2n）？](https://blog.csdn.net/taotao12312/article/details/69664351)<br>
-[归并排序的空间复杂度优化——手摇算法(内存反转算法)](https://blog.csdn.net/qq_36771269/article/details/80397186)
+[归并排序的空间复杂度优化——手摇算法(内存反转算法)](https://blog.csdn.net/qq_36771269/article/details/80397186)<br>
+[空间复杂度为O(1)，时间复杂度为O(nlogn)的归并排序](https://zhuanlan.zhihu.com/p/159446051)
 
 ### 标准写法（递归版本 自上而下）
 步骤1: 归并排序的核心，把一个**前半部分和后半部分都有序的数组**切分成两半
