@@ -206,12 +206,15 @@ public static void mergeSort(int[] arr) {
 ### 空间复杂度分析
 写法1：**空间复杂度 S(n) = 2S(n/2) + n = O(nlogn)**
 ```
-MergeSort(A, n) {
+public static int[] mergeSort(int[] arr, int left, int right) {
     if (n = 1) then return;
     else:
-        X = MergeSort(...);
-        Y = MergeSort(...);
-    return Merge (X, Y, n/2); // 这种写法会导致合并时分配的空间无法释放
+        int middle = left + (right - left) / 2;
+        int[] leftArr = mergeSort(arr, left, middle);
+        int[] rightArr = mergeSort(arr, middle + 1, right);
+        // 返回leftArr和rightArr合并后的结果
+        // 这种写法会导致合并时分配的空间无法释放
+        return merge(leftArr, rightArr, middle); 
 }
 ```
 
@@ -220,7 +223,7 @@ MergeSort(A, n) {
 public static void mergeSort(int[] arr, int left, int right, int[] tempArray) {
     if (left = right) then return;
     else:
-        middle = left + (right - left) / 2
+        int middle = left + (right - left) / 2;
         mergeSort(arr, left, middle, tempArray);
         mergeSort(arr, middle + 1, right, tempArray);
         // 数组arr中从begin到mid是排好序的，从mid+1到end也是排好序的
@@ -236,7 +239,7 @@ public static void mergeSort(int[] arr, int left, int right, int[] tempArray) {
 public static void mergeSort(int[] arr1, int[] arr2, int left, int right) {
     if (left = right) then return;
     else:
-        middle = left + (right - left) / 2
+        int middle = left + (right - left) / 2;
         mergeSort(arr2, arr1, left, middle);
         mergeSort(arr2, arr1, middle + 1, right);
         // 每次mergeSort结束，数组arr1中从begin到mid是排好序的，从mid+1到end也是排好序的
