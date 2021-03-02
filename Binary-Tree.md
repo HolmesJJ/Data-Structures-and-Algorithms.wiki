@@ -1,5 +1,5 @@
 ### 入门链接
-
+[【计算机二级选择题重点】二叉树的遍历结构](https://www.bilibili.com/video/BV1xV411q7To)<br>
 
 ### 详解
 [深入学习二叉树(一) 二叉树基础](https://www.jianshu.com/p/bf73c8d50dc2)<br>
