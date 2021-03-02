@@ -1,8 +1,12 @@
+
+
 ### 详解
-[树的层次遍历](https://blog.csdn.net/tianjindong0804/article/details/87359564)
+[深入学习二叉树(一) 二叉树基础](https://www.jianshu.com/p/bf73c8d50dc2)<br>
+[二叉树的详解与实现](https://blog.csdn.net/hellowd123/article/details/99692395)<br>
+[树的层次遍历](https://blog.csdn.net/tianjindong0804/article/details/87359564)<br>
+[二叉树的前序遍历、中序遍历和后序遍历之间还原二叉树](https://blog.csdn.net/ailunlee/article/details/80755357)
 
 ### 标准写法
-
 步骤1: 定义Tree的接口，即Tree应该有的功能
 ```
 public interface Tree<T> {
@@ -125,3 +129,4 @@ public class BinaryNode<T> {
 
 ### 要点
 * **具有n个节点的完全二叉树的深度为log2(n) + 1**
+* **已知前序和中序，后序和中序遍历序列之后，可以唯一确定一棵二叉树。但是，只知道前序和后序遍历序列，是无法知道哪个结点是左子树还算右子树**
