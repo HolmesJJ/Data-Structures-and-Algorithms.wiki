@@ -203,6 +203,47 @@ public static void mergeSort(int[] arr) {
 ### 时间复杂度分析
 <img width="788" alt="merge_sort" src="https://user-images.githubusercontent.com/62185825/109636431-8c9f0d00-7b86-11eb-89c3-605f9d9b6bd1.png">
 
+### 空间复杂度分析
+写法1：**空间复杂度 S(n) = 2S(n/2) + n = O(nlogn)**
+```
+MergeSort(A, n) {
+    if (n = 1) then return;
+    else:
+        X = MergeSort(...);
+        Y = MergeSort(...);
+    return Merge (X, Y, n/2); // 这种写法会导致合并时分配的空间无法释放
+}
+```
+
+写法2：**空间复杂度 S(n) = 2S(n/2) + O(1) = O(n)**，与上面的标准写法类似，需要一个辅助数组
+```
+public static void mergeSort(int[] arr, int left, int right, int[] tempArray) {
+    if (left = right) then return;
+    else:
+        middle = left + (right - left) / 2
+        mergeSort(arr, left, middle, tempArray);
+        mergeSort(arr, middle + 1, right, tempArray);
+        // 数组arr中从begin到mid是排好序的，从mid+1到end也是排好序的
+        // 现在需要把这两个部分合并，并把合并结果储存在tempArray中
+        merge(arr, left, middle, right, tempArray);
+        // 把tempArray的合并结果复制到arr中
+        copy(tempArray, arr, begin, end);
+}
+```
+
+写法2优化：通过交换arr1和arr2，节省copy步骤
+public static void mergeSort(int[] arr1, int[] arr2, int left, int right) {
+    if (left = right) then return;
+    else:
+        middle = left + (right - left) / 2
+        mergeSort(arr2, arr1, left, middle);
+        mergeSort(arr2, arr1, middle + 1, right);
+        // 每次mergeSort结束，数组arr1中从begin到mid是排好序的，从mid+1到end也是排好序的
+        // 现在需要把这两个部分合并，并把合并结果储存在arr2中
+        merge(arr1, arr2, left, middle, right);
+}
+```
+
 ### 要点
 * N个节点完全二叉树的高度：**log2N + 1**
 * 既可以升序排序，也可以降序排序，把merge方法中的if中的 `leftArr[i] < rightArr[j]` 改为 `leftArr[i] > rightArr[j]` 即可
