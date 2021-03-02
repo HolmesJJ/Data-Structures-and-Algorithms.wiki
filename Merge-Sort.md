@@ -1,6 +1,7 @@
 ### 入门链接
 [归并排序算法讲解](https://www.bilibili.com/video/BV1et411N7Ac)<br>
-[归并排序](https://www.bilibili.com/video/BV1Ax411U7Xx)
+[归并排序](https://www.bilibili.com/video/BV1Ax411U7Xx)<br>
+[马士兵说：代码分析归并排序算法的时间复杂度](https://www.bilibili.com/video/BV13b411g7z3)
 
 ### 图解
 <img width="788" alt="merge_sort" src="https://user-images.githubusercontent.com/62185825/105728817-86a28480-5f67-11eb-926b-42cb13b9dae9.gif">
