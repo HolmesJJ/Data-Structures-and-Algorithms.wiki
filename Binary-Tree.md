@@ -1,6 +1,14 @@
 ### 入门链接
 [【计算机二级选择题重点】二叉树的遍历结构](https://www.bilibili.com/video/BV1xV411q7To)
 
+### 图解
+**前序遍历 (Pre-order Traversal)：首先访问根节点，然后遍历左子树，最后遍历右子树**<br>
+
+**中序遍历 (In-order Traversal)：首先遍历左子树，然后访问根节点，最后遍历右子树**<br>
+
+**后序遍历 (Post-order Traversal)：首先遍历左子树，然后遍历右子树，最后访问根节点**<br>
+
+
 ### 详解
 [深入学习二叉树(一) 二叉树基础](https://www.jianshu.com/p/bf73c8d50dc2)<br>
 [二叉树的详解与实现](https://blog.csdn.net/hellowd123/article/details/99692395)<br>
