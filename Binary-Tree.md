@@ -5,6 +5,7 @@
 [深入学习二叉树(一) 二叉树基础](https://www.jianshu.com/p/bf73c8d50dc2)<br>
 [二叉树的详解与实现](https://blog.csdn.net/hellowd123/article/details/99692395)<br>
 [树的层次遍历](https://blog.csdn.net/tianjindong0804/article/details/87359564)<br>
+[Binary Tree 二叉树](https://lesley0416.github.io/2019/04/02/leetcode_explore_binary_tree/)<br>
 [二叉树的前序遍历、中序遍历和后序遍历之间还原二叉树](https://blog.csdn.net/ailunlee/article/details/80755357)
 
 ### 标准写法
