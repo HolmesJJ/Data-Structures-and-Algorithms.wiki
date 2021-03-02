@@ -206,7 +206,7 @@ public static void mergeSort(int[] arr) {
 * N个节点完全二叉树的高度：**log2N + 1**
 * 既可以升序排序，也可以降序排序，把merge方法中的if中的 `leftArr[i] < rightArr[j]` 改为 `leftArr[i] > rightArr[j]` 即可
 * **最好时间复杂度是O(nlogn)；平均时间复杂度是O(nlogn)；最坏时间复杂度是O(nlogn)**
-* **空间复杂度O(n)**
+* **空间复杂度O(n)**，每次合并都需要一个额外的辅助数组，合并完后该数组就会被销毁
 * **什么时候使用插入排序而不是归并排序？**
     * **空间有限**
     * **有大的内存缓存**
