@@ -5,7 +5,9 @@
 <img width="788" alt="bubble_sort" src="https://user-images.githubusercontent.com/62185825/106114219-496a0c80-618a-11eb-9013-fe65775b2d22.gif">
 
 ### 详解
-
+[计数排序（排序算法）](https://blog.csdn.net/qq_42111463/article/details/84146915)<br>
+[什么是计数排序？](https://www.cnblogs.com/kyoner/p/10604781.html)<br>
+[一文弄懂计数排序算法！](https://www.cnblogs.com/xiaochuan94/p/11198610.html)
 
 ### 要点
 * 无需排序
