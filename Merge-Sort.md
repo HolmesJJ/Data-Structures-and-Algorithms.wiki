@@ -83,7 +83,7 @@ public static void merge(int[] arr, int left, int middle, int right) {
     int[] leftArr = new int[leftSize];
     int[] rightArr = new int[rightSize];
 
-    // 注意用i = left，而不是i = left；用j = middle + 1，而不是j = 0
+    // 注意用i = left，而不是i = 0；用j = middle + 1，而不是j = 0
     // 是因为我们始终都只是在操作arr这个数组
     // 用left，middle，right这三个变量来控制arr数组中某一个片段
     for (int i = left; i <= middle; i++) {
