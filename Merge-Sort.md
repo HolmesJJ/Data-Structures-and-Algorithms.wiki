@@ -199,6 +199,9 @@ public static void mergeSort(int[] arr) {
 }
 ```
 
+### 时间复杂度分析
+<img width="788" alt="merge_sort" src="https://user-images.githubusercontent.com/62185825/109636431-8c9f0d00-7b86-11eb-89c3-605f9d9b6bd1.png">
+
 ### 要点
 * N个节点完全二叉树的高度：**log2N + 1**
 * 既可以升序排序，也可以降序排序，把merge方法中的if中的 `leftArr[i] < rightArr[j]` 改为 `leftArr[i] > rightArr[j]` 即可
