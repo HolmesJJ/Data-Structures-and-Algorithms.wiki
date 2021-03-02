@@ -3,11 +3,16 @@
 
 ### 图解
 **前序遍历 (Pre-order Traversal)：首先访问根节点，然后遍历左子树，最后遍历右子树**<br>
+<img width="788" alt="binary_tree" src="https://user-images.githubusercontent.com/62185825/109685076-d9e9a180-7bbb-11eb-8608-26af90682ead.gif">
 
 **中序遍历 (In-order Traversal)：首先遍历左子树，然后访问根节点，最后遍历右子树**<br>
+<img width="788" alt="binary_tree" src="https://user-images.githubusercontent.com/62185825/109685159-f2f25280-7bbb-11eb-8a41-115a72d89779.gif">
 
 **后序遍历 (Post-order Traversal)：首先遍历左子树，然后遍历右子树，最后访问根节点**<br>
+<img width="788" alt="binary_tree" src="https://user-images.githubusercontent.com/62185825/109685211-000f4180-7bbc-11eb-94b8-c6a3056d27bd.gif">
 
+**层次遍历**<br>
+<img width="788" alt="binary_tree" src="https://user-images.githubusercontent.com/62185825/109685336-1fa66a00-7bbc-11eb-9173-25cea6b8ccf1.gif">
 
 ### 详解
 [深入学习二叉树(一) 二叉树基础](https://www.jianshu.com/p/bf73c8d50dc2)<br>
