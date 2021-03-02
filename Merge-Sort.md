@@ -232,6 +232,7 @@ public static void mergeSort(int[] arr, int left, int right, int[] tempArray) {
 ```
 
 写法2优化：通过交换arr1和arr2，节省copy步骤
+```
 public static void mergeSort(int[] arr1, int[] arr2, int left, int right) {
     if (left = right) then return;
     else:
