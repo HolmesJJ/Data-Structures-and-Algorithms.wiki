@@ -250,6 +250,9 @@ public static void mergeSort(int[] arr1, int[] arr2, int left, int right) {
 }
 ```
 
+### 递归步骤分析
+<img width="788" alt="merge_sort" src="https://user-images.githubusercontent.com/62185825/109743314-71c2ac00-7c0b-11eb-9aab-c00c59c159a3.png">
+
 ### 要点
 * N个节点完全二叉树的高度：**log2N + 1**
 * 既可以升序排序，也可以降序排序，把merge方法中的if中的 `leftArr[i] < rightArr[j]` 改为 `leftArr[i] > rightArr[j]` 即可
