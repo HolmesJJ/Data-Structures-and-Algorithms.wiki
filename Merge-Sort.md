@@ -251,7 +251,7 @@ public static void mergeSort(int[] arr1, int[] arr2, int left, int right) {
 ```
 
 ### 递归步骤分析
-<img width="788" alt="merge_sort" src="https://user-images.githubusercontent.com/62185825/109743314-71c2ac00-7c0b-11eb-9aab-c00c59c159a3.png">
+<img width="788" alt="merge_sort" src="https://user-images.githubusercontent.com/62185825/109744495-5c4e8180-7c0d-11eb-9256-36dc641e2e17.png">
 
 ### 要点
 * N个节点完全二叉树的高度：**log2N + 1**
