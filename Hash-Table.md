@@ -211,7 +211,6 @@ public class HashMap<K, V> {
 ```
 
 ### Java中HashMap和TreeMap
-
 * HashMap和TreeMap的method都很像，均属于Java集合Map，**但是HashMap没有与顺序相关的method**
 * **HashMap是基于哈希表（符号表Symbol Table），TreeMap是基于红黑树（字典树Dictionary）**
 * Map<Key, Value>中所有的键值对的类型都是一致，例如Map<Integer, String>代表全部的key都是Integer，全部的value都是String
@@ -249,8 +248,11 @@ public class HashMap<K, V> {
 [Java HashMap](http://www.yiidian.com/java-collection/java-hashmap.html)
 
 ### 要点
-1. **哈希表是符号表的一种**
-2. **哈希冲突collision是无法避免的**，对于值k1和k2，当h(k1) = h(k2)，就会产生冲突
-3. 一般假设哈希函数计算的时间复杂度为**cost(h) = O(1)**
-4. **搜索最好和平均的时间复杂度是O(1 + cost(h))；使用拉链法Chaining时，当全部的值都存在同一个key的位置下，最差的时间复杂度是O(n + cost(h))**
-5. **插入最好和平均的时间复杂度是O(1 + cost(h))，使用拉链法Chaining时，头插法最坏的时间复杂度是O(1 + cost(h))；尾插法最坏的时间复杂度是O(n + cost(h))**
+* **哈希表是符号表的一种**
+* **哈希冲突collision是无法避免的**，对于值k1和k2，当h(k1) = h(k2)，就会产生冲突
+* 一般假设哈希函数计算的时间复杂度为**cost(h) = O(1)**
+* **搜索最好和平均的时间复杂度是O(1 + cost(h))；使用拉链法Chaining时，当全部的值都存在同一个key的位置下，最差的时间复杂度是O(n + cost(h))**
+* **插入最好和平均的时间复杂度是O(1 + cost(h))，使用拉链法Chaining时，头插法最坏的时间复杂度是O(1 + cost(h))；尾插法最坏的时间复杂度是O(n + cost(h))**
+* **拉链法总空间O(m + n)**
+    * 表大小: m
+    * 链表大小: n
