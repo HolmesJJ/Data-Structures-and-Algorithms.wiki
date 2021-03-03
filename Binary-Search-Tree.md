@@ -5,7 +5,7 @@
 <img width="788" alt="binary_search_tree" src="https://user-images.githubusercontent.com/62185825/109736785-e09a0800-7bff-11eb-9077-10da0d2e4049.gif">
 
 ### 详解
-[二叉树前驱节点与后继节点](https://blog.csdn.net/hpcds/article/details/88706413)
+
 
 ### 标准写法
 步骤1: 定义Tree的接口，即Tree应该有的功能<br>
