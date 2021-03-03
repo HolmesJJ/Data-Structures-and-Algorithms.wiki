@@ -22,8 +22,7 @@
 [二叉树的前序遍历、中序遍历和后序遍历之间还原二叉树](https://blog.csdn.net/ailunlee/article/details/80755357)<br>
 [二叉树前驱节点与后继节点](https://blog.csdn.net/hpcds/article/details/88706413)
 
-### 与空间复杂度
-
+### 时间复杂度
 | | 先序遍历 | 中序遍历 | 后序遍历 | 层次遍历 | 高度height |
 | :----: | :----: | :----: | :----: | :----: | :----: |
 | 时间复杂度 | O(n) | O(n) | O(n) | O(n) | O(h) |
