@@ -19,7 +19,8 @@
 [二叉树的详解与实现](https://blog.csdn.net/hellowd123/article/details/99692395)<br>
 [树的层次遍历](https://blog.csdn.net/tianjindong0804/article/details/87359564)<br>
 [Binary Tree 二叉树](https://lesley0416.github.io/2019/04/02/leetcode_explore_binary_tree/)<br>
-[二叉树的前序遍历、中序遍历和后序遍历之间还原二叉树](https://blog.csdn.net/ailunlee/article/details/80755357)
+[二叉树的前序遍历、中序遍历和后序遍历之间还原二叉树](https://blog.csdn.net/ailunlee/article/details/80755357)<br>
+[二叉树前驱节点与后继节点](https://blog.csdn.net/hpcds/article/details/88706413)
 
 ### 标准写法
 步骤1: 定义Tree的接口，即Tree应该有的功能
