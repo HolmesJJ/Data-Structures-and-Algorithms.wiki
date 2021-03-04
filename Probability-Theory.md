@@ -1,5 +1,5 @@
 ### 入门链接
-[分布列 数学期望 方差](https://www.bilibili.com/video/BV1Jk4y1k7T)
+[分布列 数学期望 方差](https://www.bilibili.com/video/BV1Jk4y1k7TP)
 
 ### 详解
 [数学期望的性质有哪些？](https://zhidao.baidu.com/question/346538160.html)<br>
