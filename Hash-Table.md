@@ -247,6 +247,14 @@ public class HashMap<K, V> {
 [Java TreeMap](http://www.yiidian.com/java-collection/java-treemap.html)<br>
 [Java HashMap](http://www.yiidian.com/java-collection/java-hashmap.html)
 
+### 时间复杂度分析
+若n为元素value的总数量，m是桶key的总数量，则一个元素i在一个桶j的概率为Pr(i, j) = 1/m（元素i只可能在其中一个桶），根据两点分布，可以得到一个元素i在一个桶j的分布列
+| 元素i在桶j | 元素i不在桶j |
+| :----: | :----: |
+| 1/m | 1 - 1/m |
+
+
+
 ### 要点
 * **哈希表是符号表的一种**
 * **key的位置是固定的，不能随意变化**
