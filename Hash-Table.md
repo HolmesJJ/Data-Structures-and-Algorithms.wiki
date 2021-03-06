@@ -271,6 +271,7 @@ public static int hashCode(long value) {
 **String**
 * [科普：为什么 String hashCode 方法选择数字31作为乘子](https://segmentfault.com/a/1190000010799123)
 * [为什么Java String哈希乘数为31？](https://juejin.cn/post/6844903683361079309)
+* **31是质数，且31 = 2^5 - 1**
 ```
 public static int hashCode(byte[] value) {
     int h = 0;
