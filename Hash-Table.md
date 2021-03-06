@@ -17,7 +17,8 @@
 [哈希表中数组的容量为什么是质数](https://blog.csdn.net/Mark2When/article/details/71076416)<br>
 [哈希表——线性探测法、链地址法、查找成功、查找不成功的平均长度](https://blog.csdn.net/u011080472/article/details/51177412)<br>
 [哈希表针对冲突的两种方式优缺点是什么?](https://www.zhihu.com/question/47258682)<br>
-[开放定址法——线性探测(Linear Probing)](https://www.cnblogs.com/hongshijie/p/9419387.html)
+[开放定址法——线性探测(Linear Probing)](https://www.cnblogs.com/hongshijie/p/9419387.html)<br>
+[数据结构与算法-哈希算法-Hash函数&装载因子&动态扩容](https://blog.csdn.net/younow22/article/details/112177983)
 
 ### 标准写法（拉链法Chaining和线性探测开放寻址法Linear Probing Open Addressing HashMap）
 步骤1: 哈希结点HashNode
@@ -467,3 +468,8 @@ public static int hashCode(byte[] value) {
 * **线性探测容易产“聚集Clusters”现象**。当表中的第i、i+1、i+2的位置上已经存储某些关键字，则下一次哈希地址为i、i+1、i+2、i+3的关键字都将企图填入到i+3的位置上，这种**多个哈希地址不同的关键字争夺同一个后继哈希地址的现象称为“聚集Clusters”**
     * 线性探测法一个很大的弊端就是当散列表中插入的数据越来越多时，散列冲突发生的可能性就会越来越大，空闲位置会越来越少，线性探测的时间就会越来越久。**极端情况下，需要从头到尾探测整个散列表，所以最坏情况下的时间复杂度为O(n)**
     * **如果哈希表已满1/4，则将出现以下大小的“聚集Clusters”: θ(logn)**
+* 装载因子Load Factor是表示Hsah表中元素的填满的程度
+    * 若装载因子越大，填满的元素越多：好处是空间利用率高了；坏处是冲突的机会加大了
+    * 反之，若装载因子越小，填满的元素越少：好处是冲突的机会减小了；坏处是空间浪费多了
+    * 冲突的机会越大，则查找的成本越高；反之，查找的成本越小
+    * 因此，必须在“冲突的机会”与“空间利用率”之间寻找一种平衡与折衷
