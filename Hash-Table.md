@@ -15,7 +15,9 @@
 [互联网公司面试经——你不得不知道的哈希表](https://www.cnblogs.com/hunternet/p/11324945.html)<br>
 [Hash时取模一定要模质数吗](https://www.zhihu.com/question/20806796)<br>
 [哈希表中数组的容量为什么是质数](https://blog.csdn.net/Mark2When/article/details/71076416)<br>
-[哈希表——线性探测法、链地址法、查找成功、查找不成功的平均长度](https://blog.csdn.net/u011080472/article/details/51177412)
+[哈希表——线性探测法、链地址法、查找成功、查找不成功的平均长度](https://blog.csdn.net/u011080472/article/details/51177412)<br>
+[哈希表针对冲突的两种方式优缺点是什么?](https://www.zhihu.com/question/47258682)<br>
+[开放定址法——线性探测(Linear Probing)](https://www.cnblogs.com/hongshijie/p/9419387.html)
 
 ### 标准写法（简易版拉链法HashMap）
 步骤1: 哈希结点HashNode
