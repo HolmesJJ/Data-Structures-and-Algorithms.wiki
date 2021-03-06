@@ -19,7 +19,7 @@
 [哈希表针对冲突的两种方式优缺点是什么?](https://www.zhihu.com/question/47258682)<br>
 [开放定址法——线性探测(Linear Probing)](https://www.cnblogs.com/hongshijie/p/9419387.html)
 
-### 标准写法（简易版拉链法HashMap）
+### 标准写法（拉链法和线性探测开放寻址法HashMap）
 步骤1: 哈希结点HashNode
 ```
 // 一个HashNode包括一对key和value
