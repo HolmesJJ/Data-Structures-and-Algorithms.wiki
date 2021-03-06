@@ -216,7 +216,7 @@ public class HashMap<K, V> {
 * Map<Key, Value>中所有的键值对的类型都是一致，例如Map<Integer, String>代表全部的key都是Integer，全部的value都是String
 * 所有的key都不重复，若存在键值对key=1 value="abc"，若再插入key=1 value="def"，原来的值abc就会被覆盖
 * **containsValue效率不高，介于O(n)和O(n^2)之间**，更接近于O(n)，取决于key的hash重合度，如果所有的value都分布于单独的key，则复杂度就是O(n)
-* **hashMap的get方法中会比较两个key的hash值和比较两个key是否相等**，因此一定要Override hashCode()和equals()
+* **hashMap的get方法中会比较两个key的hash值和比较两个key是否相等**，因此**一定要Override hashCode()和equals()**
 ```
 public V get(Object key) {
     if (key == null) return getForNullKey();
