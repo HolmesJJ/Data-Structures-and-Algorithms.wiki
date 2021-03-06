@@ -247,6 +247,41 @@ public class HashMap<K, V> {
 [Java TreeMap](http://www.yiidian.com/java-collection/java-treemap.html)<br>
 [Java HashMap](http://www.yiidian.com/java-collection/java-hashmap.html)
 
+### Java Hash Functions
+**Integer**
+* hashCode始终是32位整数
+* 每个32位整数都会获得唯一的hashCode
+```
+public static int hashCode(int value) {
+    return value;
+}
+```
+
+**Long**
+* long是64位，int是32位，而hash值是int类型，因此需要将64位转化为小于等于32位
+* 让高位和低位都能够参与到hash运算中，让结果离散
+* 核心逻辑：long的hash值是通过将前半段和后半段异或得到的
+* [为什么XOR是组合哈希的默认方法？](https://www.imooc.com/wenda/detail/592012)
+```
+public static int hashCode(long value) {
+    return (int)(value ^ (value >>> 32));
+}
+```
+
+**String**
+* [科普：为什么 String hashCode 方法选择数字31作为乘子](https://segmentfault.com/a/1190000010799123)
+* [为什么Java String哈希乘数为31？](https://juejin.cn/post/6844903683361079309)
+```
+public static int hashCode(byte[] value) {
+    int h = 0;
+    int length = value.length >> 1;
+    for (int i = 0; i < length; i++) {
+        h = 31 * h + getChar(value, i);
+    }
+    return h;
+}
+```
+
 ### 时间复杂度分析
 若n为元素value的总数量，m是桶key的总数量
 * 一个元素i被放在一个桶j的概率为**P = 1/m**（元素i只可能被放在其中一个桶j），此时桶j中的元素就会+1
@@ -270,7 +305,8 @@ public class HashMap<K, V> {
 * 一般假设哈希函数计算的时间复杂度为**cost(h) = O(1)**
 * **若n为元素value的总数量，m是桶key的总数量，搜索（插入需要区分头插法还是尾插法）的时间复杂度是O(n/m + cost(h))**
     * **搜索最好和平均的时间复杂度是O(1 + cost(h))，即o(1)；使用拉链法Chaining时，当全部的值都存在同一个key的位置下，最差的时间复杂度是O(n + cost(h))**
-    * **插入最好和平均的时间复杂度是O(1 + cost(h))，即o(1);使用拉链法Chaining时，头插法最坏的时间复杂度是O(1 + cost(h))；尾插法最坏的时间复杂度是O(n + cost(h))**
+    * **插入最好和平均的时间复杂度是O(1 + cost(h))，即o(1)；使用拉链法Chaining时，头插法最坏的时间复杂度是O(1 + cost(h))；尾插法最坏的时间复杂度是O(n + cost(h))**
+    * **插入n个元素的期望最高时间复杂度是Θ(logn / loglogn)**，等同于将n个球放进m = n个容器中，容器中最多有多少个球
 * **拉链法总空间O(m + n)**
     * 表大小: m
     * 链表大小: n
