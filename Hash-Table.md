@@ -385,7 +385,7 @@ public V get(Object key) {
 [Java TreeMap](http://www.yiidian.com/java-collection/java-treemap.html)<br>
 [Java HashMap](http://www.yiidian.com/java-collection/java-hashmap.html)
 
-### Java Hash Functions
+### Java哈希函数
 **Integer**
 * hashCode始终是32位整数
 * 每个32位整数都会获得唯一的hashCode
@@ -424,6 +424,16 @@ public static int hashCode(byte[] value) {
 }
 ```
 
+### 哈希函数的特性
+好的哈希函数的两个属性：
+1. 对于每一个元素i，h(key，i)能够覆盖所有的存储桶
+    * 对于每个存储桶j，都有一些元素i使得：h(key，i) = j (元素均匀分布在每一个桶)
+    * 哈希函数是{1...m}的全排列 (元素均匀分布在每一个桶)
+    * **线性探测能够实现这点**
+2. 均匀散列假设Simple Uniform Hashing Assumption
+    * 我们使用的哈希函数能够均匀并独立地将所有的键散布于0到M-1之间，散布方式为M!种（假设元素数量和桶的数量一致）
+    * **线性探测不能实现这点**，例：对于有相同key的4个值A, B, C, D, 他们的散布方式只能是{A, B, C, D}, {B, C, D, A}, {C, D, A, B}, {D, A, B, C}，不符合上面的**均匀并独立**的要求
+
 ### 时间复杂度分析
 若n为元素value的总数量，m是桶key的总数量
 * 一个元素i被放在一个桶j的概率为**P = 1/m**（元素i只可能被放在其中一个桶j），此时桶j中的元素就会+1
@@ -452,3 +462,5 @@ public static int hashCode(byte[] value) {
 * **拉链法总空间O(m + n)**
     * 表大小: m
     * 链表大小: n
+* **线性探测容易产“聚集Clusters”现象**。当表中的第i、i+1、i+2的位置上已经存储某些关键字，则下一次哈希地址为i、i+1、i+2、i+3的关键字都将企图填入到i+3的位置上，这种**多个哈希地址不同的关键字争夺同一个后继哈希地址的现象称为“聚集Clusters”**
+    * 线性探测法一个很大的弊端就是当散列表中插入的数据越来越多时，散列冲突发生的可能性就会越来越大，空闲位置会越来越少，线性探测的时间就会越来越久。**极端情况下，需要从头到尾探测整个散列表，所以最坏情况下的时间复杂度为O(n)**
