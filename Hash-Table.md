@@ -261,8 +261,10 @@ public static int hashCode(int value) {
 * long是64位，int是32位，而hash值是int类型，因此需要将64位转化为小于等于32位
 * 让高位和低位都能够参与到hash运算中，让结果离散
 * 核心逻辑：long的hash值是通过将前半段和后半段异或得到的
-<img width="300" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/110206394-4d3f2c00-7eb8-11eb-871c-9686a1a3d270.png">
 * [为什么XOR是组合哈希的默认方法？](https://www.imooc.com/wenda/detail/592012)
+
+<img width="500" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/110206394-4d3f2c00-7eb8-11eb-871c-9686a1a3d270.png">
+
 ```
 public static int hashCode(long value) {
     return (int)(value ^ (value >>> 32));
