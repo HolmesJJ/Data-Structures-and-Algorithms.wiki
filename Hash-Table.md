@@ -14,7 +14,8 @@
 [散列表（哈希表）及其存储结构和特点详解](http://data.biancheng.net/view/107.html)<br>
 [互联网公司面试经——你不得不知道的哈希表](https://www.cnblogs.com/hunternet/p/11324945.html)<br>
 [Hash时取模一定要模质数吗](https://www.zhihu.com/question/20806796)<br>
-[哈希表中数组的容量为什么是质数](https://blog.csdn.net/Mark2When/article/details/71076416)
+[哈希表中数组的容量为什么是质数](https://blog.csdn.net/Mark2When/article/details/71076416)<br>
+[哈希表——线性探测法、链地址法、查找成功、查找不成功的平均长度](https://blog.csdn.net/u011080472/article/details/51177412)
 
 ### 标准写法（简易版拉链法HashMap）
 步骤1: 哈希结点HashNode
@@ -28,10 +29,21 @@ public class HashNode<K, V> {
     // 这里使用拉链法，需要使用LinkedList记录下一个结点
     private HashNode<K, V> next;
 
+    // 这里使用开放寻址法（线性探测），需要使用isDeleted标记当前结点是被删除的结点
+    private final boolean isDeleted;
+
     public HashNode(K key, V value) {
         this.key = key;
         this.value = value;
+        this.isDeleted = false;
     }
+
+    public HashNode(boolean isDeleted) {
+        this.key = null;
+        this.value = null;
+        this.isDeleted = true;
+    }
+
 
     public K getKey() {
         return key;
@@ -51,6 +63,10 @@ public class HashNode<K, V> {
 
     public void setNext(HashNode<K, V> next) {
         this.next = next;
+    }
+
+    public boolean isDeleted() {
+        return isDeleted;
     }
 }
 ```
@@ -91,7 +107,7 @@ public class HashMap<K, V> {
         return hashCode % numBuckets;
     }
 
-    // 添加一个键值对
+    // 添加一个键值对（拉链法）
     public void add(K key, V value) {
         // 获取哪个桶
         int bucketIndex = getBucketIndex(key);
@@ -112,6 +128,40 @@ public class HashMap<K, V> {
         head = bucketArray.get(bucketIndex);
         HashNode<K, V> newHashNode = new HashNode<>(key, value);
         newHashNode.setNext(head);
+        bucketArray.set(bucketIndex, newHashNode);
+        // 哈希结点+1
+        size++;
+        // 判断当前的哈希结点的数量是否已经占据了70%的桶，需要根据实际情况调整
+        if ((1.0 * size) / numBuckets >= CRISIS) {
+            generateBiggerBucketArray();
+        }
+    }
+
+    // 添加一个键值对（开放寻址法：线性探测）
+    public void add2(K key, V value) {
+        // 获取哪个桶
+        int bucketIndex = getBucketIndex(key);
+        // 获取当前的这个桶的第一个哈希结点HashNode
+        HashNode<K, V> head = bucketArray.get(bucketIndex);
+
+        // 判断这个桶的元素的HashNode，看看是否有相同的key
+        // 这里的大前提是假设hashCode是唯一的，应该寻找更好的方法给不同的key计算唯一值
+        // 若有，替换这个key的值为新的值
+        // 对于开放寻址法（线性探测），被标记为deleted的元素也被认为是null
+        while (head != null && !head.isDeleted()) {
+            // 比较两个key用hashCode比较
+            if (head.getKey().hashCode() == key.hashCode()) {
+                head.setValue(value);
+                return;
+            }
+            // 继续寻找下一个位置
+            bucketIndex++;
+            // 注意：如果遍历到尾部都没有找到空闲的位置，那么就再从表头开始找，直到找到为止
+            bucketIndex = bucketIndex % bucketArray.size();
+            head = bucketArray.get(bucketIndex);
+        }
+        // 若无，把新的值插入该桶中
+        HashNode<K, V> newHashNode = new HashNode<>(key, value);
         bucketArray.set(bucketIndex, newHashNode);
         // 哈希结点+1
         size++;
@@ -143,7 +193,7 @@ public class HashMap<K, V> {
         }
     }
 
-    // 根据key获取值
+    // 根据key获取值（拉链法）
     public V get(K key) {
         // 获取哪个桶
         int bucketIndex = getBucketIndex(key);
@@ -163,7 +213,37 @@ public class HashMap<K, V> {
         return null;
     }
 
-    // 根据key删除一个哈希结点
+    // 根据key获取值（开放寻址法：线性探测）
+    public V get2(K key) {
+        // 获取哪个桶
+        int initialIndex = getBucketIndex(key);
+        int bucketIndex = initialIndex;
+        // 获取当前的这个桶的第一个哈希结点HashNode
+        HashNode<K, V> head = bucketArray.get(bucketIndex);
+        // 判断这个桶的元素的HashNode，看看是否有相同的key
+        // 这里的大前提是假设hashCode是唯一的，应该寻找更好的方法给不同的key计算唯一值
+        // 若有，则返回该值
+        while (head != null) {
+            // 对于开放寻址法（线性探测），被标记为deleted的元素会直接跳过
+            // 比较两个key用hashCode比较
+            if (!head.isDeleted() && head.getKey().hashCode() == key.hashCode()) {
+                return head.getValue();
+            }
+            // 继续寻找下一个位置
+            bucketIndex++;
+            if (initialIndex == bucketIndex) {
+                // 若循环一次都无，返回空值
+                return null;
+            }
+            // 注意：如果遍历到尾部都没有找到元素，那么就再从表头开始找，直到找到为止
+            bucketIndex = bucketIndex % bucketArray.size();
+            head = bucketArray.get(bucketIndex);
+        }
+        // 若无，返回空值
+        return null;
+    }
+
+    // 根据key删除一个哈希结点（拉链法）
     public V remove(K key) {
         // 获取哪个桶
         int bucketIndex = getBucketIndex(key);
@@ -175,8 +255,9 @@ public class HashMap<K, V> {
         // 这里的大前提是假设hashCode是唯一的，应该寻找更好的方法给不同的key计算唯一值
         // 若有，则跳出循环，并记录当前的结点位置
         while (head != null) {
+            // 对于开放寻址法（线性探测），被标记为deleted的元素会直接跳过
             // 比较两个key用hashCode比较
-            if (head.getKey().hashCode() == key.hashCode()) {
+            if (!head.isDeleted() && head.getKey().hashCode() == key.hashCode()) {
                 break;
             }
             prev = head;
@@ -193,6 +274,50 @@ public class HashMap<K, V> {
         // 若prev为空，说明要删除的值刚好是桶的第一个值
         else {
             bucketArray.set(bucketIndex, head.getNext());
+        }
+        // 哈希结点-1
+        size--;
+        // 返回被删除的结点的值
+        return head.getValue();
+    }
+
+    // 根据key删除一个哈希结点（开放寻址法：线性探测）
+    // 对于删除操作稍微有些特别，不能单纯地把要删除的元素设置为空。
+    // 因为在查找的时候，一旦我们通过线性探测方法，找到一个空闲位置，我们就可以认定散列表中不存在这个数据。
+    // 但是，如果这个空闲位置是我们后来删除的，就会导致原来的查找算法失效。
+    // 这里我们可以将删除的元素，特殊标记为 deleted。
+    // 当线性探测查找的时候，遇到标记为 deleted 的空间，并不是停下来，而是继续往下探测。
+    public V remove2(K key) {
+        // 获取哪个桶
+        int initialIndex = getBucketIndex(key);
+        int bucketIndex = getBucketIndex(key);
+        // 获取当前的这个桶的第一个哈希结点HashNode
+        HashNode<K, V> head = bucketArray.get(bucketIndex);
+        // 判断这个桶的元素的HashNode，看看是否有相同的key
+        // 这里的大前提是假设hashCode是唯一的，应该寻找更好的方法给不同的key计算唯一值
+        // 若有，则跳出循环，并记录当前的结点位置
+        while (head != null) {
+            // 比较两个key用hashCode比较
+            if (head.getKey().hashCode() == key.hashCode()) {
+                break;
+            }
+            // 继续寻找下一个位置
+            bucketIndex++;
+            if (initialIndex == bucketIndex) {
+                // 若循环一次都无，返回空值
+                return null;
+            }
+            // 注意：如果遍历到尾部都没有找到元素，那么就再从表头开始找，直到找到为止
+            bucketIndex = bucketIndex % bucketArray.size();
+            head = bucketArray.get(bucketIndex);
+        }
+        // 若无，则说明当前的key并没有对应的值，返回空值
+        if (head == null) {
+            return null;
+        }
+        // 不能直接删除，应该将删除的元素，特殊标记为deleted
+        else {
+            bucketArray.set(bucketIndex, new HashNode<>(true));
         }
         // 哈希结点-1
         size--;
