@@ -104,3 +104,8 @@
 
 改进方法：（用数组装字符）<br>
 <img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/109103502-f3c35880-7765-11eb-9618-bf3451964aa6.png">
+
+### 要点
+* **若T(n)是一个k次多项式，可得T(n) = O(n^k)**
+* **若T(n) = O(f(n))和S(n) = O(g(n))，可得T(n) + S(n) = O(f(n) + g(n))**
+* **若T(n) = O(f(n))和S(n) = O(g(n))，可得T(n) * S(n) = O(f(n) * g(n))**
