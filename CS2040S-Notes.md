@@ -18,6 +18,11 @@
 </details>
 
 <details>
+<summary><strong>Search</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Peak-Finding">Peak Finding寻找峰值</a>
+</details>
+
+<details>
 <summary><strong>Sort</strong></summary>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/快速记忆法">快速记忆法</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Bogo-Sort">Bogo Sort</a><br>
