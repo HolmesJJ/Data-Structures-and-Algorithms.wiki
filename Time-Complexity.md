@@ -110,4 +110,4 @@
 * **若T(n) = O(f(n))和S(n) = O(g(n))，可得T(n) + S(n) = O(f(n) + g(n))**
 * **若T(n) = O(f(n))和S(n) = O(g(n))，可得T(n) * S(n) = O(f(n) * g(n))**
 * **log(n!) = O(nlogn)**<br>
-    <img width="300" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/110247299-81911600-7fa6-11eb-804c-f5d06ab85cd1.png">
+    <img width="250" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/110247299-81911600-7fa6-11eb-804c-f5d06ab85cd1.png">
