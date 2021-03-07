@@ -4,7 +4,8 @@
 
 ### 详解
 [平摊分析概念以及知识点](https://blog.csdn.net/yalishadaa/article/details/54926792)<br>
-[平摊分析](https://www.cnblogs.com/lwp-nicol/p/14001159.html)
+[平摊分析](https://www.cnblogs.com/lwp-nicol/p/14001159.html)<br>
+[关于平摊分析、表的扩增、势能分析初步理解](https://www.jianshu.com/p/cfa2d999fc2f)
 
 ### 要点
 * **定义：若k次操作的总开销<=kT(n)，则平摊开销是T(n)**
