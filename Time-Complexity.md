@@ -16,6 +16,9 @@
 ### 大O标记法
 **定义：若存在一个常数c > 0和n0 > 0，对于任意的n > n0，使得T(n) <= cf(n)，则可得到T(n) = O(f(n))**
 
+<img width="350" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/110245345-a1700c00-7f9d-11eb-845a-0f817833d70e.png">
+<img width="350" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/110245360-ab920a80-7f9d-11eb-863e-9c61e14c294f.png">
+
 | T(n) | f(n) | big-O |
 | :----: | :----: | :----: |
 | T(n) = 1000n | f(n) = n | T(n) = O(n) |
