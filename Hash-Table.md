@@ -19,7 +19,8 @@
 [哈希表针对冲突的两种方式优缺点是什么?](https://www.zhihu.com/question/47258682)<br>
 [开放定址法——线性探测(Linear Probing)](https://www.cnblogs.com/hongshijie/p/9419387.html)<br>
 [数据结构与算法-哈希算法-Hash函数&装载因子&动态扩容](https://blog.csdn.net/younow22/article/details/112177983)<br>
-[散列表(hash table)——算法导论(13)](https://www.cnblogs.com/dongkuo/p/4853242.html)
+[散列表(hash table)——算法导论(13)](https://www.cnblogs.com/dongkuo/p/4853242.html)<br>
+[关于平摊分析、表的扩增、势能分析初步理解](https://www.jianshu.com/p/cfa2d999fc2f)
 
 ### 标准写法（拉链法Chaining和线性探测开放寻址法Linear Probing Open Addressing HashMap）
 步骤1: 哈希结点HashNode
@@ -457,7 +458,7 @@ public static int hashCode(byte[] value) {
 * **一个桶中元素的期望（个数）= 对于n个元素，每个元素被放在一个桶中元素的期望（个数）的和 = nE(X) = n/m**
 * **n/m是平均每个桶的元素数量，一般情况下n和m不会差很远，可以认为是O(1)**
 
-### 动态扩容Grow和缩容Shrink
+### 动态扩容Grow
 1. 选择新的哈希表大小n并初始化
 2. 选择新的哈希函数h (好的哈希函数与哈希表的大小相关)
 3. 为原表中的每个元素通过新的哈希函数计算出新的位置，并储存到新的表中
@@ -483,7 +484,16 @@ public static int hashCode(byte[] value) {
 * **扩容的总时间复杂度是O(m1 + (m1^2) + (m1^2)^2 + ... + n)**
 * 假设初始哈希表大小m1 = 2（最坏情况），O(m1 + (m1^2) + (m1^2)^2 + ... + n) = O(m1^(2^0) + m1^(2^1) + m1^(2^2) + ... + n)(n = m1^(2^k) = 2^(2^k)，k为扩容次数，因此k = logn，代入等比数列求和公式可得) = O(4n - 1) = **O(n)**，然而这只是第k次扩容后刚好为n的情况
 * 若第k-1次扩容2^(k-1) = n - 1（最坏情况，还差一个元素，但仍需要做一个扩容），此时扩容的总时间复杂度已接近O(n)，但仍需要一次扩容，而一次扩容的时间复杂度是O(n^2)，因此最终完成扩容的总时间复杂度是O(n^2)
-* 非常浪费空间
+* **非常浪费空间**
+
+### 动态缩容Shrink
+
+### [平摊分析](https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Amortized-Analysis)
+记帐法Accounting Method：想像有一个银行账户，算法的每步操作是向银行账户提钱
+* 插入k个元素的开销
+    * 需要提出O(k)块钱用于扩容得到大小为k的哈希表
+    * 需要提出O(k)块钱用于插入元素到新的哈希表中
+    * **每步操作的总开销 = O(k + k) / k = O(1)**
 
 ### 要点
 * **哈希表是符号表的一种**
