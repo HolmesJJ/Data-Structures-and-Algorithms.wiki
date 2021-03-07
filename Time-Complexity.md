@@ -13,7 +13,7 @@
 [巧用公式法快速求解时间复杂度](https://www.bilibili.com/video/BV1fi4y1M7Dv)<br>
 [所有的递归算法空间复杂度都是O(n)吗?](https://www.zhihu.com/question/34966480)
 
-### 大O标记法
+### 大O标记法Upper Bound
 **定义：若存在一个常数c > 0和n0 > 0，对于任意的n > n0，使得T(n) <= cf(n)，则可得到T(n) = O(f(n))**
 
 <img width="350" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/110245345-a1700c00-7f9d-11eb-845a-0f817833d70e.png">
@@ -26,7 +26,7 @@
 | T(n) = n^2 | f(n) = n | T(n) ≠ O(n) |
 | T(n) = 13n^2 + n | f(n) = n^2 | T(n) = O(^2) |
 
-### 大Ω标记法
+### 大Ω标记法Lower Bound
 **定义：若存在一个常数c > 0和n0 > 0，对于任意的n > n0，使得T(n) >= cf(n)，则可得到T(n) = Ω(f(n))**
 
 <img width="350" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/110245603-ee081700-7f9e-11eb-8987-d11e07bd919d.png">
@@ -38,7 +38,17 @@
 | T(n) = n^2 | T(n) = Ω(n) |
 | T(n) = 13n^2 + n | T(n) = Ω(n^2) |
 
+### 大θ标记法
+**定义：当且仅当T(n) = O(f(n))和T(n) = Ω(f(n))，可得T(n) = θ(f(n))**
 
+<img width="350" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/110246912-8d7bd880-7fa4-11eb-92a7-40fb1235426d.png">
+
+| T(n) | big-θ |
+| :----: | :----: |
+| T(n) = 1000n | T(n) = θ(n) |
+| T(n) = n | T(n) ≠ θ(1) |
+| T(n) = n^2 | T(n) = θ(n^2) |
+| T(n) = 13n^3 | T(n) ≠ Ω(n^2) |
 
 ### T(n)递归式
 #### 替换法推导
