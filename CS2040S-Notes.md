@@ -86,6 +86,6 @@
 
 <details>
 <summary><strong>Puzzles</strong></summary>
-<a target="_blank" rel="noopener noreferrer" href="https://www.zhihu.com/question/35950050">100人坐飞机，第一个乘客在座位中随便选一个坐下，第100人正确坐到自己坐位的概率是？</a><br>
-<a target="_blank" rel="noopener noreferrer" href="https://www.zhihu.com/question/368106311">如何找出1024人中的17个间谍？</a>
+<a target="_blank" rel="noopener noreferrer" href="https://www.zhihu.com/question/368106311">如何找出1024人中的17个间谍？</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://www.zhihu.com/question/35950050">100人坐飞机，第一个乘客在座位中随便选一个坐下，第100人正确坐到自己坐位的概率是？</a>
 </details>
