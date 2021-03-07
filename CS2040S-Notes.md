@@ -13,7 +13,8 @@
 
 <details>
 <summary><strong>Complexity</strong></summary>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Time-Complexity">Time Complexity时间复杂度</a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Time-Complexity">Time Complexity时间复杂度</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Amortized-Analysis">Amortized Analysis平摊分析</a>
 </details>
 
 <details>
