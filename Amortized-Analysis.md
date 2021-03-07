@@ -1,8 +1,11 @@
-
+### 图解
+<img width="350" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/110229948-07ca3f80-7f48-11eb-959a-c9dd38cfebf0.png">
+<img width="350" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/110229959-2b8d8580-7f48-11eb-915e-d194e8caddad.png">
 
 ### 详解
 [平摊分析概念以及知识点](https://blog.csdn.net/yalishadaa/article/details/54926792)<br>
 [平摊分析](https://www.cnblogs.com/lwp-nicol/p/14001159.html)
+
 
 ### 要点
 * **定义：若k次操作的总开销<=kT(n)，则平摊开销是T(n)**
