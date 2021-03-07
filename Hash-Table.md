@@ -18,7 +18,8 @@
 [哈希表——线性探测法、链地址法、查找成功、查找不成功的平均长度](https://blog.csdn.net/u011080472/article/details/51177412)<br>
 [哈希表针对冲突的两种方式优缺点是什么?](https://www.zhihu.com/question/47258682)<br>
 [开放定址法——线性探测(Linear Probing)](https://www.cnblogs.com/hongshijie/p/9419387.html)<br>
-[数据结构与算法-哈希算法-Hash函数&装载因子&动态扩容](https://blog.csdn.net/younow22/article/details/112177983)
+[数据结构与算法-哈希算法-Hash函数&装载因子&动态扩容](https://blog.csdn.net/younow22/article/details/112177983)<br>
+[散列表(hash table)——算法导论(13)](https://www.cnblogs.com/dongkuo/p/4853242.html)
 
 ### 标准写法（拉链法Chaining和线性探测开放寻址法Linear Probing Open Addressing HashMap）
 步骤1: 哈希结点HashNode
@@ -400,8 +401,8 @@ public static int hashCode(int value) {
 
 **Long**
 * long是64位，int是32位，而hash值是int类型，因此需要将64位转化为小于等于32位
-* 让高位和低位都能够参与到hash运算中，让结果离散
-* 核心逻辑：long的hash值是通过将前半段和后半段异或得到的
+* **让高位和低位都能够参与到hash运算中，让结果离散**
+* **核心逻辑：long的hash值是通过将前半段和后半段异或得到的**
 * [为什么XOR是组合哈希的默认方法？](https://www.imooc.com/wenda/detail/592012)
 
 <img width="500" alt="hash_table" src="https://user-images.githubusercontent.com/62185825/110206394-4d3f2c00-7eb8-11eb-871c-9686a1a3d270.png">
@@ -429,13 +430,16 @@ public static int hashCode(byte[] value) {
 
 ### 哈希函数的特性
 好的哈希函数的两个属性：
-1. 对于每一个元素i，h(key，i)能够覆盖所有的存储桶
-    * 对于每个存储桶j，都有一些元素i使得：h(key，i) = j (元素均匀分布在每一个桶)
-    * 哈希函数是{1...m}的全排列 (元素均匀分布在每一个桶)
+1. **对于每一个元素i，h(key，i)能够覆盖所有的存储桶**
+    * 对于每个存储桶j，都有一些元素i使得：h(key，i) = j **(元素均匀分布在每一个桶)**
+    * 哈希函数是{1...m}的全排列 **(元素均匀分布在每一个桶)**
     * **线性探测能够实现这点**
-2. 均匀散列假设Simple Uniform Hashing Assumption
-    * 我们使用的哈希函数能够均匀并独立地将所有的键散布于0到M-1之间，散布方式为M!种（假设元素数量和桶的数量一致）
+2. **均匀散列假设Simple Uniform Hashing Assumption**
+    * 我们使用的**哈希函数能够均匀并独立地将所有的键散布于0到M-1之间，散布方式为M!种**（假设元素数量和桶的数量一致）
     * **线性探测不能实现这点**，例：对于有相同key的4个值A, B, C, D, 他们的散布方式只能是{A, B, C, D}, {B, C, D, A}, {C, D, A, B}, {D, A, B, C}，不符合上面的**均匀并独立**的要求
+
+### 优化
+**简单均匀散列假设Simple Uniform Hashing Assumption**
 
 ### 时间复杂度分析
 若n为元素value的总数量，m是桶key的总数量
@@ -455,7 +459,7 @@ public static int hashCode(byte[] value) {
 
 ### 要点
 * **哈希表是符号表的一种**
-* **key的位置是固定的，不能随意变化**
+* **key的位置是根据哈希函数计算出并固定的，不能随意变化**
 * **哈希冲突collision是无法避免的**，对于值k1和k2，当h(k1) = h(k2)，就会产生冲突
 * 一般假设哈希函数计算的时间复杂度为**cost(h) = O(1)**
 * **若n为元素value的总数量，m是桶key的总数量，搜索（插入需要区分头插法还是尾插法）的时间复杂度是O(n/m + cost(h))**
