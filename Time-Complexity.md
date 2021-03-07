@@ -26,6 +26,20 @@
 | T(n) = n^2 | f(n) = n | T(n) ≠ O(n) |
 | T(n) = 13n^2 + n | f(n) = n^2 | T(n) = O(^2) |
 
+### 大Ω标记法
+**定义：若存在一个常数c > 0和n0 > 0，对于任意的n > n0，使得T(n) >= cf(n)，则可得到T(n) = Ω(f(n))**
+
+<img width="350" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/110245603-ee081700-7f9e-11eb-8987-d11e07bd919d.png">
+
+| T(n) | big-Ω |
+| :----: | :----: |
+| T(n) = 1000n | T(n) = Ω(1) |
+| T(n) = n | T(n) = Ω(n) |
+| T(n) = n^2 | T(n) = Ω(n) |
+| T(n) = 13n^2 + n | T(n) = Ω(n^2) |
+
+
+
 ### T(n)递归式
 #### 替换法推导
 > **T(1) = 1**<br>
