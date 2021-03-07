@@ -9,7 +9,7 @@
 [java数据结构与算法之平衡二叉树(AVL树)的设计与实现](https://blog.csdn.net/javazejian/article/details/53892797)<br>
 [示例代码](https://github.com/shinezejian/javaStructures)
 
-### 平衡操作（左旋和右旋）
+### 平衡操作（分类和旋转）
 <img width="788" alt="bubble_sort" src="https://user-images.githubusercontent.com/62185825/110244053-e729d600-7f97-11eb-873b-e88b98cb6d1f.jpg"><br>
 <img width="788" alt="bubble_sort" src="https://user-images.githubusercontent.com/62185825/110244086-1b9d9200-7f98-11eb-9998-7d5dfbeb7c55.jpg"><br>
 <img width="788" alt="bubble_sort" src="https://user-images.githubusercontent.com/62185825/110244139-599ab600-7f98-11eb-829f-66c3573ddc3a.jpg"><br>
