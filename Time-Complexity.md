@@ -3,7 +3,8 @@
 [时间复杂度和空间复杂度，大O表示法【数据结构和算法入门2】](https://www.bilibili.com/video/BV14j411f7DJ)
 
 ### 图解
-<img width="788" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/108964582-9c19e400-76b6-11eb-8110-6b786974c7c9.jpeg">
+<img width="518" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/108964582-9c19e400-76b6-11eb-8110-6b786974c7c9.jpeg">
+<img width="270" alt="time-complexity" src="https://user-images.githubusercontent.com/62185825/110247109-75588900-7fa5-11eb-9961-896cd1e95b5b.png">
 
 ### 详解
 [渐近符号 Asymptotic Notation](https://zhuanlan.zhihu.com/p/40151536)<br>
