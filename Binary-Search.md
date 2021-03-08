@@ -7,7 +7,9 @@
 
 ### 详解
 [二分查找有几种写法？它们的区别是什么？](https://www.zhihu.com/question/36132386)<br>
-[详解二分查找算法](https://www.cnblogs.com/kyoner/p/11080078.html)
+[详解二分查找算法](https://www.cnblogs.com/kyoner/p/11080078.html)<br>
+[如何正确的理解循环不变式?](https://www.zhihu.com/question/26700198)<br>
+[循环不变式的理解](https://www.xuebuyuan.com/1071875.html)
 
 ### 标准写法
 步骤1：选中位数
