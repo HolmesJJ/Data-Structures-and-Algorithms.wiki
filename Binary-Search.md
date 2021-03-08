@@ -10,6 +10,62 @@
 [详解二分查找算法](https://www.cnblogs.com/kyoner/p/11080078.html)
 
 ### 标准写法
+步骤1：选中位数
+```
+median = low + (high - low) / 2;
+```
+
+步骤2：终止条件Base Case
+* **不要以 low == high 做终结条件，否则会被跳过**
+* **正确的终结条件是：low > high 也就是搜索空间为空**
+* **满足终结条件以后，返回值完全不需要纠结，直接返回低位 low**
+* **递归版**
+```
+if (low > high) {
+    return low;
+}
+int mid = low + (high - low) / 2;
+...
+```
+* **非递归版**
+```
+int low = 0, high = nums.length - 1;
+while (low <= high) {
+    int mid = low + (high - low)/2;
+    ...
+    return low;
+}
+```
+
+步骤3：
+* **递归版**
+```
+public static int binarySearch(int[] nums, int target, int low, int high) { 
+    if (low > high) {
+        return low;
+    }
+    int mid = low + (high- low) / 2;
+    if (nums[mid] < target) {
+        return binarySearch(nums, target, mid + 1, high);
+    } else {
+        return binarySearch(nums, target, low, mid - 1);
+    }
+}
+```
+* **非递归版**
+```
+public static int binarySearch(int[] nums, int target) { 
+    int low = 0, high = nums.length - 1;
+    while (low <= high) {
+        int mid = low + (high - low) / 2;
+        if (nums[mid] < target) {
+            low = mid + 1;
+        } else { 
+            high = mid - 1;
+        }
+        return low;
+}
+```
 
 ### 场景分析：Tutorial分配
 **题目**
