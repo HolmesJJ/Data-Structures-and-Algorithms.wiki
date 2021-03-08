@@ -1,6 +1,9 @@
 ### 题目
 **峰值元素是指其值⼤于上下左右相邻值的元素**。给定⼀个二维数组arr，找到峰值并返回其索引。**二维数组可能包含多个峰值，返回任何⼀个峰值所在位置即可**。
 
+### 图解
+<img width="500" alt="2d_peak_finding" src="https://user-images.githubusercontent.com/62185825/110274034-df564a00-8008-11eb-8e80-854693b11983.png">
+
 ### 详解
 [二维峰值查找](https://blog.csdn.net/qq_40736036/article/details/88650499)
 
