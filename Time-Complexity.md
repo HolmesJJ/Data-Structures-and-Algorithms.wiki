@@ -60,7 +60,7 @@
 > ...<br>
 > **T(n) = 3^k * T(n/3^k) + 3kn**<br><br>
 > **设 n = 3^k**<br>
-> **得 k = log3n**<br>
+> **得 k = log3n** (3是底数)<br>
 > **T(n) = n * T(1) + 3log3n * n**<br>
 > **T(n) = n * (1 + 3log3n)**<br><br>
 > **T(n) = O(nlogn)**
