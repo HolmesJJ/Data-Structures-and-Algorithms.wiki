@@ -1,5 +1,6 @@
 ### 入门链接
-
+[【老九学堂】二分查找法](https://www.bilibili.com/video/BV1LJ411X76n)<br>
+[LeetCode算法实战：十分钟彻底搞懂二分查找](https://www.bilibili.com/video/BV1DE411w7hr)
 
 ### 图解
 <img width="788" alt="binary_search" src="https://user-images.githubusercontent.com/62185825/110278885-1893b780-8013-11eb-96fc-e38856531a15.gif">
