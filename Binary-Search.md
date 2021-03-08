@@ -1,3 +1,10 @@
+### 入门链接
+
+### 图解
+<img width="788" alt="binary_search" src="https://user-images.githubusercontent.com/62185825/110278885-1893b780-8013-11eb-96fc-e38856531a15.gif">
+
+### 详解
+[二分查找有几种写法？它们的区别是什么？](https://www.zhihu.com/question/36132386)
 
 ### 场景分析：Tutorial分配
 **题目**
