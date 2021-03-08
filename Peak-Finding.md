@@ -65,3 +65,15 @@ public int findPeakElement(int[] arr) {
     return low;
 }
 ```
+
+### 二分法时间复杂度分析
+> **T(1) = 1**<br>
+> **T(n) = T(n/2) + O(1)**<br>
+> <br>
+> **T(n) = T(n/2^2) + O(1) + O(1)**<br>
+> **T(n) = T(n/2^3) + O(1) + O(1) + O(1)**<br>
+> **...**<br>
+> **T(n) = T(n/2^k) + kO(1)**
+> **设 n = 2^k**<br>
+> **得 k = logn**<br>
+> **T(n) = T(1) + lognO(1) = O(logn)**
