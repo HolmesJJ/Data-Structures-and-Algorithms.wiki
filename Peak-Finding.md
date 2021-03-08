@@ -1,8 +1,6 @@
 ### 题目
 **峰值元素是指其值大于左右相邻值的元素**。给你一个输入数组nums，找到峰值元素并返回其索引。**数组可能包含多个峰值**，在这种情况下，返回**任何一个峰值**所在位置即可，你可以假设 **nums[-1] = nums[n] = -∞（两端为-∞）**。
 
-
-
 ### 详解
 [寻找峰值 -- 力扣](https://leetcode-cn.com/problems/find-peak-element/)<br>
 
@@ -28,6 +26,7 @@ public int findPeakElement(int[] arr) {
 }
 ```
 
+**方法二: 递归二分查找（时间复杂度：O(logn)；空间复杂度：O(logn)）**
 ```
 public int findPeakElement(int[] arr) {
     return search(arr, 0, arr.length - 1);
@@ -51,6 +50,7 @@ public int search(int[] arr, int low, int high) {
 }
 ```
 
+**方法三: 迭代二分查找（时间复杂度：O(logn)；空间复杂度：O(1)）**
 ```
 public int findPeakElement(int[] arr) {
     int low = 0, high = arr.length - 1;
