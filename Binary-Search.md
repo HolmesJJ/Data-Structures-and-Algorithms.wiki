@@ -101,8 +101,8 @@ public static int search(int n) {
     * **若目标元素存在于数组中，则有 arr[low] = target**
 * **循环不变式Loop Invariant**
     * arr[low] <= target <= arr[high]
-Interpretation:
-– The key is in the range of the array
+* **解释Interpretation**
+    * **target在数组范围内**
 * **错误检查**
     ```
     if ((A[begin] > key) or (A[end] < key)) {
