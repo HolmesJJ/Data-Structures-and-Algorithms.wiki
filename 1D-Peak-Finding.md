@@ -2,8 +2,7 @@
 **峰值元素是指其值大于左右相邻值的元素**。给你一个输入数组arr，无重复元素，找到峰值元素并返回其索引。**数组可能包含多个峰值**，在这种情况下，返回**任何一个峰值**所在位置即可，你可以假设 **nums[-1] = nums[n] = -∞（两端为-∞）**。
 
 ### 详解
-[寻找峰值 -- 力扣](https://leetcode-cn.com/problems/find-peak-element/)<br>
-[二维峰值查找](https://blog.csdn.net/qq_40736036/article/details/88650499)
+[寻找峰值 -- 力扣](https://leetcode-cn.com/problems/find-peak-element/)
 
 ### 情况分析
 **情况 1. 所有的数字以降序排列：第一个元素即为峰值**<br>
