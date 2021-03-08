@@ -29,8 +29,16 @@
     * **T(m, n) = O(mn) + O(logm)**
 
 **算法3：全局最大值Global Max和局部最大值Local Max（二分搜索 -- 分治思想）**
+
+<img width="500" alt="2d_peak_finding" src="https://user-images.githubusercontent.com/62185825/110274701-61933e00-800a-11eb-8def-94e28571b633.png">
+
 * **思路：与算法1类似，但不需要先找到每一列的最大值，根据给定的二维数组可得知Lm肯定有m个元素，因此可以先对空数组Lm使用寻找峰值法，根据mid指针的位置找到Lm中对应的空元素所代表的列的最大值，比较相邻值判断爬升方向**
     1. **找到Lm中的局部峰值**
     2. **根据mid指针的位置，找到Lm中对应的空元素所代表的列的最大值 0(n)**
     3. **只比较相邻值判断爬升方向**
     4. **最后的一列肯定是纵向最大值，横向峰值**
+
+* **时间复杂度分析**
+
+<img width="788" alt="2d_peak_finding" src="https://user-images.githubusercontent.com/62185825/110274764-90111900-800a-11eb-9ca3-98c82177f3e6.png">
+
