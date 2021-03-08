@@ -19,7 +19,8 @@
 
 <details>
 <summary><strong>Search</strong></summary>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Peak-Finding">Peak Finding寻找峰值</a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/1D-Peak-Finding">1D Peak Finding1维寻找峰值</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/2D-Peak-Finding">2D Peak Finding2维寻找峰值</a>
 </details>
 
 <details>
