@@ -1,10 +1,14 @@
 ### 入门链接
 
+
 ### 图解
 <img width="788" alt="binary_search" src="https://user-images.githubusercontent.com/62185825/110278885-1893b780-8013-11eb-96fc-e38856531a15.gif">
 
 ### 详解
-[二分查找有几种写法？它们的区别是什么？](https://www.zhihu.com/question/36132386)
+[二分查找有几种写法？它们的区别是什么？](https://www.zhihu.com/question/36132386)<br>
+[详解二分查找算法](https://www.cnblogs.com/kyoner/p/11080078.html)
+
+### 标准写法
 
 ### 场景分析：Tutorial分配
 **题目**
@@ -28,3 +32,6 @@ public static int search(int n) {
     return begin;
 }
 ```
+
+### 要点
+* **数组必须是有序的**
