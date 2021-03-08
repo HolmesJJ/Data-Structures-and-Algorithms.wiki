@@ -37,7 +37,7 @@ while (low <= high) {
 }
 ```
 
-步骤3：
+步骤3：完成
 * **递归版**
 ```
 public static int binarySearch(int[] nums, int target, int low, int high) { 
