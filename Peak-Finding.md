@@ -3,6 +3,7 @@
 
 ### 详解
 [寻找峰值 -- 力扣](https://leetcode-cn.com/problems/find-peak-element/)<br>
+[二维峰值查找](https://blog.csdn.net/qq_40736036/article/details/88650499)
 
 ### 情况分析
 **情况 1. 所有的数字以降序排列：第一个元素即为峰值**<br>
