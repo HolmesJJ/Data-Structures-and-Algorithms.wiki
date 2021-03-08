@@ -91,4 +91,21 @@ public static int search(int n) {
 ```
 
 ### 要点
-* **数组必须是有序的**
+* **函数输出Functionality**
+    * **若元素在数组中，则返回元素的索引**
+    * **若元素不在数组中，返回-1**
+* **先决条件Precondition**
+    * **数组必须是有序的**
+    * **必须知道数组的大小**
+* **后置条件Postcondition**
+    * **若目标元素存在于数组中，则有 arr[low] = target**
+* **循环不变式Loop Invariant**
+    * arr[low] <= target <= arr[high]
+Interpretation:
+– The key is in the range of the array
+* **错误检查**
+    ```
+    if ((A[begin] > key) or (A[end] < key)) {
+        System.out.println(“error”);
+    }
+    ```
