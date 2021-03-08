@@ -43,8 +43,15 @@
 <img width="788" alt="2d_peak_finding" src="https://user-images.githubusercontent.com/62185825/110274764-90111900-800a-11eb-9ca3-98c82177f3e6.png">
 
 **算法4：分治思想**
+
+<img width="500" alt="2d_peak_finding" src="https://user-images.githubusercontent.com/62185825/110275092-555bb080-800b-11eb-9707-0117e178c3d2.png">
+
 * **思路：**
-    1. **对二维数组做如下划分，形成四个子区域**
+    1. **对二维数组做如上图的划分，形成四个子区域**
     2. **找到“田”字上的最大元素a**
     3. **若a是峰值，则返回a；否则进入比a大（或等于）的元素所在的区域，递归求解**
         * **图中“田”字上最大元素为20，上方22比它大，进入上方的子区域继续求解**
+
+* **时间复杂度分析**
+
+<img width="788" alt="2d_peak_finding" src="https://user-images.githubusercontent.com/62185825/110275144-73c1ac00-800b-11eb-8afa-a1e9498801b9.png">
