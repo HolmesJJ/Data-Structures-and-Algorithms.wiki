@@ -1,19 +1,30 @@
 ### 题目
-**峰值元素是指其值大于左右相邻值的元素**。给你一个输入数组nums，找到峰值元素并返回其索引。**数组可能包含多个峰值**，在这种情况下，返回**任何一个峰值**所在位置即可。
+**峰值元素是指其值大于左右相邻值的元素**。给你一个输入数组nums，找到峰值元素并返回其索引。**数组可能包含多个峰值**，在这种情况下，返回**任何一个峰值**所在位置即可，你可以假设 **nums[-1] = nums[n] = -∞（两端为-∞）**。
+
+
 
 ### 详解
 [寻找峰值 -- 力扣](https://leetcode-cn.com/problems/find-peak-element/)<br>
 
+### 情况分析
+**情况 1. 所有的数字以降序排列：第一个元素即为峰值**<br>
+<img width="788" alt="peak_finding" src="https://user-images.githubusercontent.com/62185825/110261560-a9ef3380-7feb-11eb-8a80-03eb8fb518a8.png">
+
+**情况 2. 所有的数字以升序排列：最后一个元素为峰值**<br>
+<img width="788" alt="peak_finding" src="https://user-images.githubusercontent.com/62185825/110261655-09e5da00-7fec-11eb-8025-354c8cd64c5b.png">
+
+**情况 3. 峰值出现在中间某处：中间的某个元素为峰值**<br>
+<img width="788" alt="peak_finding" src="https://user-images.githubusercontent.com/62185825/110261676-19fdb980-7fec-11eb-9039-72ea78770962.png">
+
 ### 标准写法
+**方法一: 线性扫描（时间复杂度：O(n)；空间复杂度：O(1)）**
 ```
-public class Solution {
-    public int findPeakElement(int[] nums) {
-        for (int i = 0; i < nums.length - 1; i++) {
-            if (nums[i] > nums[i + 1])
-                return i;
-        }
-        return nums.length - 1;
+public int findPeakElement(int[] arr) {
+    for (int i = 0; i < arr.length - 1; i++) {
+        if (arr[i] > arr[i + 1])
+            return i;
     }
+    return arr.length - 1;
 }
 ```
 
@@ -37,5 +48,20 @@ public int search(int[] arr, int low, int high) {
     else {
         return search(arr, mid + 1, high);
     }
+}
+```
+
+```
+public int findPeakElement(int[] arr) {
+    int low = 0, high = arr.length - 1;
+    // 写low != high也行
+    while (low < high) {
+        int mid = (low + high) / 2;
+        if (arr[mid] > arr[mid + 1])
+            high = mid;
+        else
+            low = mid + 1;    
+    }
+    return low;
 }
 ```
