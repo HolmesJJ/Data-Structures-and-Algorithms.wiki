@@ -28,7 +28,7 @@
     3. **找到Lm中的局部峰值O(logm)**
     * **T(m, n) = O(mn) + O(logm)**
 
-**算法3：全局最大值Global Max和局部最大值Local Max（二分搜索 -- 分治思想）**
+**算法3：全局最大值Global Max和局部最大值Local Max（二分搜索）**
 
 <img width="500" alt="2d_peak_finding" src="https://user-images.githubusercontent.com/62185825/110274701-61933e00-800a-11eb-8def-94e28571b633.png">
 
@@ -42,3 +42,9 @@
 
 <img width="788" alt="2d_peak_finding" src="https://user-images.githubusercontent.com/62185825/110274764-90111900-800a-11eb-9ca3-98c82177f3e6.png">
 
+**算法4：分治思想**
+* **思路：**
+    1. **对二维数组做如下划分，形成四个子区域**
+    2. **找到“田”字上的最大元素a**
+    3. **若a是峰值，则返回a；否则进入比a大（或等于）的元素所在的区域，递归求解**
+        * **图中“田”字上最大元素为20，上方22比它大，进入上方的子区域继续求解**
