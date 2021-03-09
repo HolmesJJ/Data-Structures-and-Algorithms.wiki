@@ -30,7 +30,100 @@
 **若树严重左偏或右偏，h会变成n**
 
 ### 标准写法
-步骤1: 定义Tree的接口，即Tree应该有的功能
+步骤1: 定义Node的接口，即Node应该有的功能
+```
+public interface Node<T> {
+
+    // 获取左结点
+    Node<T> getLeft();
+
+    // 设置左结点
+    void setLeft(Node<T> node);
+
+    // 获取右结点
+    Node<T> getRight();
+
+    // 设置右结点
+    void setRight(Node<T> node);
+
+    // 获取值
+    T getData();
+
+    // 设置值
+    void setData(T data);
+
+    // 判断是否为叶子结点
+    boolean isLeaf();
+}
+```
+
+步骤2: 定义Binary Tree的结点Node
+```
+public class BinaryNode<T> implements Node<T> {
+
+    // 左子结点
+    private BinaryNode<T> left;
+
+    // 右子结点
+    private BinaryNode<T> right;
+
+    // 值
+    private T data;
+
+    // 初始化一个结点，包括值和它的左右子结点
+    public BinaryNode(T data, BinaryNode<T> left, BinaryNode<T> right) {
+        this.data = data;
+        this.left = left;
+        this.right = right;
+    }
+
+    // 初始化一个没有左右子结点的结点
+    public BinaryNode(T data) {
+        this(data, null, null);
+    }
+
+    // 获取左结点
+    @Override
+    public BinaryNode<T> getLeft() {
+        return left;
+    }
+
+    @Override
+    public void setLeft(Node<T> node) {
+        this.left = (BinaryNode<T>) node;
+    }
+
+    // 获取右结点
+    @Override
+    public BinaryNode<T> getRight() {
+        return right;
+    }
+
+    @Override
+    public void setRight(Node<T> node) {
+        this.right = (BinaryNode<T>) node;
+    }
+
+    // 获取值
+    @Override
+    public T getData() {
+        return data;
+    }
+
+    @Override
+    public void setData(T data) {
+        this.data = data;
+    }
+
+    // 判断是否为叶子结点
+    @Override
+    public boolean isLeaf() {
+        return this.left == null && this.right == null;
+    }
+}
+```
+
+步骤3: 定义Tree的接口，即Tree应该有的功能
 ```
 public interface Tree<T> {
 
@@ -87,7 +180,7 @@ public interface Tree<T> {
 }
 ```
 
-步骤2: 定义Binary Tree的结点Note
+步骤4: 定义Binary Tree的结点Node
 ```
 public class BinaryNode<T> {
 
