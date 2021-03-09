@@ -11,6 +11,7 @@
 [B树和B+树的插入、删除图文详解](https://www.cnblogs.com/nullzx/p/8729425.html)<br>
 [推导B树的最大高度和最小高度得出B树的高度范围](https://blog.csdn.net/ASJBFJSB/article/details/100114403)<br>
 [经典数据结构 [ B树，B+树 ]+B树的应用](https://blog.csdn.net/linzhiqiang0316/article/details/80212897)<br>
+[面试官问你B树和B+树，就把这篇文章丢给他](https://segmentfault.com/a/1190000020416577)<br>
 [B树详细图解与Java完整实现](https://blog.csdn.net/jimo_lonely/article/details/82716142)
 
 ### 规则
