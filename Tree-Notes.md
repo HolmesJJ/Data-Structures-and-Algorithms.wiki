@@ -24,3 +24,5 @@ Update weights as needed
 Select and Rank
 
 https://www.zhihu.com/question/294774611
+
+创建二叉树 avl的时间复杂度?是O(n)，最坏达到O(n^2)
