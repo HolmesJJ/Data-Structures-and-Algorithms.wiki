@@ -33,7 +33,7 @@ public class AVLNode<T> {
 
     // 一个没有叶节点的节点
     public AVLNode(T data) {
-        this(null,null, data);
+        this(null, null, data);
     }
 
     // 一个有叶节点的节点，且当前节点的高度为0
