@@ -22,3 +22,5 @@ Weight of each node
 Update weights as needed
 4. Develop new operations using the new info.
 Select and Rank
+
+https://www.zhihu.com/question/294774611
