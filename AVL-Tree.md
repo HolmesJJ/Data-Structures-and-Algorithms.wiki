@@ -44,7 +44,7 @@ public class AVLNode<T> {
     // 一个有叶节点的特定高度的节点
     public AVLNode(AVLNode<T> left, AVLNode<T> right, T data, int height) {
         this.left = left;
-        this.right =right;
+        this.right = right;
         this.data = data;
         this.height = height;
     }
