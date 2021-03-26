@@ -68,6 +68,10 @@
 </details>
 
 <details>
+<summary><strong>Graph</strong></summary>
+</details>
+
+<details>
 <summary><strong>Others</strong></summary>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/labuladong/fucking-algorithm">Fucking Algorithm</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://visualgo.net/zh">VisuAlgo</a><br>
@@ -84,10 +88,6 @@
 <summary><strong>Recitation</strong></summary>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Recitation-1">Recitation 1</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Recitation-3">Recitation 3</a>
-</details>
-
-<details>
-<summary><strong>Graph</strong></summary>
 </details>
 
 <details>
