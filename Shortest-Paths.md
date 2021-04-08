@@ -6,7 +6,7 @@
 
 [图论-轻松上手-Floyd（弗洛伊德）算法演示](https://www.bilibili.com/video/BV1fK4y1b7hh)<br>
 [弗洛伊德算法完备算法详解](https://www.bilibili.com/video/BV15E411B74j)<br>
-
+[最短路径Floyd算法](https://www.bilibili.com/video/BV1LE411R7CS)<br>
 
 
 [图论最短距离(Shortest Path)算法动画演示-Dijkstra(迪杰斯特拉)和Floyd(弗洛伊德)](https://www.bilibili.com/video/BV1q4411M7r9)<br>
