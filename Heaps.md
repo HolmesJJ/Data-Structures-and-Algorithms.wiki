@@ -1,6 +1,8 @@
 ### 入门链接
 [优先队列PriorityQueue，堆Heap【数据结构和算法入门8】](https://www.bilibili.com/video/BV1ti4y1879c)
 
+### 图解
+
 ### 详解
 [什么是优先队列？](https://blog.csdn.net/hyb612/article/details/90620517)<br>
 [Priority Queue：Intro(簡介)](http://alrightchiu.github.io/SecondRound/priority-queueintrojian-jie.html)<br>
