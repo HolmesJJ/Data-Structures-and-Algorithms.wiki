@@ -57,7 +57,6 @@
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/B-Tree">B-TreeB-树</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/KD-Tree">KD TreeK维树</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Game-Tree">Game Tree博弈树</a><br>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Heap">Heap堆</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/video/BV1tE411f7tP">最详细红黑树结构-二叉树-哈希-B+树-HASH-平衡算法</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Tree-Notes">Tree Notes</a>
 </details>
@@ -72,6 +71,16 @@
 <summary><strong>Graph</strong></summary>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Shortest-Paths">Shortest Paths</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Bellman-Ford">Bellman Ford</a><br>
+</details>
+
+<details>
+<summary><strong>Heap</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Heap">Heap堆</a>
+</details>
+
+<details>
+<summary><strong>Union Find / Disjoint Set</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Heap">Heap堆</a>
 </details>
 
 <details>
