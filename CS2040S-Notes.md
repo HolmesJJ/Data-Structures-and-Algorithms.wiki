@@ -79,8 +79,8 @@
 </details>
 
 <details>
-<summary><strong>Union Find / Disjoint Set</strong></summary>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Heap">Heap堆</a>
+<summary><strong>Union Find (Disjoint Set)</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Union-Find-(Disjoint-Set)">Union Find (Disjoint Set)并查集</a>
 </details>
 
 <details>
