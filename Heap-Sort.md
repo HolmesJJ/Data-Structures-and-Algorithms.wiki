@@ -1,6 +1,7 @@
 ### 入门链接
 [Heap](https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Heap)<br>
 [堆排序（后半段）](https://www.bilibili.com/video/BV1Eb41147dK)
+[堆排序（后半段）](https://www.bilibili.com/video/BV1vt4y1y7wR)<br>
 
 ### 图解
 
