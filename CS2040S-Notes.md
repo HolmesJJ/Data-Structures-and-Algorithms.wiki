@@ -84,6 +84,11 @@
 </details>
 
 <details>
+<summary><strong>Dynamic Programming</strong></summary>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Dynamic-Programming">Dynamic Programming动态规划</a>
+</details>
+
+<details>
 <summary><strong>Others</strong></summary>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/labuladong/fucking-algorithm">Fucking Algorithm</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://visualgo.net/zh">VisuAlgo</a><br>
