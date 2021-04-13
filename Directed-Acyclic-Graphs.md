@@ -10,7 +10,10 @@
 ### 详解
 [有向无环图](https://oi-wiki.org/graph/dag/)<br>
 [拓扑排序（广度优先遍历） + 深度优先遍历（Java、Python）](https://leetcode-cn.com/problems/course-schedule-ii/solution/tuo-bu-pai-xu-shen-du-you-xian-bian-li-python-dai-/)<br>
-[拓扑排序-Kahn算法](https://blog.csdn.net/u013852115/article/details/75947590)
+[拓扑排序-Kahn算法](https://blog.csdn.net/u013852115/article/details/75947590)<br>
+[拓扑排序详解与实现](https://www.cnblogs.com/bigsai/p/11489260.html)<br>
+[深入理解拓扑排序（Topological sort)](https://www.jianshu.com/p/3347f54a3187)
+
 
 ### 先序DFS
 ```
