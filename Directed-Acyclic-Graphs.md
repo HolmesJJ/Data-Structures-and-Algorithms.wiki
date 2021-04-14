@@ -13,7 +13,9 @@
 [拓扑排序-Kahn算法](https://blog.csdn.net/u013852115/article/details/75947590)<br>
 [拓扑排序详解与实现](https://www.cnblogs.com/bigsai/p/11489260.html)<br>
 [深入理解拓扑排序（Topological sort)](https://www.jianshu.com/p/3347f54a3187)<br>
-[有向无环图的最短路径](https://blog.csdn.net/serena_0916/article/details/53610568)
+[有向无环图的最短路径](https://blog.csdn.net/serena_0916/article/details/53610568)<br>
+[算法 - 最短路径：有向无环图](https://redspider110.github.io/2018/09/10/0100-algorithms-spt-dag/)<br>
+[最短路径树](https://www.cnblogs.com/Lis-/p/11363768.html)
 
 ### 先序DFS -- 不能求拓扑排序
 ```
@@ -38,14 +40,14 @@
 
 ```
 
-拓扑排序的结果求出给定源点的最短路径
+
 
 
 ### 要点
-* 拓扑顺序Topological Order
+* **拓扑顺序Topological Order**
     * 输出的所有结点都是线性有序的
     * 每个结点的边都指向前面的结点
     * 找到一个拓扑顺序的最好的算法是DFS
-
+* 用拓扑排序可以求求出给定源点的最短路径，时间复杂度是O(E + V)
 * **若E为边的数量，V为结点的数量，则时间复杂度是O(E + V)，空间复杂度是O(V)**
 
