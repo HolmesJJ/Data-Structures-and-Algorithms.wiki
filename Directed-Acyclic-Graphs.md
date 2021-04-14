@@ -12,30 +12,33 @@
 [拓扑排序（广度优先遍历） + 深度优先遍历（Java、Python）](https://leetcode-cn.com/problems/course-schedule-ii/solution/tuo-bu-pai-xu-shen-du-you-xian-bian-li-python-dai-/)<br>
 [拓扑排序-Kahn算法](https://blog.csdn.net/u013852115/article/details/75947590)<br>
 [拓扑排序详解与实现](https://www.cnblogs.com/bigsai/p/11489260.html)<br>
-[深入理解拓扑排序（Topological sort)](https://www.jianshu.com/p/3347f54a3187)
+[深入理解拓扑排序（Topological sort)](https://www.jianshu.com/p/3347f54a3187)<br>
+[有向无环图的最短路径](https://blog.csdn.net/serena_0916/article/details/53610568)
 
-
-### 先序DFS
+### 先序DFS -- 不能求拓扑排序
 ```
 
 ```
 
-### 后序DFS
+### 后序DFS -- O(E + V)
+* 遍历每一条边E和每一个结点V，没有重复
 ```
 
 ```
 
 ### Kahn算法（类似BFS）-- 优先队列法 O(ElogV)
-* 该算法的关键在于需要维护一个入度为0的结点的集合List：
-* 要求输出时结点编号小的在前，用**优先队列**保存所有的结点V（优先队列使用AVL树实现，插入、搜索等操作都是logV）
+* 该算法的关键在于需要维护一个**入度incoming为0的结点的集合List**：
+* 要求输出时结点编号小的在前，用**优先队列**保存所有的结点V（**优先队列**使用**AVL树**实现，**插入、搜索等操作都是O(logV)**）
 * 循环以下3步
-    1. 从优先队列中输出一个结点，将该结点放入List中 O(logV)
-    2. 遍历由该结点引出的所有边，从图中移除这些边 O(E)
-    3. 对于2移除的每一条边，同时获取该边的另外一个结点，该结点的入度-1 O(logV)；若此时该结点的入度为0，那么也将该结点放到List中 O(1)
+    1. 从**优先队列中输出一个结点**，将该结点放入List中 **O(logV)**
+    2. **遍历**由该结点引出的**所有边**，从图中移除这些边 **O(E)**
+    3. 对于2移除的**每一条边**，同时获取该边的另外一个结点，该**结点的入度-1** **O(logV)**；若此时该结点的**入度为0**，那么也将该**结点放到List中** **O(1)**
 * 当优先队列为空之后，检查图中是否还存在任何边，如果存在的话，说明图中至少存在一条环路。不存在的话则返回结果List，此List中的顺序就是对图进行拓扑排序的结果
 ```
 
 ```
+
+拓扑排序的结果求出给定源点的最短路径
 
 
 ### 要点
