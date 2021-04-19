@@ -37,8 +37,13 @@
     * 每条边edge都是唯一的 For all e1, e2 ∈ E : e1 ≠ e2
 
 ### 图Graph的术语
-* 已连接Connected
-* 未连接Disconnected
+|| 已连接Connected | 未连接Disconnected | 可到达Reachable / 不可到达Unreachable |
+| :----: | :----: | :----: | :----: |
+| 图例 | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115243019-09953e80-a155-11eb-95d3-9f53bdf952a8.png"> | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115243143-2df11b00-a155-11eb-947c-8a9b848735be.png"> | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115243143-2df11b00-a155-11eb-947c-8a9b848735be.png"> | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115243493-92ac7580-a155-11eb-90ea-8e3988eb9b95.png"> | 
+||| 两个组件Component ||
+
+* 
+* 
 * 可到达Reachable
 * 不可到达Unreachable
 * 组件Component
