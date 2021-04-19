@@ -53,6 +53,11 @@ n：结点数<br>
 [图Graph, 深度优先遍历(DFS), 广度优先遍历(BFS)【数据结构和算法入门9】](https://www.bilibili.com/video/BV1254y1976m)<br>
 [邻接矩阵与邻接表](https://www.bilibili.com/video/BV1sC4y1x7ud)<br>
 
+### 图解
+| 邻接表AdjacencyList | 邻接矩阵AdjacencyMatrix |
+| :----: | :----: |
+| <img width="350" alt="graph" src="https://user-images.githubusercontent.com/62185825/115270508-f42d0e00-a16e-11eb-9342-e1df8f387137.jpg"> | <img width="350" alt="graph" src="https://user-images.githubusercontent.com/62185825/115270469-eaa3a600-a16e-11eb-9568-e205b83d5104.jpg"> |
+
 ### 详解
 [图的存储结构（邻接矩阵、边数组、邻接表、十字链表、邻接多重表）](https://blog.csdn.net/qq_22238021/article/details/78281939)<br>
 [浅析图的邻接矩阵进行平方运算的含义](https://blog.csdn.net/u011251225/article/details/44421853)<br>
