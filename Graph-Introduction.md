@@ -1,23 +1,8 @@
-### 图Graph
-* **结点Nodes（或顶点Vertices）**
-    * 至少一个
-* **边Edges（或弧Arcs）**
-    * 每条边edge连接图中两个（=2）结点nodes（有的结点nodes可能没有边edges相连）
-    * 每条边edge都是唯一的
-
-### 超图Hypergraph
-* **结点Nodes（或顶点Vertices）**
-    * 至少一个
-* **边Edges（或弧Arcs）**
-    * 每条边edge连接图中超过两个（>=2）结点nodes（有的结点nodes可能没有边edges相连）
-    * 每条边edge都是唯一的
-
-### 多重图Multigraph
-* **结点Nodes（或顶点Vertices）**
-    * 至少一个
-* **边Edges（或弧Arcs）**
-    * 每条边edge连接图中两个（=2）结点nodes（有的结点nodes可能没有边edges相连）
-    * 图中两个（=2）结点nodes之间的边edge可能多于一条（>=1）
+### 各种图
+|| 图Graph | 超图Hypergraph | 多重图Multigraph |
+| :----: | :----: | :----: | :----: |
+| **结点Nodes（或顶点Vertices）** | 至少一个 | 至少一个 | 至少一个 |
+| **边Edges（或弧Arcs）** | 1. 每条边edge连接图中两个（=2）结点nodes（有的结点nodes可能没有边edges相连）<br>2. 每条边edge都是唯一的 | 1. 每条边edge连接图中超过两个（>=2）结点nodes（有的结点nodes可能没有边edges相连）<br>2. 每条边edge都是唯一的 | 1. 每条边edge连接图中两个（=2）结点nodes（有的结点nodes可能没有边edges相连）<br>2. 图中两个（=2）结点nodes之间的边edge可能多于一条（>=1） |
 
 ### 图Graph的定义 Graph G = <V, E>
 * V是结点nodes的集合
@@ -65,10 +50,43 @@ n：结点数<br>
 | 半径 | n / 2 或 n / 2 -1 | **最大** n - 1 |
 
 ### 入门连接
+[图Graph, 深度优先遍历(DFS), 广度优先遍历(BFS)【数据结构和算法入门9】](https://www.bilibili.com/video/BV1254y1976m)<br>
 [邻接矩阵与邻接表](https://www.bilibili.com/video/BV1sC4y1x7ud)<br>
 
 ### 详解
 [图的存储结构（邻接矩阵、边数组、邻接表、十字链表、邻接多重表）](https://blog.csdn.net/qq_22238021/article/details/78281939)<br>
+
+### 标准写法
+#### 邻接表
+```
+public class AdjacencyList {
+
+    // 外层ArrayList代表所有结点的List
+    // 内层ArrayList代表与该结点相连的所有结点的List
+    ArrayList<ArrayList<Integer>> graph;
+
+    // 结点v的数量
+    public AdjacencyList(int v) {
+        graph = new ArrayList<>(v);
+        for (int i = 0; i < v; i++) {
+            graph.add(new ArrayList<>());
+        }
+    }
+
+    // 在结点v添加一条v与w相连的边
+    public void addEdge(int v, int w) {
+        graph.get(v).add(w);
+    }
+
+    // 在结点v移除一条v与w相连的边
+    public void removeEdge(int v, int w) {
+        // 要转型，不然只是remove了下标为w的元素
+        graph.get(v).remove((Integer) w);
+    }
+}
+```
+
+
 
 ### 适用场景
 [算法：根据四色定理(Four color theorem)，求出地图的所有着色方案](https://blog.csdn.net/weixin_39448458/article/details/103441486)
