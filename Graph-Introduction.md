@@ -19,6 +19,14 @@
     * 每条边edge连接图中两个（=2）结点nodes（有的结点nodes可能没有边edges相连）
     * 图中两个（=2）结点nodes之间的边edge可能多于一条（>=1）
 
+### 图Graph的定义 Graph G = <V, E>
+* V是结点nodes的集合
+    * 至少一个|V| > 0
+* E是边edges的集合
+    * E ⊆ {(v, w) : (v ∈ V), (w ∈ V)}
+    * 定义一条从v到w的边 e = (v, w)
+    * 每条边edge都是唯一的 For all e1, e2 ∈ E : e1 ≠ e2
+
 ### 图解
 <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115234046-32183b00-a14b-11eb-827d-b2d367e6831c.png">
 <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115234085-3a707600-a14b-11eb-99c6-e876538e327b.png">
@@ -27,14 +35,6 @@
 <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115234288-6f7cc880-a14b-11eb-83e6-d7460c134375.png">
 <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115234320-7b688a80-a14b-11eb-9552-49e62ddd7d69.png">
 <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115234351-81f70200-a14b-11eb-90bb-f7f13068bc4e.png">
-
-### 图Graph的定义 Graph G = <V, E>
-* V是结点nodes的集合
-    * 至少一个|V| > 0
-* E是边edges的集合
-    * E ⊆ {(v, w) : (v ∈ V), (w ∈ V)}
-    * 定义一条从v到w的边 e = (v, w)
-    * 每条边edge都是唯一的 For all e1, e2 ∈ E : e1 ≠ e2
 
 ### 图Graph的术语
 || 已连接Connected | 未连接Disconnected | 可到达Reachable / 不可到达Unreachable |
@@ -63,6 +63,12 @@ n：结点数<br>
 | 图例 | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115239962-dd2bf300-a151-11eb-8f45-3d82fa20a8ca.png"> | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115237436-262e7800-a14f-11eb-8355-b2fd34bb1d5d.png"> |
 | 度 | 2 ||
 | 半径 | n / 2 或 n / 2 -1 | **最大** n - 1 |
+
+### 入门连接
+[邻接矩阵与邻接表](https://www.bilibili.com/video/BV1sC4y1x7ud)<br>
+
+### 详解
+[图的存储结构（邻接矩阵、边数组、邻接表、十字链表、邻接多重表）](https://blog.csdn.net/qq_22238021/article/details/78281939)<br>
 
 ### 适用场景
 [算法：根据四色定理(Four color theorem)，求出地图的所有着色方案](https://blog.csdn.net/weixin_39448458/article/details/103441486)
