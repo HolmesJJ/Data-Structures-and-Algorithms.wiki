@@ -90,9 +90,10 @@ public class AdjacencyList {
 ### 要点
 * 定理：令G是一个有推广的邻接矩阵A的p阶标定图，则A^n的i行j列元素(aij)^n等于由vi到vj的长度为n的通道的数目
     * **通俗描述：若邻接矩阵为A，则A^n中的A[i][j]表示的是从i出发走到点j走n步，有多少种走法**
-    * 推论：设A为简单图G的邻接矩阵，
+        * 另B = A^2，B[c, d] >= 1 当且仅当 对于一些x，A[c, x] == A[x, d]，代表**两个结点（c和d代表同一个结点）和x之间有边相连**
+    * 推论：设A为简单图G的邻接矩阵
         * 则A2的元素(aii)^2是vi的度数，A3的元素(aii)^2是含vi的三角形的数目的两倍
-        * 若G是连通的，对于i≠j，vi与vj之间的距离是使A^n的(aij)^n≠0的最小整数n。
+        * 若G是连通的，对于i ≠ j，vi与vj之间的距离是使A^n的(aij)^n ≠ 0的最小整数n。
 
 ### 适用场景
 [算法：根据四色定理(Four color theorem)，求出地图的所有着色方案](https://blog.csdn.net/weixin_39448458/article/details/103441486)
