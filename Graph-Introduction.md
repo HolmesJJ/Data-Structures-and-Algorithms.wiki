@@ -64,7 +64,7 @@ public class AdjacencyList {
 
     // 外层ArrayList代表所有结点的List
     // 内层ArrayList代表与该结点相连的所有结点的List
-    ArrayList<ArrayList<Integer>> graph;
+    private ArrayList<ArrayList<Integer>> graph;
 
     // 结点v的数量
     public AdjacencyList(int v) {
@@ -83,6 +83,32 @@ public class AdjacencyList {
     public void removeEdge(int v, int w) {
         // 要转型，不然只是remove了下标为w的元素
         graph.get(v).remove((Integer) w);
+    }
+}
+```
+
+#### 邻接矩阵
+```
+public class AdjacencyMatrix {
+
+    // 邻接矩阵
+    private int[][] adjMatrix;
+
+    // n代表结点数
+    public AdjacencyMatrix(int n) {
+        adjMatrix = new int[n][n];
+    }
+
+    // 在结点v添加一条v与w相连的边
+    // 注意：这里只是代表v指向w的边，若是无向图，就需要再调用addEdge(w, v)
+    public void addEdge(int v, int w) {
+        adjMatrix[v][w] = 1;
+    }
+
+    // 在结点v移除一条v与w相连的边
+    // 注意：这里只是代表v指向w的边，若是无向图，就需要再调用removeEdge(w, v)
+    public void removeEdge(int v, int w) {
+        adjMatrix[v][w] = 0;
     }
 }
 ```
