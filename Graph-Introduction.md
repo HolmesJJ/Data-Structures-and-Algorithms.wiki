@@ -64,5 +64,7 @@ n：结点数<br>
 | 度 | 2 ||
 | 半径 | n / 2 或 n / 2 -1 | **最大** n - 1 |
 
+### 适用场景
+[算法：根据四色定理(Four color theorem)，求出地图的所有着色方案](https://blog.csdn.net/weixin_39448458/article/details/103441486)
 
 
