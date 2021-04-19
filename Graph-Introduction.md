@@ -55,6 +55,7 @@ n：结点数<br>
 
 ### 详解
 [图的存储结构（邻接矩阵、边数组、邻接表、十字链表、邻接多重表）](https://blog.csdn.net/qq_22238021/article/details/78281939)<br>
+[浅析图的邻接矩阵进行平方运算的含义](https://blog.csdn.net/u011251225/article/details/44421853)<br>
 
 ### 标准写法
 #### 邻接表
@@ -86,7 +87,12 @@ public class AdjacencyList {
 }
 ```
 
-
+### 要点
+* 定理：令G是一个有推广的邻接矩阵A的p阶标定图，则A^n的i行j列元素(aij)^n等于由vi到vj的长度为n的通道的数目
+    * **通俗描述：若邻接矩阵为A，则A^n中的A[i][j]表示的是从i出发走到点j走n步，有多少种走法**
+    * 推论：设A为简单图G的邻接矩阵，
+        * 则A2的元素(aii)^2是vi的度数，A3的元素(aii)^2是含vi的三角形的数目的两倍
+        * 若G是连通的，对于i≠j，vi与vj之间的距离是使A^n的(aij)^n≠0的最小整数n。
 
 ### 适用场景
 [算法：根据四色定理(Four color theorem)，求出地图的所有着色方案](https://blog.csdn.net/weixin_39448458/article/details/103441486)
