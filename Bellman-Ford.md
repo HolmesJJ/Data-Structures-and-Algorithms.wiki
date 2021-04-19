@@ -1,5 +1,6 @@
 ### 入门链接
-[图解贝尔曼-福特算法](https://www.bilibili.com/video/BV1TJ411H793)<br>
+[贝尔曼-福特算法(Bellman–Ford algorithm )油管最好的三个讲解](https://www.bilibili.com/video/BV11b411S79w)<br>
+[图解贝尔曼-福特算法](https://www.bilibili.com/video/BV1TJ411H793)
 
 ### 松弛操作
 想像图论中的graph是用毛线和珠子组成的网状结构，两颗珠子之间毛线的长度即edge上的权值，一开始十分松乱的放在桌上。
