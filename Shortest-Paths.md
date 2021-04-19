@@ -14,7 +14,9 @@
 
 ### 详解
 [图的存储结构（邻接矩阵、边数组、邻接表、十字链表、邻接多重表）](https://blog.csdn.net/qq_22238021/article/details/78281939)<br>
-[无权重最短路径问题：广度优先搜索 & Java 实现](https://blog.csdn.net/afei__/article/details/83242507)
+[无权重最短路径问题：广度优先搜索 & Java 实现](https://blog.csdn.net/afei__/article/details/83242507)<br>
+[算法之------深度优先搜索DFS和广度优先搜索BFS（最短路径）](https://blog.csdn.net/nameix/article/details/52303961)<br>
+[网格中的最短路径](https://leetcode-cn.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/solution/wang-ge-zhong-de-zui-duan-lu-jing-by-leetcode-solu/)
 
 
 
