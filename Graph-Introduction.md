@@ -96,6 +96,5 @@ public class AdjacencyList {
         * 若G是连通的，对于i ≠ j，vi与vj之间的距离是使A^n的(aij)^n ≠ 0的最小整数n。
 
 ### 适用场景
-[算法：根据四色定理(Four color theorem)，求出地图的所有着色方案](https://blog.csdn.net/weixin_39448458/article/details/103441486)
-
-
+[算法：根据四色定理(Four color theorem)，求出地图的所有着色方案](https://blog.csdn.net/weixin_39448458/article/details/103441486)<br>
+[对PageRank算法的简单理解](https://zhuanlan.zhihu.com/p/81691075)
