@@ -1,20 +1,37 @@
-### 图Graph的定义
+### 图Graph
 * **结点Nodes（或顶点Vertices）**
     * 至少一个
 * **边Edges（或弧Arcs）**
-    * 每条边edge连接图中两个（=2）结点nodes
+    * 每条边edge连接图中两个（=2）结点nodes（有的结点nodes可能没有边edges相连）
     * 每条边edge都是唯一的
 
-### 超图Hypergraph的定义
+### 超图Hypergraph
 * **结点Nodes（或顶点Vertices）**
     * 至少一个
 * **边Edges（或弧Arcs）**
-    * 每条边edge连接图中超过两个（>=2）结点nodes
+    * 每条边edge连接图中超过两个（>=2）结点nodes（有的结点nodes可能没有边edges相连）
     * 每条边edge都是唯一的
 
-### 多重图Multigraph的定义
+### 多重图Multigraph
 * **结点Nodes（或顶点Vertices）**
     * 至少一个
 * **边Edges（或弧Arcs）**
-    * 每条边edge连接图中两个（=2）结点nodes
+    * 每条边edge连接图中两个（=2）结点nodes（有的结点nodes可能没有边edges相连）
     * 图中两个（=2）结点nodes之间的边edge可能多于一条（>=1）
+
+### 图解
+<img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115234046-32183b00-a14b-11eb-827d-b2d367e6831c.png">
+<img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115234085-3a707600-a14b-11eb-99c6-e876538e327b.png">
+<img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115234198-54aa5400-a14b-11eb-960f-7f779a7153ce.png">
+<br>
+<img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115234288-6f7cc880-a14b-11eb-83e6-d7460c134375.png">
+<img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115234320-7b688a80-a14b-11eb-9552-49e62ddd7d69.png">
+<img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115234351-81f70200-a14b-11eb-90bb-f7f13068bc4e.png">
+
+### 图Graph的定义 Graph G = <V, E>
+* V是结点nodes的集合
+    * 至少一个|V| > 0
+* E是边edges的集合
+    * E ⊆ {(v, w) : (v ∈ V), (w ∈ V)}
+    * 定义一条从v到w的边 e = (v, w)
+    * 每条边edge都是唯一的 For all e1, e2 ∈ E : e1 ≠ e2
