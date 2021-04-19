@@ -48,7 +48,7 @@
 
 ### 特殊图
 n：结点数<br>
-|| 星图Star | 团Clique / 完全图complete graph | 道Line（Path） |
+|| 星Star | 团Clique / 完全图complete graph | 道Line（Path） |
 | :----: | :----: | :----: | :----: |
 | 定义 | 一个中心结点，所有其它结点与与中心连接 | 一个图中两两不同的结点之间都恰有一条边相连 ||
 | 图例 | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115238048-d1d7c800-a14f-11eb-951e-03ac43e00b30.png"> | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115238532-604c4980-a150-11eb-988f-03fe63d4106c.png"> | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115239059-f1232500-a150-11eb-8c15-24cd99decddd.png"> |
@@ -57,7 +57,7 @@ n：结点数<br>
 
 || 环Cycle | 二分图Bipartite Graph |
 | :----: | :----: | :----: |
-| 定义 || 结点分为两个集合，同一集合中的结点之间没有边 |
+| 定义 || 结点分为两个集合，同一集合中的结点之间没有边<br>注意：**环也是一个二分图** |
 | 图例 | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115239962-dd2bf300-a151-11eb-8f45-3d82fa20a8ca.png"> | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115237436-262e7800-a14f-11eb-8355-b2fd34bb1d5d.png"> |
 | 度 | 2 ||
 | 半径 | n / 2 或 n / 2 -1 | **最大** n - 1 |
