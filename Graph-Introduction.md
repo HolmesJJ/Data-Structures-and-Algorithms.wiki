@@ -99,7 +99,9 @@ class Node<T> {
         return data;
     }
 }
+```
 
+```
 public class AdjacencyList<T> {
 
     private ArrayList<Node<T>> nodes;
