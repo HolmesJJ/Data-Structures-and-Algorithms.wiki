@@ -12,7 +12,8 @@
 
 ### 详解
 [图的广度优先搜索（BFS）和深度优先搜索（DFS）算法解析](https://blog.csdn.net/weixin_40953222/article/details/80544928)<br>
-[数据结构：图之DFS与BFS的复杂度分析](https://blog.csdn.net/Charles_ke/article/details/82497543)
+[数据结构：图之DFS与BFS的复杂度分析](https://blog.csdn.net/Charles_ke/article/details/82497543)<br>
+[无权重最短路径问题：广度优先搜索 & Java 实现](https://blog.csdn.net/afei__/article/details/83242507)<br>
 
 ### 标准写法
 ### 广度优先搜索BFS（邻接表）
@@ -179,9 +180,13 @@ public class DFSTraverse<T> {
     * <img width="400" alt="graph" src="https://user-images.githubusercontent.com/62185825/115435630-9cf56f00-a23c-11eb-9508-918b66a2765b.png">
     * 如上图，每个菱形都有2种选择（选上两条边或下两条边），**从src到dist有2^(n/4)种不同的路径**，n为边数
 
+### 要点
+* **广度优先搜索BFS可用于求最短路径**
+
 ### 适用场景
 #### [迷宫问题（maze problem）—— 深度优先与广度优先搜索求解](https://blog.csdn.net/K346K346/article/details/51289478)
 迷宫可以以二维数组来存储表示。0表示通路，1表示障碍<br>
 <img width="200" alt="graph" src="https://user-images.githubusercontent.com/62185825/115410261-11241880-a225-11eb-97c4-7bfda0bb37fa.png">
 
-#### [无权重最短路径问题：广度优先搜索 & Java 实现](https://blog.csdn.net/afei__/article/details/83242507)
+### Leetcode
+[网格中的最短路径](https://leetcode-cn.com/problems/shortest-path-in-a-grid-with-obstacles-elimination/)
