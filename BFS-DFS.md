@@ -22,4 +22,4 @@
     * **父边Parent Edge：通过BFS，通过某条边e第一次访问到当前的结点v，则e为v的父边**
         * 如图：红边为各个结点的父边<br><img width="300" alt="graph" src="https://user-images.githubusercontent.com/62185825/115404257-bc31d380-a21f-11eb-8299-12433617a765.png">
         * **父边构成一棵树，无环**
-        * 父边是结点s到其它各个结点的最短距离
+        * **父边是结点s到其它各个结点的最短距离**
