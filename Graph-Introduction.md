@@ -66,31 +66,79 @@ n：结点数<br>
 ### 标准写法
 #### 邻接表
 ```
-public class AdjacencyList {
+class Node<T> {
 
-    // 外层ArrayList代表所有结点的List
-    // 内层ArrayList代表与该结点相连的所有结点的List
-    private ArrayList<ArrayList<Integer>> graph;
+    // 结点值
+    private T data;
+    // 邻接表中的头结点
+    private ArrayList<Integer> root;
+
+    public Node(T data) {
+        this.data = data;
+        this.root = new ArrayList<>();
+    }
+
+    public void add(int index) {
+        root.add(index);
+    }
+
+    public void remove(int index) {
+        // 要转型，否则remove的是下标为index的元素
+        root.remove((Integer) index);
+    }
+
+    public int size() {
+        return root.size();
+    }
+
+    public ArrayList<Integer> getRoot() {
+        return root;
+    }
+
+    public T getData() {
+        return data;
+    }
+}
+
+public class AdjacencyList<T> {
+
+    private ArrayList<Node<T>> nodes;
 
     // 结点v的数量
-    public AdjacencyList(int v) {
-        graph = new ArrayList<>(v);
-        for (int i = 0; i < v; i++) {
-            graph.add(new ArrayList<>());
+    public AdjacencyList(ArrayList<Node<T>> nodes) {
+        this.nodes = nodes;
+    }
+
+    public int size() {
+        return nodes.size();
+    }
+
+    // 在下标为i的结点v和在下标为j的结点w之间添加一条边
+    public void addEdge(int i, int j) {
+        nodes.get(i).add(j);
+    }
+
+    // 在下标为i的结点v和在下标为j的结点w之间移除一条边
+    public void removeEdge(int i, int j) {
+        nodes.get(i).remove(j);
+    }
+
+    public ArrayList<Node<T>> getNodes() {
+        return nodes;
+    }
+    
+    public void print() {
+
+        for (Node<T> node : nodes) {
+            System.out.println("这是顶点: " + node.getData() + " 的链表: ");
+            for (int j = 0; j < node.size() - 1; j++) {
+                System.out.print(nodes.get(node.getRoot().get(j)).getData() + " -> ");
+            }
+            if (node.size() > 0) {
+                System.out.print(nodes.get(node.getRoot().get(node.size() - 1)).getData());
+            }
+            System.out.println();
         }
-    }
-
-    // 在结点v添加一条v与w相连的边
-    // 注意：这里只是代表v指向w的边，若是无向图，就需要再调用addEdge(w, v)
-    public void addEdge(int v, int w) {
-        graph.get(v).add(w);
-    }
-
-    // 在结点v移除一条v与w相连的边
-    // 注意：这里只是代表v指向w的边，若是无向图，就需要再调用removeEdge(w, v)
-    public void removeEdge(int v, int w) {
-        // 要转型，不然只是remove了下标为w的元素
-        graph.get(v).remove((Integer) w);
     }
 }
 ```
