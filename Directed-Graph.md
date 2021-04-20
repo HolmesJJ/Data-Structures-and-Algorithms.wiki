@@ -25,3 +25,11 @@
 
 ### 入门连接
 [图Graph, 深度优先遍历(DFS), 广度优先遍历(BFS)【数据结构和算法入门9】](https://www.bilibili.com/video/BV1254y1976m)<br>
+
+### 要点
+* 有向图的邻接矩阵和邻接表都要注意，**每次添加或移除结点时，只需要考虑一个方向，e = (v, w)和e = (w, v)是代表不同的边**
+
+### 适用场景
+* Facebook，B站等单向关注
+* [马尔科夫链Markov Chain](https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Markov-Chain)
+* [有向无环图](https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Directed-Acyclic-Graphs)：时间表和拓扑排序
