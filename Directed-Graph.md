@@ -12,6 +12,11 @@
     * 定义一条从v到w的边 e = (v, w) **这里是有向的**
     * 每条边edge都是唯一的 For all e1, e2 ∈ E : e1 ≠ e2
 
+### 图解
+<img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115348496-43158a80-a1e5-11eb-93d1-3d1353edb8bf.png">
+<img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115348523-4c065c00-a1e5-11eb-9a3f-7ed7769a8317.png">
+<img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115348550-5294d380-a1e5-11eb-9910-470bf856def3.png">
+
 ### 图Graph的术语
 || 入度In-degree | 出度Out-degree |
 | :----: | :----: | :----: |
