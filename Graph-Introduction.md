@@ -141,5 +141,9 @@ public class AdjacencyMatrix {
 [对PageRank算法的简单理解](https://zhuanlan.zhihu.com/p/81691075)
 
 ### Leetcode
-#### 滑动谜题
 [773. 滑动谜题](https://leetcode-cn.com/problems/sliding-puzzle/)
+| 结点 | 边 |
+| :----: | :----: |
+| 棋盘的一个状态<br>九个滑块的排列 | 如果两个状态仅相差一步，则它们用边相连 |
+| 结点的数量 = 9! = 362,880 | 边的数量 < 4*9! < 1,451,520 |
+* 最终组成的图的**最大的度是4**，每个滑块的滑动方式最多只有4种，处于边缘的滑块则少于4种
