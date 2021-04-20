@@ -25,4 +25,6 @@
         * **父边是结点s到其它各个结点的最短距离**
 
 ### 适用场景
-[迷宫问题（maze problem）—— 深度优先与广度优先搜索求解](https://blog.csdn.net/K346K346/article/details/51289478)
+#### [迷宫问题（maze problem）—— 深度优先与广度优先搜索求解](https://blog.csdn.net/K346K346/article/details/51289478)
+迷宫可以以二维数组来存储表示。0表示通路，1表示障碍<br>
+<img width="200" alt="graph" src="https://user-images.githubusercontent.com/62185825/115410261-11241880-a225-11eb-97c4-7bfda0bb37fa.png">
