@@ -18,12 +18,16 @@
 ```
 
 ### 要点
+* **父边Parent Edge：通过BFS/DFS，通过某条边e第一次访问到当前的结点v，则e为v的父边**
 * 广度优先搜索BFS
-    * **父边Parent Edge：通过BFS，通过某条边e第一次访问到当前的结点v，则e为v的父边**
-        * 如图：红边为各个结点的父边<br><img width="300" alt="graph" src="https://user-images.githubusercontent.com/62185825/115404257-bc31d380-a21f-11eb-8299-12433617a765.png">
-        * **父边构成一棵树，无环**
-        * **父边是结点s到其它各个结点的最短距离**
-    * 最短路径
+    * 如图：红边为各个结点的父边<br><img width="300" alt="graph" src="https://user-images.githubusercontent.com/62185825/115404257-bc31d380-a21f-11eb-8299-12433617a765.png">
+    * **父边构成一棵树，无环**
+    * 父边**是**结点s到其它各个结点的**最短距离**
+* 深度优先搜索DFS
+    * 如图：红边为各个结点的父边<br><img width="300" alt="graph" src="https://user-images.githubusercontent.com/62185825/115431968-79302a00-a238-11eb-8d82-a342a3a05782.png">
+    * **父边构成一棵树，无环**
+    * 父边**不是**结点s到其它各个结点的**最短距离**
+* 最短路径
 
 ### 适用场景
 #### [迷宫问题（maze problem）—— 深度优先与广度优先搜索求解](https://blog.csdn.net/K346K346/article/details/51289478)
