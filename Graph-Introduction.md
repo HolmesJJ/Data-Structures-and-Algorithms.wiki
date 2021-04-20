@@ -136,7 +136,10 @@ public class AdjacencyMatrix {
         * 则A2的元素(aii)^2是vi的度数，A3的元素(aii)^2是含vi的三角形的数目的两倍
         * 若G是连通的，对于i ≠ j，vi与vj之间的距离是使A^n的(aij)^n ≠ 0的最小整数n
 
-
 ### 适用场景
 [算法：根据四色定理(Four color theorem)，求出地图的所有着色方案](https://blog.csdn.net/weixin_39448458/article/details/103441486)<br>
 [对PageRank算法的简单理解](https://zhuanlan.zhihu.com/p/81691075)
+
+### Leetcode
+#### 滑动谜题
+[773. 滑动谜题](https://leetcode-cn.com/problems/sliding-puzzle/)
