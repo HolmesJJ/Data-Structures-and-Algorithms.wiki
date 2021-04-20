@@ -6,17 +6,162 @@
 
 ### 图解
 
+| 广度优先搜索BFS | 深度优先搜索DFS |
+| :----: | :----: |
+| <img width="350" alt="graph" src="https://user-images.githubusercontent.com/62185825/115437077-50129800-a23e-11eb-876c-c619eb9fa883.gif"> | <img width="350" alt="graph" src="https://user-images.githubusercontent.com/62185825/115436995-36715080-a23e-11eb-9ced-48ddee73e284.gif"> |
+
+### 详解
+[图的广度优先搜索（BFS）和深度优先搜索（DFS）算法解析](https://blog.csdn.net/weixin_40953222/article/details/80544928)<br>
+[数据结构：图之DFS与BFS的复杂度分析](https://blog.csdn.net/Charles_ke/article/details/82497543)
+
 ### 标准写法
 ### 广度优先搜索BFS（队列）
 ```
+public class BFSTraverse<T> {
 
+    // 访问路径
+    private ArrayList<Node<T>> path;
+    // 标记结点是否已经被访问
+    private boolean[] visited;
+    private AdjacencyList<T> adjList;
+    // 构造辅助队列
+    Queue<ArrayList<Integer>> qn;
+
+    public BFSTraverse(AdjacencyList<T> adjList) {
+        this.adjList = adjList;
+        this.visited = new boolean[adjList.size()];
+        Arrays.fill(visited, false);
+    }
+
+    /**
+     * 通过辅助队列，实现Bfs算法
+     *     1. 先将一个链表的头节点加入队列
+     *     2. 通过for，链表内每一个节点所对应的链表的头结点加入队列中
+     *     3. 改变节点的状态， 将节点加入到路径中即可
+     */
+    public void BFS() {
+        if (adjList == null || adjList.getNodes().size() == 0) {
+            return;
+        }
+        path = new ArrayList<>();
+        qn = new LinkedList<>();
+        // 确保所有结点被访问过，得出的结果正确性毋庸置疑
+        for (int i = 0; i < adjList.size(); i++) {
+            // 判断结点是否被访问过
+            if (!visited[i]) {
+                // 将该结点标记访问过
+                visited[i] = true;
+                // 添加到路径中
+                path.add(adjList.getNodes().get(i));
+                // 添加改链表的头结点
+                qn.add(adjList.getNodes().get(i).getRoot());
+                // 对该结点的链表进行访问
+                BFSVisit();
+            }
+        }
+    }
+
+    private void BFSVisit() {
+        while (!qn.isEmpty()) {
+            // 从第一个开始出队
+            ArrayList<Integer> list = qn.remove();
+            // 这个 for 用于将所有该链表里的 结点 加入到队列中
+            for (Integer integer : list) {
+                // 判断结点是否被访问过
+                if (!visited[integer]) {
+                    // 将该结点标记访问过
+                    visited[integer] = true;
+                    // 添加到路径中
+                    path.add(adjList.getNodes().get(integer));
+                    // 将该节点所代表的链表加入到队列中
+                    qn.add(adjList.getNodes().get(integer).getRoot());
+                }
+            }
+        }
+    }
+    
+    public void print() {
+        System.out.print("搜索路径： " + path.get(0).getData());
+        for (int i = 1; i < path.size(); i++) {
+            System.out.print(" -> " + path.get(i).getData());
+        }
+        System.out.println();
+    }
+}
 ```
 
 ### 深度优先搜索DFS（栈）
 ```
+public class DFSTraverse<T> {
 
+    // 访问路径
+    private ArrayList<Node<T>> path;
+    // 标记结点是否已经被访问
+    private boolean[] visited;
+    private AdjacencyList<T> adjList;
+
+    public DFSTraverse(AdjacencyList<T> adjList) {
+        this.adjList = adjList;
+        this.visited = new boolean[adjList.size()];
+        Arrays.fill(visited, false);
+    }
+
+    /**
+     * 第一个for用于遍历所有的结点 只有全部结点都被访问过才有可能返回
+     * 遍历步骤:
+     *      1. 如果该节点未被访问过，则接下来访问它的链表
+     *      2. 将链表中每一个元素当做新的链表头进行递归操作
+     *      3. path用于记录访问顺序
+     *
+     * 总结 ：
+     *      第一个for确保所有节点都被访问过
+     *      visited则确保每条链表都被检查过，但不一定进行操作
+     */
+    public void DFS() {
+        if (adjList == null || adjList.getNodes().size() == 0) {
+            return;
+        }
+        path = new ArrayList<>();
+        // 确保所有结点被访问过，得出的结果正确性毋庸置疑
+        for (int i = 0; i < adjList.size(); i++) {
+            // 判断结点是否被访问过
+            if (!visited[i]) {
+                // 将该结点标记访问过
+                visited[i] = true;
+                // 添加到路径中
+                path.add(adjList.getNodes().get(i));
+                // 对该结点的链表进行访问
+                DFSVisit(adjList.getNodes().get(i).getRoot());
+            }
+        }
+    }
+
+    private void DFSVisit(ArrayList<Integer> list) {
+        // list.get(i)代表某个结点的下标
+        for (int i = 0; i < list.size(); i++) {
+            // 判断结点是否被访问过
+            if (!visited[list.get(i)]) {
+                // 将该结点标记访问过
+                visited[list.get(i)] = true;
+                // 添加到路径中
+                path.add(adjList.getNodes().get(list.get(i)));
+                // 对该节点的链表进行访问
+                DFSVisit(adjList.getNodes().get(list.get(i)).getRoot());
+            }
+        }
+    }
+    
+    public void print() {
+        System.out.print("搜索路径： " + path.get(0).getData());
+        for (int i = 1; i < path.size(); i++) {
+            System.out.print(" -> " + path.get(i).getData());
+        }
+        System.out.println();
+    }
+}
 ```
 
+### 广度优先搜索BFS 和 深度优先搜索DFS
 || 广度优先搜索BFS | 深度优先搜索DFS |
 | :----: | :----: | :----: |
 | 通俗解释 | 类似层次遍历，一行一行搜索 | 一头扎到底 |
@@ -25,11 +170,14 @@
 || **父边构成一棵树，无环** | **父边构成一棵树，无环** |
 || 父边**是**结点s到其它各个结点的**最短距离** | 父边**不是**结点s到其它各个结点的**最短距离** |
 | 时间复杂度（邻接表） | O(V + E) | O(V + E) |
-| 时间复杂度（邻接矩阵） | O() | O() |
+| 时间复杂度（邻接矩阵） | O(V^2) | O(V^2) |
 | 数据结构 | **队列Queue**<br>每次访问一个结点，把所有该结点的未访问的邻结点都添加到队列 | **栈Stack**<br>每次访问一个结点，把所有该结点的未访问的邻结点都添加到栈 |
 || 访问了每一个结点<br>访问了每一条边<br>**没有**访问每一条路径<br>这是BFS**不能**用来找到**权重图的最短路径**的原因 | 访问了每一个结点<br>访问了每一条边<br>**没有**访问每一条路径<br>这是DFS**不能**用来找到**权重图的最短路径**的原因 |
 
 * **父边Parent Edge：通过BFS/DFS，通过某条边e第一次访问到当前的结点v，则e为v的父边**
+* 使用BFS或DFS遍历每一条路径是非常昂贵的
+    * <img width="400" alt="graph" src="https://user-images.githubusercontent.com/62185825/115435630-9cf56f00-a23c-11eb-9508-918b66a2765b.png">
+    * 如上图，每个菱形都有2种选择（选上两条边或下两条边），**从src到dist有2^(n/4)种不同的路径**，n为边数
 
 ### 适用场景
 #### [迷宫问题（maze problem）—— 深度优先与广度优先搜索求解](https://blog.csdn.net/K346K346/article/details/51289478)
