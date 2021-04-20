@@ -1,4 +1,4 @@
-### 各种图
+### 各种（无向）图
 || 图Graph | 超图Hypergraph | 多重图Multigraph |
 | :----: | :----: | :----: | :----: |
 | **结点Nodes（或顶点Vertices）** | 至少一个 | 至少一个 | 至少一个 |
@@ -81,11 +81,13 @@ public class AdjacencyList {
     }
 
     // 在结点v添加一条v与w相连的边
+    // 注意：这里只是代表v指向w的边，若是无向图，就需要再调用addEdge(w, v)
     public void addEdge(int v, int w) {
         graph.get(v).add(w);
     }
 
     // 在结点v移除一条v与w相连的边
+    // 注意：这里只是代表v指向w的边，若是无向图，就需要再调用removeEdge(w, v)
     public void removeEdge(int v, int w) {
         // 要转型，不然只是remove了下标为w的元素
         graph.get(v).remove((Integer) w);
@@ -138,6 +140,7 @@ public class AdjacencyMatrix {
     * 推论：设A为简单图G的邻接矩阵
         * 则A2的元素(aii)^2是vi的度数，A3的元素(aii)^2是含vi的三角形的数目的两倍
         * 若G是连通的，对于i ≠ j，vi与vj之间的距离是使A^n的(aij)^n ≠ 0的最小整数n
+* 无向图的邻接矩阵和邻接表都要注意，**每次添加或移除结点时，需要考虑两个方向，e = (v, w)和e = (w, v)都要操作**
 * **把一个题目转换成图，最重要是确定结点和边分别指代什么**
 
 ### 适用场景
