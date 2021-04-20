@@ -15,7 +15,7 @@
 [数据结构：图之DFS与BFS的复杂度分析](https://blog.csdn.net/Charles_ke/article/details/82497543)
 
 ### 标准写法
-### 广度优先搜索BFS（队列）
+### 广度优先搜索BFS（邻接表）
 ```
 public class BFSTraverse<T> {
 
@@ -90,7 +90,7 @@ public class BFSTraverse<T> {
 }
 ```
 
-### 深度优先搜索DFS（栈）
+### 深度优先搜索DFS（邻接表）
 ```
 public class DFSTraverse<T> {
 
