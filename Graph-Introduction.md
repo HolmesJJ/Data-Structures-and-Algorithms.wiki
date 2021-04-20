@@ -138,10 +138,10 @@ public class AdjacencyMatrix {
 * **把一个题目转换成图，最重要是确定结点和边分别指代什么**
 
 ### 适用场景
+#### 着色问题
 [算法：根据四色定理(Four color theorem)，求出地图的所有着色方案](https://blog.csdn.net/weixin_39448458/article/details/103441486)<br>
 
 #### 魔方
-
 2阶魔方
 
 [算法题-二阶魔方还原](https://comwrg.github.io/2018/12/26/algorithm-solve-pocket-cube/)<br>
@@ -164,10 +164,16 @@ public class AdjacencyMatrix {
 n阶魔方
 * **半径 = Θ(n^2 / logn)**
 
+#### 网页排名PageRank
+思想：n阶邻接矩阵 = PageRank<br>
 [对PageRank算法的简单理解](https://zhuanlan.zhihu.com/p/81691075)
 
 ### Leetcode
 #### [773. 滑动谜题](https://leetcode-cn.com/problems/sliding-puzzle/)
+
+3 * 3的板
+
+<img width="350" alt="graph" src="https://user-images.githubusercontent.com/62185825/115328399-27998800-a1c3-11eb-8a7c-2729d2b93dab.png">
 
 | 结点 | 边 |
 | :----: | :----: |
