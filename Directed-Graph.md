@@ -17,7 +17,7 @@
 <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115348523-4c065c00-a1e5-11eb-9a3f-7ed7769a8317.png">
 <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115348550-5294d380-a1e5-11eb-9910-470bf856def3.png">
 
-### 图Graph的术语
+### 有向图Directed Graph的术语
 || 入度In-degree | 出度Out-degree |
 | :----: | :----: | :----: |
 | 定义 | 某点作为图中边的**终点**的次数之和 | 某点作为图中边的**起点**的次数之和 |
