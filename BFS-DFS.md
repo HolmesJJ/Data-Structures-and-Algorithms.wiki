@@ -4,8 +4,21 @@
 [洛谷 普及组试炼场 - 深度优先搜索（DFS）](https://www.bilibili.com/video/BV14E411q73d)<br>
 [洛谷 普及组试炼场 - 广度优先搜索（BFS）](https://www.bilibili.com/video/BV1AE411a7Wp)
 
-深度优先搜索DFS
-堆栈
+### 图解
 
-广度优先搜索BFS
-队列
+### 标准写法
+### 深度优先搜索DFS（堆栈）
+```
+
+```
+
+### 广度优先搜索BFS（队列）
+```
+
+```
+
+### 要点
+* BFS
+    * **父边Parent Edge：通过BFS，通过某条边e第一次访问到当前的结点v，则e为v的父边**
+    * <img width="300" alt="graph" src="https://user-images.githubusercontent.com/62185825/115404257-bc31d380-a21f-11eb-8299-12433617a765.png">
+
