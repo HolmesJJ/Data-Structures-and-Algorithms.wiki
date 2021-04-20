@@ -1,3 +1,13 @@
+
+
+### 加权图Weighted Graph的术语
+|| 边权Edge Weight |
+| :----: | :----: |
+| 一般定义，不同场景有不同的意思 | 边上的**权值**，代表两个结点的**距离** |
+| 图例 | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115443676-20678e00-a246-11eb-95e0-93955fc61d4f.png"> |
+| 邻接表 | 链表上的结点也要储存边权的值 |
+| 邻接矩阵 | 矩阵中aij上不再是0或1，而是边权的值 |
+
 ### 入门链接
 [【算法】最短路径查找—Dijkstra算法](https://www.bilibili.com/video/BV1zz4y1m7Nq)<br>
 [Dijkstra(迪杰斯特拉)算法理解](https://www.bilibili.com/video/BV1QK411V7V4)<br>
