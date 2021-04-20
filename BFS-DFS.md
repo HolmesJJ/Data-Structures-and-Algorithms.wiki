@@ -181,7 +181,7 @@ public class DFSTraverse<T> {
     * 如上图，每个菱形都有2种选择（选上两条边或下两条边），**从src到dist有2^(n/4)种不同的路径**，n为边数
 
 ### 要点
-* **广度优先搜索BFS可用于求最短路径**
+* **广度优先搜索BFS可用于求无权图的最短路径**
 
 ### 适用场景
 #### [迷宫问题（maze problem）—— 深度优先与广度优先搜索求解](https://blog.csdn.net/K346K346/article/details/51289478)
