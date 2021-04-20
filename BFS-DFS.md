@@ -24,7 +24,7 @@
     * **父边构成一棵树，无环**
     * 父边**是**结点s到其它各个结点的**最短距离**
 * 深度优先搜索DFS
-    * 如图：红边为各个结点的父边<br><img width="300" alt="graph" src="https://user-images.githubusercontent.com/62185825/115431968-79302a00-a238-11eb-8d82-a342a3a05782.png">
+    * 如图：红边为各个结点的父边<br><img width="300" alt="graph" src="https://user-images.githubusercontent.com/62185825/115432216-b4325d80-a238-11eb-814b-84c97b0d7964.png">
     * **父边构成一棵树，无环**
     * 父边**不是**结点s到其它各个结点的**最短距离**
 * 最短路径
