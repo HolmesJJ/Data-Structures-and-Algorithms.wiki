@@ -2,7 +2,7 @@
 || 图Graph | 有向图Directed Graph |
 | :----: | :----: | :----: |
 | **结点Nodes（或顶点Vertices）** | 至少一个 | 至少一个 |
-| **边Edges（或弧Arcs）** | 1. 每条边edge连接图中两个（=2）结点nodes（有的结点nodes可能没有边edges相连）<br>2. 每条边edge都是唯一的 | 1. 每条边edge连接图中两个（=2）结点nodes（有的结点nodes可能没有边edges相连）<br>2. 每条边edge都是唯一的<br>3. 每条边edge都是有方向的 |
+| **边Edges（或弧Arcs）** | 1. 每条边edge连接图中两个（=2）结点nodes（有的结点nodes可能没有边edges相连）<br>2. 每条边edge都是唯一的 | 1. 每条边edge连接图中两个（=2）结点nodes（有的结点nodes可能没有边edges相连）<br>2. 每条边edge都是唯一的<br>**3. 每条边edge都是有方向的** |
 
 ### 有向图Directed Graph的定义 Graph G = <V, E>
 * V是结点nodes的集合
