@@ -26,7 +26,7 @@ public class BFSTraverse<T> {
     private boolean[] visited;
     private AdjacencyList<T> adjList;
     // 构造辅助队列
-    Queue<ArrayList<Integer>> qn;
+    Queue<ArrayList<AdjListNode>> qn;
 
     public BFSTraverse(AdjacencyList<T> adjList) {
         this.adjList = adjList;
@@ -65,22 +65,22 @@ public class BFSTraverse<T> {
     private void BFSVisit() {
         while (!qn.isEmpty()) {
             // 从第一个开始出队
-            ArrayList<Integer> list = qn.remove();
+            ArrayList<AdjListNode> list = qn.remove();
             // 这个 for 用于将所有该链表里的 结点 加入到队列中
-            for (Integer integer : list) {
+            for (AdjListNode adjListNode : list) {
                 // 判断结点是否被访问过
-                if (!visited[integer]) {
+                if (!visited[adjListNode.getIndex()]) {
                     // 将该结点标记访问过
-                    visited[integer] = true;
+                    visited[adjListNode.getIndex()] = true;
                     // 添加到路径中
-                    path.add(adjList.getNodes().get(integer));
+                    path.add(adjList.getNodes().get(adjListNode.getIndex()));
                     // 将该节点所代表的链表加入到队列中
-                    qn.add(adjList.getNodes().get(integer).getRoot());
+                    qn.add(adjList.getNodes().get(adjListNode.getIndex()).getRoot());
                 }
             }
         }
     }
-    
+
     public void print() {
         System.out.print("搜索路径： " + path.get(0).getData());
         for (int i = 1; i < path.size(); i++) {
@@ -137,21 +137,21 @@ public class DFSTraverse<T> {
         }
     }
 
-    private void DFSVisit(ArrayList<Integer> list) {
+    private void DFSVisit(ArrayList<AdjListNode> list) {
         // list.get(i)代表某个结点的下标
         for (int i = 0; i < list.size(); i++) {
             // 判断结点是否被访问过
-            if (!visited[list.get(i)]) {
+            if (!visited[list.get(i).getIndex()]) {
                 // 将该结点标记访问过
-                visited[list.get(i)] = true;
+                visited[list.get(i).getIndex()] = true;
                 // 添加到路径中
-                path.add(adjList.getNodes().get(list.get(i)));
+                path.add(adjList.getNodes().get(list.get(i).getIndex()));
                 // 对该节点的链表进行访问
-                DFSVisit(adjList.getNodes().get(list.get(i)).getRoot());
+                DFSVisit(adjList.getNodes().get(list.get(i).getIndex()).getRoot());
             }
         }
     }
-    
+
     public void print() {
         System.out.print("搜索路径： " + path.get(0).getData());
         for (int i = 1; i < path.size(); i++) {
