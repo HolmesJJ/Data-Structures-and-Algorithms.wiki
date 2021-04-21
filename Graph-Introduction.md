@@ -177,7 +177,8 @@ public class AdjacencyList<T> {
 
     // 结点v的数量
     public AdjacencyList(ArrayList<Node<T>> nodes) {
-        this.nodes = nodes;
+        this.nodes = new ArrayList<>();
+        this.nodes.addAll(nodes);
     }
 
     public int size() {
