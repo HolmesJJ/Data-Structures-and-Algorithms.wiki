@@ -98,6 +98,8 @@ public class BellmanFord<T> {
         // 源点的距离为0
         dist[srcIndex] = 0;
         // 从源点开始
+        // 优化：这层遍历只是确保所有的边都完成松弛操作，如果某次遍历没有再进行松弛操作，
+        // 代表所有的松弛操作都已经完成，可以跳出循环
         for (int i = 0; i < adjList.size(); i++) {
             // 源点的位置不一定是第一个结点，因此一次遍历不一定能松弛所有的边
             // 例如 dist[MAX_VALUE, MAX_VALUE, MAX_VALUE, ..., 0];
