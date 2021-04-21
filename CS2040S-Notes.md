@@ -75,7 +75,7 @@
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Breadth-First-Search(BFS)-and-Depth-First-Search(DFS)">广度优先搜索Breadth-First Search(BFS) 和 深度优先搜索Depth-First Search(DFS)</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Single-Source-Shortest-Path">单源最短路径Single Source Shortest Path</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Bellman-Ford">贝尔曼-福特Bellman-Ford</a><br>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Dijkstra%E2%80%99s">狄克斯特拉Dijkstra’s</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Dijkstra's">狄克斯特拉Dijkstra's</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Floyd-Warshall">弗洛伊德Floyd Warshall</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Minimum-Spanning-Tree">最小生成树Minimum Spanning Tree</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Prim's">普里姆Prim's</a><br>
