@@ -7,11 +7,17 @@
 [深入理解Bellman-Ford（SPFA）算法](https://blog.csdn.net/u011893609/article/details/81232124)
 
 ### 松弛Relax操作
-想像图论中的graph是用毛线和珠子组成的网状结构，两颗珠子之间毛线的长度即edge上的权值，一开始十分松乱的放在桌上。 现在你要求SSP（单源最短路），当发现从源点s到当前点v有两条路径，relax操作可以想象成用力把s和v两点往外撑开。这时候依照生活经验，我们可以很自然的看到s点和v点之间较短的那条边处于紧绷状态，而较长的那条边处于松弛状态。因此非常形象的把这个操作称为松弛操作。
+通俗解释：想像图论中的graph是用毛线和珠子组成的网状结构，两颗珠子之间毛线的长度即edge上的权值，一开始十分松乱的放在桌上。 现在你要求SSP（单源最短路），当发现从源点s到当前点v有两条路径，relax操作可以想象成用力把s和v两点往外撑开。这时候依照生活经验，我们可以很自然的看到s点和v点之间较短的那条边处于紧绷状态，而较长的那条边处于松弛状态。因此非常形象的把这个操作称为松弛操作。
 
 如下图，**松弛结点v和结点w之间的边**
 
 <img width="500" alt="graph" src="https://user-images.githubusercontent.com/62185825/115489149-4a44a300-a28e-11eb-903f-abf62636b207.png">
+
+### 负权环
+* 定义：源点到源点的一个环，环上**权重和为负数**
+* 影响：负权环会导致算法在求最短路径时进入死循环，环上的各个结点的**最短路径都可以无限缩小**，如下图所示
+
+<img width="500" alt="graph" src="https://user-images.githubusercontent.com/62185825/115508546-0498d200-a2b0-11eb-9dff-2d2a6646a208.png">
 
 ### 标准写法
 #### 松弛操作
@@ -136,6 +142,11 @@ public class BellmanFord<T> {
 ```
 
 ### 测试
+
+| 图1 | 图2 | 图3 |
+| :----: | :----: | :----: |
+| <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115507924-4ffeb080-a2af-11eb-8ed5-7f45086618a6.png"> | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115507960-5d1b9f80-a2af-11eb-9a34-b4c2ec6ffc63.png"> | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115507995-686ecb00-a2af-11eb-81ab-08094f834048.png"> |
+
 ```
 ArrayList<Node<String>> nodes = new ArrayList<>();
 nodes.add(new Node<String>("V1"));
@@ -147,6 +158,7 @@ nodes.add(new Node<String>("V6"));
 nodes.add(new Node<String>("V7"));
 nodes.add(new Node<String>("V8"));
 
+// 图1
 AdjacencyList<String> adjList1 = new AdjacencyList<String>(nodes);
 adjList1.addEdge(0, 1, 2);
 adjList1.addEdge(0, 2, 7);
@@ -163,6 +175,7 @@ bellmanFord1.bellmanFord();
 bellmanFord1.print();
 // 最短距离： 0 2 7 5 2147483647 12 13 11
 
+// 图2
 AdjacencyList<String> adjList2 = new AdjacencyList<String>(nodes);
 adjList2.addEdge(0, 1, 2);
 adjList2.addEdge(0, 2, 7);
@@ -179,6 +192,7 @@ bellmanFord2.bellmanFord();
 bellmanFord2.print();
 // 最短距离： 0 2 7 10 -1 12 8 5
 
+// 图3
 AdjacencyList<String> adjList3 = new AdjacencyList<String>(nodes);
 adjList3.addEdge(0, 1, 2);
 adjList3.addEdge(0, 2, 7);
