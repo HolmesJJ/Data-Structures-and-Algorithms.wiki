@@ -7,10 +7,7 @@
 | 邻接表 | 链表上的结点也要储存边权的值 |
 | 邻接矩阵 | 矩阵中aij上不再是0或1，而是边权的值 |
 
-### 入门链接
-[【算法】最短路径查找—Dijkstra算法](https://www.bilibili.com/video/BV1zz4y1m7Nq)<br>
-[Dijkstra(迪杰斯特拉)算法理解](https://www.bilibili.com/video/BV1QK411V7V4)<br>
-[图论-轻松上手-Dijkstra（迪杰斯特拉）算法演示](https://www.bilibili.com/video/BV1KA411t74k)<br>
+
 
 [图论-轻松上手-Floyd（弗洛伊德）算法演示](https://www.bilibili.com/video/BV1fK4y1b7hh)<br>
 [弗洛伊德算法完备算法详解](https://www.bilibili.com/video/BV15E411B74j)<br>
