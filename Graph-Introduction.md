@@ -63,44 +63,113 @@ n：结点数<br>
 [浅析图的邻接矩阵进行平方运算的含义](https://blog.csdn.net/u011251225/article/details/44421853)<br>
 [图的邻接矩阵和邻接表的比较](https://blog.csdn.net/qq_29134495/article/details/51376580)
 
-### 标准写法
-#### 邻接表
+### 邻接表的标准写法
+#### 邻接表中链表的结点AdjListNode
+```
+public class AdjListNode {
+
+    // 图中每个结点在邻接表的下标
+    private int index;
+    // 每个结点之间的权重，无权图默认为0
+    private int weight;
+
+    public AdjListNode(int index) {
+        this.index = index;
+        this.weight = 0;
+    }
+
+    public AdjListNode(int index, int weight) {
+        this.index = index;
+        this.weight = weight;
+    }
+
+    public int getIndex() {
+        return index;
+    }
+
+    public int getWeight() {
+        return weight;
+    }
+
+    public void setWeight(int weight) {
+        this.weight = weight;
+    }
+
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof AdjListNode) {
+            AdjListNode adjListNode = (AdjListNode)obj;
+            return this.getIndex() == adjListNode.getIndex();
+        } else {
+            return false;
+        }
+    }
+}
+```
+
+#### 邻接表的结点
 ```
 class Node<T> {
 
     // 结点值
     private T data;
     // 邻接表中的头结点
-    private ArrayList<Integer> root;
+    private ArrayList<AdjListNode> root;
 
     public Node(T data) {
         this.data = data;
         this.root = new ArrayList<>();
     }
 
-    public void add(int index) {
-        root.add(index);
+    public void add(int index, int weight) {
+        AdjListNode adjListNode = new AdjListNode(index, weight);
+        // 若结点不存在，则添加结点
+        if (!root.contains(adjListNode)) {
+            root.add(adjListNode);
+        }
+        // 若结点已存在，则更新权重
+        else {
+            root.get(root.indexOf(adjListNode)).setWeight(weight);
+        }
     }
 
     public void remove(int index) {
         // 要转型，否则remove的是下标为index的元素
-        root.remove((Integer) index);
+        // override了AdjListNode的equals方法，确保index一样即代表AdjListNode一样
+        root.remove(new AdjListNode(index));
     }
 
     public int size() {
         return root.size();
     }
 
-    public ArrayList<Integer> getRoot() {
+    public ArrayList<AdjListNode> getRoot() {
         return root;
     }
 
     public T getData() {
         return data;
     }
+
+    @Override
+    public boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj instanceof Node<?>) {
+            Node<?> node = (Node<?>)obj;
+            return this.getData().equals(node.getData());
+        } else {
+            return false;
+        }
+    }
 }
 ```
 
+#### 邻接表
 ```
 public class AdjacencyList<T> {
 
@@ -115,9 +184,9 @@ public class AdjacencyList<T> {
         return nodes.size();
     }
 
-    // 在下标为i的结点v和在下标为j的结点w之间添加一条边
-    public void addEdge(int i, int j) {
-        nodes.get(i).add(j);
+    // 在下标为i的结点v和在下标为j的结点w之间添加一条边，权重为w
+    public void addEdge(int i, int j, int w) {
+        nodes.get(i).add(j, w);
     }
 
     // 在下标为i的结点v和在下标为j的结点w之间移除一条边
@@ -128,16 +197,16 @@ public class AdjacencyList<T> {
     public ArrayList<Node<T>> getNodes() {
         return nodes;
     }
-    
+
     public void print() {
 
         for (Node<T> node : nodes) {
             System.out.println("这是顶点: " + node.getData() + " 的链表: ");
             for (int j = 0; j < node.size() - 1; j++) {
-                System.out.print(nodes.get(node.getRoot().get(j)).getData() + " -> ");
+                System.out.print(nodes.get(node.getRoot().get(j).getIndex()).getData() + " -> ");
             }
             if (node.size() > 0) {
-                System.out.print(nodes.get(node.getRoot().get(node.size() - 1)).getData());
+                System.out.print(nodes.get(node.getRoot().get(node.size() - 1).getIndex()).getData());
             }
             System.out.println();
         }
