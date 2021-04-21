@@ -51,7 +51,7 @@ public void bellmanFord() {
 }
 ```
 
-
+### 完整代码
 ```
 public class BellmanFord<T> {
 
@@ -106,10 +106,10 @@ public class BellmanFord<T> {
         }
     }
 
+    // 判定负权环
     private boolean negativeWeightCycleExist() {
-        //判定负权环
-        //对每个结点的路径更新后，若图中不存在负权环则无法再缩减距离
-        //遍历所有的边，若第n次操作仍然可以进行松弛操作，则说明存在负权环
+        // 对每个结点的路径更新后，若图中不存在负权环则无法再缩减距离
+        // 遍历所有的边，若第n次操作仍然可以进行松弛操作，则说明存在负权环
         for (int i = 0; i < adjList.size(); i++) {
             ArrayList<AdjListNode> list = adjList.getNodes().get(i).getRoot();
             for (int j = 0; j < list.size(); j++) {
@@ -133,6 +133,67 @@ public class BellmanFord<T> {
         }
     }
 }
+```
+
+### 测试
+```
+ArrayList<Node<String>> nodes = new ArrayList<>();
+nodes.add(new Node<String>("V1"));
+nodes.add(new Node<String>("V2"));
+nodes.add(new Node<String>("V3"));
+nodes.add(new Node<String>("V4"));
+nodes.add(new Node<String>("V5"));
+nodes.add(new Node<String>("V6"));
+nodes.add(new Node<String>("V7"));
+nodes.add(new Node<String>("V8"));
+
+AdjacencyList<String> adjList1 = new AdjacencyList<String>(nodes);
+adjList1.addEdge(0, 1, 2);
+adjList1.addEdge(0, 2, 7);
+adjList1.addEdge(1, 3, 3);
+adjList1.addEdge(2, 5, 5);
+adjList1.addEdge(2, 6, 10);
+adjList1.addEdge(3, 7, 6);
+adjList1.addEdge(4, 1, 8);
+adjList1.addEdge(4, 7, 4);
+adjList1.addEdge(5, 6, 1);
+
+BellmanFord<String> bellmanFord1 = new BellmanFord<String>(0, adjList1);
+bellmanFord1.bellmanFord();
+bellmanFord1.print();
+// 最短距离： 0 2 7 5 2147483647 12 13 11
+
+AdjacencyList<String> adjList2 = new AdjacencyList<String>(nodes);
+adjList2.addEdge(0, 1, 2);
+adjList2.addEdge(0, 2, 7);
+adjList2.addEdge(1, 3, 8);
+adjList2.addEdge(1, 4, -3);
+adjList2.addEdge(2, 5, 5);
+adjList2.addEdge(2, 6, 1);
+adjList2.addEdge(3, 7, -4);
+adjList2.addEdge(4, 7, 6);
+adjList2.addEdge(5, 6, 10);
+
+BellmanFord<String> bellmanFord2 = new BellmanFord<String>(0, adjList2);
+bellmanFord2.bellmanFord();
+bellmanFord2.print();
+// 最短距离： 0 2 7 10 -1 12 8 5
+
+AdjacencyList<String> adjList3 = new AdjacencyList<String>(nodes);
+adjList3.addEdge(0, 1, 2);
+adjList3.addEdge(0, 2, 7);
+adjList3.addEdge(1, 3, 8);
+adjList3.addEdge(1, 4, -3);
+adjList3.addEdge(2, 5, -5);
+adjList3.addEdge(3, 7, -4);
+adjList3.addEdge(4, 7, 6);
+adjList3.addEdge(5, 6, -2);
+adjList3.addEdge(6, 2, 1);
+
+BellmanFord<String> bellmanFord3 = new BellmanFord<String>(0, adjList3);
+bellmanFord3.bellmanFord();
+bellmanFord3.print();
+// 存在负权环！
 ```
 
 ### 要点
