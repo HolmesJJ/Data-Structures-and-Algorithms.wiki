@@ -138,7 +138,7 @@ public class DFSTraverse<T> {
     }
 
     private void DFSVisit(ArrayList<AdjListNode> list) {
-        // list.get(i)代表某个结点的下标
+        // list.get(i).getIndex()代表某个结点的下标
         for (int i = 0; i < list.size(); i++) {
             // 判断结点是否被访问过
             if (!visited[list.get(i).getIndex()]) {
