@@ -1,5 +1,6 @@
 ### 详解
-[算法: 最小生成树](https://www.jianshu.com/p/c046fcaa190c)
+[算法: 最小生成树](https://www.jianshu.com/p/c046fcaa190c)<br>
+[学习笔记 - Boruvka 生成树算法](https://luckyglass.github.io/2019/19Oct31stArt1/)
 
 ### 核心思想
 * 贪婪算法
