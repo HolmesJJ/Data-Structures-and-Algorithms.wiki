@@ -181,7 +181,6 @@ AdjacencyList<String> adjList = new AdjacencyList<String>(nodes);
 adjList.addEdge(0, 1, 0);
 adjList.addEdge(0, 2, 0);
 adjList.addEdge(1, 3, 0);
-adjList.addEdge(2, 0, 0);
 adjList.addEdge(2, 5, 0);
 adjList.addEdge(2, 6, 0);
 adjList.addEdge(3, 7, 0);
