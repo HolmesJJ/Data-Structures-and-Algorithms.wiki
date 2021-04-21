@@ -3,12 +3,14 @@
 | :----: | :----: |
 | 一般定义 | 边上的**权值**，代表两个结点的**距离**（不同场景有不同的意思） |
 | 表示方法 | w(e) |
-| 图例 | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115443676-20678e00-a246-11eb-95e0-93955fc61d4f.png"> |
+| 图例 | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115536545-7ed74f80-a2cc-11eb-8749-f19fe967c4d6.png"> |
 | 邻接表 | 链表上的结点也要储存边权的值 |
 | 邻接矩阵 | 矩阵中aij上不再是0或1，而是边权的值 |
 
-定义：生成树是连接所有节点的边的非循环子集
-定义：最小重量的生成树
+|| 生成树 | 最小生成树 |
+| :----: | :----: | :----: |
+| 定义 | 生成树是连接所有节点的边的**无环**子集 | 生成树的**所有边的边权之和最小** |
+| 图例 | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115536569-872f8a80-a2cc-11eb-905b-6bc983ed85a0.png"> | <img width="260" alt="graph" src="https://user-images.githubusercontent.com/62185825/115536640-9adaf100-a2cc-11eb-91ff-3d413e0b85ae.png"> |
 
 ### 入门链接
 [最小生成树(Kruskal(克鲁斯卡尔)和Prim(普里姆))算法动画演示](https://www.bilibili.com/video/BV1Eb41177d1)<br>
@@ -33,4 +35,14 @@
 深度优先和广度优先也可以生成树，但是不是最小
 
 ### 适用场景
-
+* 网络设计
+    * 电话网络Telephone networks
+    * 电气网络Electrical networks
+    * 计算机网络Computer networks
+    * 以太网自动配置Ethernet autoconfig
+    * 道路网Road networks
+    * 瓶颈路径Bottleneck paths
+* 纠错码Error correcting codes
+* 脸部验证Face verification
+* 聚类分析Cluster analysis
+* 图像配准Image registration
