@@ -23,6 +23,8 @@
 ### 松弛操作
 想像图论中的graph是用毛线和珠子组成的网状结构，两颗珠子之间毛线的长度即edge上的权值，一开始十分松乱的放在桌上。 现在你要求SSP（单源最短路），当发现从源点s到当前点u有两条路径，relax操作可以想象成用力把s和u两点往外撑开。这时候依照生活经验，我们可以很自然的看到s点和u点之间较短的那条边处于紧绷状态，而较长的那条边处于松弛状态。因此非常形象的把这个操作称为松弛操作。
 
+<img width="500" alt="graph" src="https://user-images.githubusercontent.com/62185825/115489149-4a44a300-a28e-11eb-903f-abf62636b207.png">
+
 ```
 public void relax(int v, int w) {
     // dist[v]：结点s到结点v的距离
