@@ -18,6 +18,12 @@
 
 [图论最短距离(Shortest Path)算法动画演示-Dijkstra(迪杰斯特拉)和Floyd(弗洛伊德)](https://www.bilibili.com/video/BV1q4411M7r9)<br>
 
+### 算法比较
+|| [贝尔曼-福特Bellman-Ford](https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Bellman-Ford) | 狄克斯特拉Dijkstra’s |
+| :----: | :----: | :----: |
+| 时间复杂度<br>E条边，V个结点 | O(EV) |  |
+| 使用条件 | 无限制 | 所有的边权 >= 0 |
+
 
 
 
