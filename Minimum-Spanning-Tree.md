@@ -52,10 +52,10 @@
 | 区别 | 最小生成树构成后**所有的点都被连通** | 最短路径只要到达目的地走的是最短的路径即可，**与所有的点连不连通没有关系** |
 
 ### 算法比较
-||  |  |
-| :----: | :----: | :----: |
-| 时间复杂度<br>E条边，V个结点 |  |  |
-| 数据结构 | **优先队列**或**AVL树** |  |
+|| [普里姆Prim's](https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Prim's) | [克鲁斯克尔Kruskal's](https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Kruskal's) | [Boruvka's](https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Boruvka's) |
+| :----: | :----: | :----: | :----: |
+| 时间复杂度<br>E条边，V个结点 |  |  |  |
+| 数据结构 | **优先队列**或**AVL树** |  |  |
 
 深度优先和广度优先也可以生成树，但是不是最小
 
