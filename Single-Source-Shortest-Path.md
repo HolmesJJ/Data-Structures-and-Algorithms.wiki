@@ -19,8 +19,8 @@
 || [贝尔曼-福特Bellman-Ford](https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Bellman-Ford) | 狄克斯特拉Dijkstra’s |
 | :----: | :----: | :----: |
 | 时间复杂度<br>E条边，V个结点 | O(EV) |  |
-| 使用条件 | 无限制 | 所有的边权 >= 0 |
-
+| 使用条件 | 无限制 | **所有的边权 >= 0** |
+| 数据结构 | 无，三层for循环 | **优先队列**或**AVL树** |
 
 
 
