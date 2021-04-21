@@ -162,6 +162,44 @@ public class DFSTraverse<T> {
 }
 ```
 
+### 测试
+
+<img width="500" alt="graph" src="https://user-images.githubusercontent.com/62185825/115495971-4e2af200-a29b-11eb-839e-2a730c5d7a07.png">
+
+```
+ArrayList<Node<String>> nodes = new ArrayList<>();
+nodes.add(new Node<String>("V1"));
+nodes.add(new Node<String>("V2"));
+nodes.add(new Node<String>("V3"));
+nodes.add(new Node<String>("V4"));
+nodes.add(new Node<String>("V5"));
+nodes.add(new Node<String>("V6"));
+nodes.add(new Node<String>("V7"));
+nodes.add(new Node<String>("V8"));
+
+AdjacencyList<String> adjList = new AdjacencyList<String>(nodes);
+adjList.addEdge(0, 1, 0);
+adjList.addEdge(0, 2, 0);
+adjList.addEdge(1, 3, 0);
+adjList.addEdge(2, 0, 0);
+adjList.addEdge(2, 5, 0);
+adjList.addEdge(2, 6, 0);
+adjList.addEdge(3, 7, 0);
+adjList.addEdge(4, 1, 0);
+adjList.addEdge(4, 7, 0);
+adjList.addEdge(5, 6, 0);
+
+DFSTraverse<String> dfs = new DFSTraverse<String>(adjList);
+dfs.DFS();
+dfs.print();
+// 搜索路径： V1 -> V2 -> V4 -> V8 -> V3 -> V6 -> V7 -> V5
+
+BFSTraverse<String> bfs = new BFSTraverse<String>(adjList);
+bfs.BFS();
+bfs.print();
+// 搜索路径： V1 -> V2 -> V3 -> V4 -> V6 -> V7 -> V8 -> V5
+```
+
 ### 广度优先搜索BFS 和 深度优先搜索DFS
 || 广度优先搜索BFS | 深度优先搜索DFS |
 | :----: | :----: | :----: |
