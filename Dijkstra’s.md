@@ -13,10 +13,11 @@
 
 <img width="350" alt="graph" src="https://user-images.githubusercontent.com/62185825/115515598-e2a34d80-a2b7-11eb-9da6-f36afb09bc7d.png">
 
-### 数据结构
-维护一个集合，每次需要找到最小的距离，优先队列或AVL树搜索的时间复杂度是0(logn)
-
 ### 标准写法
 ```
 
 ```
+
+### 要点
+* 维护一个集合，每次需要找到最小的距离，优先队列或AVL树搜索的时间复杂度是0(logn)
+* E条边，V个结点，时间复杂度是
