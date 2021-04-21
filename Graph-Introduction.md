@@ -63,7 +63,7 @@ n：结点数<br>
 [浅析图的邻接矩阵进行平方运算的含义](https://blog.csdn.net/u011251225/article/details/44421853)<br>
 [图的邻接矩阵和邻接表的比较](https://blog.csdn.net/qq_29134495/article/details/51376580)
 
-### 邻接表的标准写法
+### 标准写法（邻接表）
 #### 邻接表中链表的结点AdjListNode
 ```
 public class AdjListNode {
@@ -214,7 +214,7 @@ public class AdjacencyList<T> {
 }
 ```
 
-#### 邻接矩阵
+#### 标准写法（邻接矩阵）
 ```
 public class AdjacencyMatrix {
 
