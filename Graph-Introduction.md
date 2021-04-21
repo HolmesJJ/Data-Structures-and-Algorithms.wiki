@@ -199,7 +199,6 @@ public class AdjacencyList<T> {
     }
 
     public void print() {
-
         for (Node<T> node : nodes) {
             System.out.println("这是顶点: " + node.getData() + " 的链表: ");
             for (int j = 0; j < node.size() - 1; j++) {
