@@ -112,7 +112,7 @@ public class AdjListNode {
 
 #### 邻接表的结点
 ```
-class Node<T> {
+public class Node<T> {
 
     // 结点值
     private T data;
@@ -177,8 +177,7 @@ public class AdjacencyList<T> {
 
     // 结点v的数量
     public AdjacencyList(ArrayList<Node<T>> nodes) {
-        this.nodes = new ArrayList<>();
-        this.nodes.addAll(nodes);
+        this.nodes = nodes;
     }
 
     public int size() {
