@@ -15,44 +15,85 @@
 
 ### 标准写法
 ```
-public class AdjacencyList<T> {
+public class Dijkstra<T> {
 
-    private ArrayList<Node<T>> nodes;
+    // 源点的下标
+    private int srcIndex;
+    // 当前图
+    private AdjacencyList<T> adjList;
+    // 标记结点是否已经被访问
+    private boolean[] visited;
+    // 结点到源点的最短距离
+    private int[] distTo;
+    // 在已选集合中的结点的父结点
+    private int[] parent;
+    // 构造优先队列
+    PriorityQueue<DijkstraNode> pq;
 
-    // 结点v的数量
-    public AdjacencyList(ArrayList<Node<T>> nodes) {
-        this.nodes = nodes;
+    public Dijkstra(int srcIndex, AdjacencyList<T> adjList) {
+        this.srcIndex = srcIndex;
+        this.adjList = adjList;
+        this.visited = new boolean[adjList.size()];
+        Arrays.fill(visited, false);
+        this.distTo = new int[adjList.size()];
+        // 初始化结点到源点的最短距离为无穷大
+        Arrays.fill(distTo, Integer.MAX_VALUE);
+        this.parent = new int[adjList.size()];
+        // 初始化父结点都是-1
+        Arrays.fill(parent, -1);
+        pq = new PriorityQueue<>();
     }
 
-    public int size() {
-        return nodes.size();
-    }
-
-    // 在下标为i的结点v和在下标为j的结点w之间添加一条边，权重为w
-    public void addEdge(int i, int j, int w) {
-        nodes.get(i).add(j, w);
-    }
-
-    // 在下标为i的结点v和在下标为j的结点w之间移除一条边
-    public void removeEdge(int i, int j) {
-        nodes.get(i).remove(j);
-    }
-
-    public ArrayList<Node<T>> getNodes() {
-        return nodes;
-    }
-
-    public void print() {
-        for (Node<T> node : nodes) {
-            System.out.println("这是顶点: " + node.getData() + " 的链表: ");
-            for (int j = 0; j < node.size() - 1; j++) {
-                System.out.print(nodes.get(node.getRoot().get(j).getIndex()).getData() + " -> ");
-            }
-            if (node.size() > 0) {
-                System.out.print(nodes.get(node.getRoot().get(node.size() - 1).getIndex()).getData());
-            }
-            System.out.println();
+    public void dijkstra() {
+        if (adjList == null || adjList.getNodes().size() == 0) {
+            return;
         }
+        // 源点到源点自己的距离为0
+        distTo[srcIndex] = 0;
+        // 源点被访问
+        visited[srcIndex] = true;
+        // 源点的父结点就是自己
+        parent[srcIndex] = srcIndex;
+        // 从源点开始
+        pq.add(new DijkstraNode(srcIndex, 0));
+        while (!pq.isEmpty()) {
+            // 获取当前优先队列中结点到源点距离最短的结点
+            DijkstraNode node = pq.poll();
+            if (node == null) {
+                return;
+            }
+            // 结点被访问
+            visited[node.getIndex()] = true;
+            // 把当前与结点的相邻的结点都加入到优先队列
+            ArrayList<AdjListNode> list = adjList.getNodes().get(node.getIndex()).getRoot();
+            for (int i = 0; i < list.size(); i++) {
+                // 排除已经访问过的结点
+                // 更新结点到源点距离的最短距离 或 直接加入到优先队列
+                if (!visited[list.get(i).getIndex()] && distTo[list.get(i).getIndex()] > list.get(i).getWeight()) {
+                    DijkstraNode newNode = new DijkstraNode(list.get(i).getIndex(), list.get(i).getWeight());
+                    pq.remove(newNode);
+                    pq.add(newNode);
+                    // 更新最短距离
+                    distTo[list.get(i).getIndex()] = list.get(i).getWeight();
+                    // 更新父结点
+                    parent[list.get(i).getIndex()] = node.getIndex();
+                }
+            }
+        }
+    }
+
+    public void print(int index) {
+        if (index >= parent.length || parent[index] <= 0) {
+            System.out.print("无最短路径！");
+            return;
+        }
+        String result = " -> " + adjList.getNodes().get(index).getData().toString();
+        while (parent[index] > 0) {
+            result = " -> " + adjList.getNodes().get(parent[index]).getData() + result;
+            index = parent[index];
+        }
+        result = adjList.getNodes().get(parent[index]).getData() + result;
+        System.out.println(result);
     }
 }
 ```
