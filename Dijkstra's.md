@@ -15,7 +15,46 @@
 
 ### 标准写法
 ```
+public class AdjacencyList<T> {
 
+    private ArrayList<Node<T>> nodes;
+
+    // 结点v的数量
+    public AdjacencyList(ArrayList<Node<T>> nodes) {
+        this.nodes = nodes;
+    }
+
+    public int size() {
+        return nodes.size();
+    }
+
+    // 在下标为i的结点v和在下标为j的结点w之间添加一条边，权重为w
+    public void addEdge(int i, int j, int w) {
+        nodes.get(i).add(j, w);
+    }
+
+    // 在下标为i的结点v和在下标为j的结点w之间移除一条边
+    public void removeEdge(int i, int j) {
+        nodes.get(i).remove(j);
+    }
+
+    public ArrayList<Node<T>> getNodes() {
+        return nodes;
+    }
+
+    public void print() {
+        for (Node<T> node : nodes) {
+            System.out.println("这是顶点: " + node.getData() + " 的链表: ");
+            for (int j = 0; j < node.size() - 1; j++) {
+                System.out.print(nodes.get(node.getRoot().get(j).getIndex()).getData() + " -> ");
+            }
+            if (node.size() > 0) {
+                System.out.print(nodes.get(node.getRoot().get(node.size() - 1).getIndex()).getData());
+            }
+            System.out.println();
+        }
+    }
+}
 ```
 
 ### 要点
