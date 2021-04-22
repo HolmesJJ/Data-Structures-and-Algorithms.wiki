@@ -44,13 +44,6 @@
 * 对于**V个结点**的图，最小生成树有**V-1条边**
 * **所有边权均不相同的无向图最小生成树是唯一的**
 
-### 最小生成树 最短路径 最短路径树
-|| 最小生成树Minimum Spanning Tree | 最短路径Shortest Path | 最短路径树Shortest Path Tree |
-| :----: | :----: | :----: | :----: |
-| 定义 | 最小生成树能够保证**整个图的所有路径之和最小**，但**不能保证任意两点之间是最短路径** | 最短路径是**从一点出发，到达目的地的路径最小** | 以一个结点为根，然后**根结点到其他所有结点的距离最短**，然后形成了一棵树，把不必要的边删除 |
-| 总结 | 遇到**求所有路径之和最小**的问题用最小生成树&并查集解决 | 遇到**求两点间最短路径问题**的用最短路径，例如从一个城市到另一个城市最短的路径问题 |
-| 区别 | 最小生成树构成后**所有的点都被连通** | 最短路径只要到达目的地走的是最短的路径即可，**与所有的点连不连通没有关系** |
-
 ### 算法比较
 || [普里姆Prim's](https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Prim's) | [克鲁斯克尔Kruskal's](https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Kruskal's) | [Boruvka's](https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Boruvka's) |
 | :----: | :----: | :----: | :----: |
