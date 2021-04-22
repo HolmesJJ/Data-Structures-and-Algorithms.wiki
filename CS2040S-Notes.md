@@ -64,7 +64,8 @@
 <details>
 <summary><strong>Hash</strong></summary>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Symbol-Table">Symbol Table</a><br>
-<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Hash-Table">Hash Table</a>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Hash-Table">Hash Table</a><br>
+<a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Bloom-Filter">布隆过滤器Bloom Filter</a>
 </details>
 
 <details>
@@ -85,6 +86,9 @@
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Steiner-Tree">斯坦纳树Steiner Tree</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Shortest-Path-Tree">最短路径树Shortest Path Tree</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Markov-Chain">马尔科夫链Markov Chain</a>
+
+布隆过滤器(Bloom Filter)
+
 </details>
 
 <details>
