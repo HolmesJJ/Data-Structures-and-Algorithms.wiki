@@ -98,6 +98,14 @@ public class Dijkstra<T> {
 }
 ```
 
+### 性能比较
+| PQ Implementation | insert | deleteMin | decreaseKey | Total |
+| :----: | :----: | :----: | :----: | :----: |
+| Array | 1 | V | 1 | 1 | O(V^2) |
+| AVL Tree | logV | logV | logV | O(ElogV) |
+| d-way Heap | dlog(d)V | dlog(d)V | log(d)V | O(Elog(E/V)V) |
+| Fibonacci Heap | 1 | logV | 1 | O(E + VlogV)) |
+
 ### 要点
 * 维护一个集合，每次需要找到最小的距离，优先队列或AVL树搜索的时间复杂度是0(logn)
 * E条边，V个结点，时间复杂度是
