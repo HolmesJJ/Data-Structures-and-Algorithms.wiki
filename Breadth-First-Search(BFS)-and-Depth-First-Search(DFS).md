@@ -220,6 +220,7 @@ bfs.print();
 
 ### 要点
 * **广度优先搜索BFS可用于求无权图的最短路径**
+* 啥时候O(E +V) 可以看成是O(E +V) = O(E)，Connected graph 的时候，因为不connected的话V可能远大于E，connected的话E至少是V-1
 
 ### 适用场景
 #### [迷宫问题（maze problem）—— 深度优先与广度优先搜索求解](https://blog.csdn.net/K346K346/article/details/51289478)
