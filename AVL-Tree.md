@@ -8,7 +8,8 @@
 [什么是平衡二叉树（AVL）](https://zhuanlan.zhihu.com/p/56066942)<br>
 [java数据结构与算法之平衡二叉树(AVL树)的设计与实现](https://blog.csdn.net/javazejian/article/details/53892797)<br>
 [示例代码](https://github.com/shinezejian/javaStructures)<br>
-[图解：什么是AVL树？（删除总结篇）](https://blog.csdn.net/been123456789jimmy/article/details/106515472)
+[图解：什么是AVL树？（删除总结篇）](https://blog.csdn.net/been123456789jimmy/article/details/106515472)<br>
+[Difference between the time complexity required to build Binary search tree and AVL tree?](https://stackoverflow.com/questions/17629668/difference-between-the-time-complexity-required-to-build-binary-search-tree-and)
 
 ### 平衡操作（分类和旋转）
 <img width="788" alt="avl_tree" src="https://user-images.githubusercontent.com/62185825/110244053-e729d600-7f97-11eb-873b-e88b98cb6d1f.jpg"><br>
