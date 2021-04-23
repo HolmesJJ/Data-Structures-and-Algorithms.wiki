@@ -3,6 +3,7 @@
 <details>
 <summary><strong>常用知识</strong></summary>
 任何递归的本质，实际上就是入栈出栈的过程。也就是说只要是递归的，都可以改成非递归（详见快速排序非递归版本）<br>
+代码都是Java，了解泛型<br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Probability-Theory">Probability Theory概率论</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Fibonacci">Fibonacci斐波那契</a><br>
 <a target="_blank" rel="noopener noreferrer" href="https://github.com/HolmesJJ/CS2040S-Data-Structures-and-Algorithms/wiki/Middle">数组的中位数</a><br>
