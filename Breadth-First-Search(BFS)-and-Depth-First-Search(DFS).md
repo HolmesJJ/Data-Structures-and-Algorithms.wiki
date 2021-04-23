@@ -5,6 +5,7 @@
 [洛谷 普及组试炼场 - 广度优先搜索（BFS）](https://www.bilibili.com/video/BV1AE411a7Wp)
 
 ### 图解
+<img width="500" alt="graph" src="https://user-images.githubusercontent.com/62185825/115899155-ffdf4400-a490-11eb-9bc1-ab04b9eeeebd.png">
 
 | 广度优先搜索BFS | 深度优先搜索DFS |
 | :----: | :----: |
