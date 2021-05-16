@@ -10,6 +10,11 @@ npm cache clean --force
 yarn install
 ```
 
+### Launch server
+```
+yarn start --reset-cache
+```
+
 ### Set up Android environment
 1. Install Android Studio
 2. Run the code below
