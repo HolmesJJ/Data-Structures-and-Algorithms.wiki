@@ -1,11 +1,11 @@
+### Delete node modules
+Delete file "emarshal-native/node_modules"
+
 ### Clear cache
 ```
 watchman watch-del-all
 yarn cache clean
 ```
-
-### Delete node modules
-Delete file "emarshal-native/node_modules"
 
 ### Install node modules
 ```
