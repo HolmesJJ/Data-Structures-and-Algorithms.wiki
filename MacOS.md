@@ -1,11 +1,13 @@
 ### Clear cache
 ```
 watchman watch-del-all
-rm -rf node_modules/
 npm cache clean --force
 ```
 
-### Install node-modules
+### Delete node modules
+Delete file "emarshal-native/node_modules"
+
+### Install node modules
 ```
 yarn install
 ```
