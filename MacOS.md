@@ -78,3 +78,8 @@ npm install stream-browserify
 ```
 npm install filter-obj
 ```
+
+#### Cannot find module 'error-stack-parser'
+```
+npm install error-stack-parser
+```
