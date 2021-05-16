@@ -69,17 +69,13 @@ lsof -i :8081
 kill -9 <PID>
 ```
 
-#### stream-browserify could not be found within the project
+#### Some modules could not be found within the project
 ```
 npm install stream-browserify
-```
-
-#### filter-obj could not be found within the project
-```
 npm install filter-obj
-```
-
-#### Cannot find module 'error-stack-parser'
-```
 npm install error-stack-parser
+npm install @babel/helper-compilation-targets
+npm install --save-dev babel-plugin-polyfill-corejs2
+npm install --save-dev babel-plugin-polyfill-corejs3
+npm install --save-dev babel-plugin-polyfill-regenerator
 ```
