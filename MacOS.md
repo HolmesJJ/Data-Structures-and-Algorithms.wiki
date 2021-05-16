@@ -1,7 +1,7 @@
 ### Clear cache
 ```
 watchman watch-del-all
-npm cache clean --force
+yarn cache clean
 ```
 
 ### Delete node modules
