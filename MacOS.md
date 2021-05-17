@@ -31,7 +31,10 @@ npm install -g yarn
 
 ### Check dependencies
 ```
-
+node -v
+watchman -v
+pod --version
+yarn -v
 ```
 
 ### Delete node modules
