@@ -1,6 +1,11 @@
-### Install Softwares
+### Install softwares
 * Android Studio
 * Xcode
+
+### Install Homebrew
+* https://brew.sh/
+
+### Install dependencies
 
 ### Delete node modules
 Delete file "emarshal-native/node_modules"
