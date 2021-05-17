@@ -1,3 +1,7 @@
+### Install Softwares
+* Android Studio
+* Xcode
+
 ### Delete node modules
 Delete file "emarshal-native/node_modules"
 
