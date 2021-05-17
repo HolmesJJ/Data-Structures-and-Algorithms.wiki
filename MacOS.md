@@ -3,7 +3,9 @@
 
 ### Install softwares
 * Android Studio
-    * For macOS M1 user: https://developer.android.com/studio/archive -> Android Studio Arctic Fox latest version -> Mac (Apple Silicon)
+    1. For macOS M1 user: https://stackoverflow.com/questions/64907154/android-studio-emulator-on-macos-with-arm-cpu-m1 
+    2. https://developer.android.com/studio/archive -> Android Studio Arctic Fox latest version -> Mac (Apple Silicon)
+    3. Install arm64 emulator
 * Xcode
 
 ### Install Homebrew
