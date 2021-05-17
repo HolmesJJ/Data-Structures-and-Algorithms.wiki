@@ -3,7 +3,7 @@
 
 ### Install softwares
 * Android Studio
-    * For macOS M1 user: https://developer.android.com/studio/archive -> Android Studio Arctic Fox latest version
+    * For macOS M1 user: https://developer.android.com/studio/archive -> Android Studio Arctic Fox latest version -> Mac (Apple Silicon)
 * Xcode
 
 ### Install Homebrew
