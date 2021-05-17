@@ -10,6 +10,16 @@
 
 ### Install Homebrew
 * https://brew.sh/
+    * For macOS M1 user, after Homebrew is installed, need to add the following code to `vim ~/.zshrc`, then run `source ~/.zshrc` activate
+    ```
+    path=('/opt/homebrew/bin' $path)
+    export PATH
+    ```
+
+### Check Homebrew
+```
+brew -v
+```
 
 ### Install dependencies
 
