@@ -11,10 +11,10 @@
 ### Install Homebrew
 * https://brew.sh/
     * For macOS M1 user, after Homebrew is installed, need to add the following code to `vim ~/.zshrc`, then run `source ~/.zshrc` activate
-    ```
-    path=('/opt/homebrew/bin' $path)
-    export PATH
-    ```
+```
+path=('/opt/homebrew/bin' $path)
+export PATH
+```
 
 ### Check Homebrew
 ```
@@ -58,10 +58,13 @@ yarn start --reset-cache
 
 ### Set up Android environment
 1. Install Android Studio
-2. Run the code below
+2. After Android Studio is installed, need to add the following code to `vim ~/.bash_profile`, then run `source ~/.bash_profile` activate
 ```
-source ~/.bash_profile // Activate Android environment
-adb devices // Check if Android environment is activated
+export ANDROID_HOME=/Users/<CHANGE_TO_YOUR_USERNAME>/Library/Android/sdk
+export PATH=${PATH}:${ANDROID_HOME}/tools
+export PATH=${PATH}:${ANDROID_HOME}/platform-tools
+export PATH="$PATH:/opt/yarn-[version]/bin"
+export PATH="$PATH:$(yarn global bin)"
 ```
 
 ### Set up iOS environment
