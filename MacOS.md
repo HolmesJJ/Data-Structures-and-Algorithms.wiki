@@ -38,7 +38,7 @@ yarn -v
 ```
 
 ### Delete node modules
-Delete file "emarshal-native/node_modules"
+Delete file "<PROJECT_FILE_NAME>/node_modules"
 
 ### Clear cache
 ```
@@ -68,7 +68,7 @@ export PATH="$PATH:$(yarn global bin)"
 ```
 
 ### Set up iOS environment
-1. Go to "emarshal-native/ios" path
+1. Go to "<PROJECT_FILE_NAME>/ios" path
 2. Run the code below
 ```
 pod install
