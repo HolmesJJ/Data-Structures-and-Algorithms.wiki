@@ -3,7 +3,7 @@
 
 ### Install softwares
 * Android Studio
-    * For macOS M1 user: https://developer.android.com/studio/archive -> Android Studio Arctic Fox (2020.3.1) Canary 15
+    * For macOS M1 user: https://developer.android.com/studio/archive -> Android Studio Arctic Fox latest version
 * Xcode
 
 ### Install Homebrew
