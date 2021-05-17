@@ -22,6 +22,17 @@ brew -v
 ```
 
 ### Install dependencies
+```
+brew install node
+brew install watchman
+brew install cocoapods
+npm install -g yarn
+```
+
+### Check dependencies
+```
+
+```
 
 ### Delete node modules
 Delete file "emarshal-native/node_modules"
