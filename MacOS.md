@@ -1,3 +1,6 @@
+### React Native environment setup
+* https://reactnative.dev/docs/environment-setup
+
 ### Install softwares
 * Android Studio
 * Xcode
